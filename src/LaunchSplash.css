@@ -1,0 +1,48 @@
+.launch-splash{
+ position:fixed;
+ inset:0;
+ z-index:10000;
+ display:grid;
+ place-items:center;
+ overflow:hidden;
+ background:#5143bc;
+ animation:launch-splash-in .24s ease-out both;
+}
+
+.launch-splash::before{
+ content:"";
+ position:absolute;
+ inset:-34px;
+ background:url('/pandaprep-launch.png') center/cover no-repeat;
+ filter:blur(28px) saturate(1.12);
+ transform:scale(1.08);
+ opacity:.9;
+}
+
+.launch-splash::after{
+ content:"";
+ position:absolute;
+ inset:0;
+ background:linear-gradient(90deg,#30258f2b,#ffffff12 50%,#a44ff52b);
+}
+
+.launch-splash img{
+ position:absolute;
+ inset:0;
+ z-index:1;
+ display:block;
+ width:100%;
+ height:100%;
+ object-fit:fill;
+ object-position:center;
+}
+
+@keyframes launch-splash-in{from{opacity:0}to{opacity:1}}
+
+@media(max-width:600px){
+ .launch-splash img{object-fit:fill;object-position:center}
+}
+
+@media(prefers-reduced-motion:reduce){
+ .launch-splash{animation:none}
+}

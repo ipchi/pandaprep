@@ -1,0 +1,20 @@
+.sourced-skin{aspect-ratio:1;vertical-align:middle;isolation:isolate;container-type:inline-size}
+.sourced-skin>img{display:block;width:100%;height:100%;object-fit:contain;opacity:0;animation:skin-float 4.8s ease-in-out infinite}
+.skin-loaded>img{opacity:1}
+.skin-emoji{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(12px,70cqw,140px);line-height:1;pointer-events:none}
+.skin-loaded>.skin-emoji{visibility:hidden}
+.skin-cosmetic{position:absolute!important;width:30%!important;height:30%!important;fill:var(--theme-ink-9d3575a6,#ffd565);stroke:var(--theme-ink-580dd7e2,#b98523);stroke-width:2;z-index:1}
+.skin-crown{left:35%;top:-6%}
+.skin-star{right:1%;bottom:2%}
+.animal-fox>img{animation-delay:-1.4s}
+.animal-frog>img{animation-delay:-2.7s}
+.animal-koala>img{animation-delay:-3.2s}
+.animal-tiger>img{animation-delay:-.9s}
+.animal-penguin>img{animation-delay:-2s}
+.animal-grid{max-height:620px;overflow-y:auto;overscroll-behavior:contain;padding:5px;scrollbar-color:var(--theme-ink-f2e492a6,#b597cd) var(--theme-ink-29d153c2,#f7efff)}
+@keyframes skin-float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-3%) rotate(2deg)}}
+@media(prefers-reduced-motion:reduce){.sourced-skin>img{animation:none}}
+
+/* User photos do not use the asynchronous animal-skin loading state. */
+.animal-skin.custom-avatar{display:inline-grid!important;place-items:center!important;padding:0!important;overflow:hidden!important;border-radius:50%!important;background:#e8f2ff!important}
+.animal-skin.custom-avatar img{display:block!important;opacity:1!important;visibility:visible!important;transform:none!important;object-fit:cover!important;width:100%!important;height:100%!important;border-radius:inherit;position:static!important}

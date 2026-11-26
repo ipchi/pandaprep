@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {readFile} from 'node:fs/promises';
+import {pointerGeometry} from '../src/panda-pointer.mjs';
+const stage={left:100,top:200,width:600,height:400};
+const tip={left:180,top:260,width:4,height:4},target={left:430,top:290,width:8,height:8};
+assert.deepEqual(pointerGeometry(stage,tip,target),{width:600,height:400,from:{x:82,y:62},to:{x:334,y:94}});
+const mobile={left:16,top:100,width:290,height:500};
+assert.deepEqual(pointerGeometry(mobile,{left:70,top:165,width:1,height:1},{left:93,top:240,width:8,height:8}).to,{x:81,y:144});
+assert.equal(pointerGeometry(stage,tip,{...target,left:900}),null);
+assert.equal(pointerGeometry({...stage,width:0},tip,target),null);
+assert.equal(pointerGeometry(stage,tip,{...target,width:0}),null);
+assert.equal(pointerGeometry(stage,tip,{...target,top:NaN}),null);
+assert.equal(pointerGeometry(stage,null,target),null);
+const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
+assert.equal('0597dc5ac1468e2f6882f5ab54778dc77c9720e3a589d1592eb10b4955617623',sha(await readFile('public/tutor/panda-teacher.png')),'The exact supplied panda must remain unchanged');
+console.log('PASS teaching panda: exact user image, tip-to-example geometry, responsive coordinates, off-stage/hidden/invalid targets');

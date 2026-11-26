@@ -1,0 +1,22 @@
+export type PremiumProduct={id:string;name:string;description:string;price:number;category:string;rarity:string;icon:string;colors:string[];slot:string;assetId?:string;available:boolean;visible:boolean;premiumOnly:boolean;owned:boolean;startsAt?:string;endsAt?:string};
+export type PremiumCustomization={background:string|null;frame:string|null;badge:string|null;nameDecoration:string|null;skin:string|null;gifts:string[]};
+export type PremiumLedger={id:string;type:string;amount:number;balanceAfter:number;description:string;at:string;paymentId?:string};
+export type PremiumPlan={id:string;name:string;description?:string;monthlyPrice:number;yearlyPrice:number;currency:string;features:string[];entitlements:string[];available:boolean};
+export type PremiumOrder={id:string;kind:string;status:string;amount?:number;price?:number;currency?:string;stars?:number;planId?:string;packageId?:string;period?:string;at?:string;createdAt?:string;verifiedAt?:string;externalReference?:string;receipt?:Record<string,unknown>;recipient?:string;learnerId?:string;giftCode?:string;name?:string};
+export type PremiumGift={id:string;code?:string;planId?:string;status:string;recipient?:string;expiresAt?:string;durationDays?:number;paymentId?:string};
+export type PremiumAsset={id:string;name:string;status:string;sourceUrl?:string;localPath?:string|null;license?:unknown;[key:string]:unknown};
+export type PremiumSeason={id:string;name:string;startsAt:string|number;endsAt:string|number;theme:string;tiers:{id:string;target:number;productId:string|null;premium:boolean;claimed:boolean;mystery?:boolean}[];objectives:{id:string;name:string;progress:number;target:number}[]};
+export type PremiumSupporter={id?:string;name:string;username?:string;publicId?:string;anonymous?:boolean;amount?:number;currency?:string;rank?:number;at?:string;status?:string};
+export type PremiumExperienceData={
+ profile:{username:string;publicId:string;name:string;level:number;masteredTopics:number;elite:boolean;founder?:boolean};
+ wallet:{balance:number;earned:number;spent:number;debt:number;frozen:boolean;canSelfCredit?:boolean;maxBalance?:number;ledger:PremiumLedger[];packages:{id:string;name:string;stars:number;price:number;currency:string}[]};
+ products:PremiumProduct[];inventory:{productId:string;acquiredAt:string;source:string}[];customization:PremiumCustomization;
+ plans:PremiumPlan[];subscription:{planId:string;status:string;period:string;startAt:string;endAt:string;cancelAtPeriodEnd:boolean;entitlements?:string[]}|null;
+ achievements:{id:string;name:string;description:string;icon:string;unlocked:boolean;unlockedAt?:string;progress:number;target:number}[];
+ season:PremiumSeason;progress:{correct:number;completedRuns:number;masteredTopics:number;seasonPoints:number};
+ supporters:{monthly:PremiumSupporter[];allTime:PremiumSupporter[];mine:PremiumSupporter[];privacy:{optIn:boolean;anonymous:boolean;showAmount:boolean;eligibility:string};rules:string|string[]};
+ classChampions:{id?:string;name:string;score?:number;accuracy?:number;participation?:number;members?:number}[];
+ isAdmin:boolean;telegramUrl:string;paymentStatus:string;orders:PremiumOrder[];gifts:{received:PremiumGift[];sent:PremiumGift[]};room:{decorations:string[]};
+ analytics:Record<string,unknown>|null;assets:PremiumAsset[];
+ admin?:{products:PremiumProduct[];plans:PremiumPlan[];assets:PremiumAsset[];seasons:PremiumSeason[];packages?:{id:string;name:string;stars:number;price:number;currency:string;available?:boolean}[];payments:PremiumOrder[];ledger:PremiumLedger[];subscriptions:Record<string,unknown>[];audit:Record<string,unknown>[];directory?:{publicId:string;name:string;animal:string}[]};
+};

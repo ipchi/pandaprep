@@ -1,0 +1,33 @@
+import NameBadge from './NameBadge';
+import {useEffect,useMemo,useState} from 'react';
+import {ArrowLeft,ArrowRight,Crown,RefreshCw,Sparkles,Trophy,Users} from 'lucide-react';
+import {AnimalSkin,Button,Empty} from './components';
+import {api,useStore} from './store';
+import type {Animal} from './data';
+import {t as tr} from './i18n';
+import CoinAmount from './CoinAmount';
+import './Rankings.css';
+
+type Entry={nameBadge?:string|null;profileImage?:string|null;id:string;name:string;animal:Animal;cosmetic:string;xp:number;correct:number;total:number;rank:number;isMe:boolean;isOnline?:boolean};
+type Ranking={entries:Entry[];me:Entry|null;total:number;page:number;pages:number};
+
+function Avatar({entry,className=''}:{entry:Entry;className?:string}){return <span className={`leaderboard-avatar ${className}`}><AnimalSkin animal={entry.animal} image={entry.profileImage} cosmetic={entry.cosmetic}/>{entry.isOnline&&<span className="ranking-online" role="img" aria-label="Onlayn" title="Onlayn"/>}</span>}
+function UserName({entry}:{entry:Entry}){return <strong className="user-name-with-badge"><span className="user-name-text">{entry.name}</span><NameBadge badge={entry.nameBadge}/>{entry.isMe&&<small>{tr('Siz')}</small>}</strong>}
+function Podium({entries}:{entries:Entry[]}){
+ const places=[entries.find(entry=>entry.rank===2),entries.find(entry=>entry.rank===1),entries.find(entry=>entry.rank===3)].filter(Boolean) as Entry[];
+ if(!places.length)return null;
+ return <section className="championship" aria-label={tr('Eng yuqori uchta o‘rin')}><div className="championship-heading"><span><Sparkles size={16}/>{tr('Chempionlar podiumi')}</span><i/><span><Crown size={15}/>{tr('Top 3')}</span></div><div className="podium-grid">{places.map(entry=><article key={entry.id} className={`podium-place podium-place-${entry.rank}`}><div className="podium-crown">{entry.rank===1?<Crown size={25}/>:<span>{entry.rank===2?'✦':'✧'}</span>}</div><Avatar entry={entry} className="podium-avatar"/><div className="podium-medal">{entry.rank}</div><div className="podium-name"><UserName entry={entry}/><CoinAmount value={entry.xp.toLocaleString()}/></div><div className="podium-platform"><b>#{entry.rank}</b><small>{entry.rank===1?tr('CHEMPION'):entry.rank===2?tr('SILVER'):tr('BRONZE')}</small></div></article>)}</div></section>;
+}
+
+export default function Rankings(){
+ const {profile}=useStore();
+ const [data,setData]=useState<Ranking|null>(null),[page,setPage]=useState(1),[error,setError]=useState(''),[version,setVersion]=useState(0),[loading,setLoading]=useState(true);
+ useEffect(()=>{let active=true;setLoading(true);setError('');const load=()=>{if(document.visibilityState==='hidden')return;void api<Ranking>('rankings?page='+page).then(result=>{if(active){setData(result);setError('')}}).catch(e=>{if(active)setError((e as Error).message)}).finally(()=>{if(active)setLoading(false)})};load();const timer=setInterval(load,15000);window.addEventListener('focus',load);window.addEventListener('online',load);const visible=()=>{if(document.visibilityState==='visible')load()};document.addEventListener('visibilitychange',visible);return()=>{active=false;clearInterval(timer);window.removeEventListener('focus',load);window.removeEventListener('online',load);document.removeEventListener('visibilitychange',visible)}},[page,version,profile?.xp,profile?.name,profile?.animal,profile?.nameBadge,profile?.profileImage]);
+ const podiumEntries=useMemo(()=>data?.entries.filter(entry=>entry.rank<=3)||[],[data]);
+ const total=data?.total||0;
+ if(error)return <div className="leaderboard-state"><Empty title={tr('Reytingni yuklab bo‘lmadi')} text={tr(error)} action={<Button onClick={()=>setVersion(v=>v+1)}><RefreshCw size={16}/>{tr('Qayta urinish')}</Button>}/></div>;
+ return <div className="leaderboard-inner"><header className="leaderboard-heading"><div><span className="leaderboard-eyebrow"><Sparkles size={15}/>{tr('PANDA PREP · BILIM CHEMPIONATI')}</span><h1><span className="heading-crown">♛</span> {tr('Umumiy reyting')}</h1><p>{tr('Foydalanuvchilar Coin (tajriba ballari) bo‘yicha reytingda joylashtiriladi.')}</p></div><Button className="leaderboard-refresh" disabled={loading} onClick={()=>setVersion(v=>v+1)}><RefreshCw size={17} className={loading?'is-spinning':''}/>{tr('Yangilash')}</Button></header>
+ {data?.me&&<section className="champion-card" aria-label={tr('Sizning o‘rningiz')}><div className="champion-trophy"><Trophy size={34}/><span>✦</span></div><div className="champion-rank"><span className="champion-kicker">{tr('SIZNING O‘RNINGIZ')}</span><strong>#{data.me.rank}</strong><small>/ {total}</small><div className="laurel">❮❮ <span>{tr('Bilim chempioni')}</span> ❯❯</div></div><Avatar entry={data.me} className="champion-avatar"/><div className="champion-profile"><UserName entry={data.me}/><CoinAmount value={data.me.xp.toLocaleString()}/></div><span className="champion-sparkle sparkle-one">✦</span><span className="champion-sparkle sparkle-two">✧</span></section>}
+ {loading&&!data?<div className="leaderboard-loading" role="status">{tr('Reyting yuklanmoqda…')}</div>:data&&!data.entries.length?<div className="leaderboard-empty"><Users size={32}/><h2>{tr('Hali ishtirokchilar yo‘q')}</h2><p>{tr('Birinchi mashqni bajarib, reytingda o‘rningizni egallang.')}</p></div>:<><Podium entries={podiumEntries}/><section className="participants-card" aria-label={tr('Barcha foydalanuvchilar reytingi')} aria-busy={loading}><header className="participants-heading"><div><span className="leaderboard-eyebrow"><Users size={15}/>{tr('ISHTIROKCHILAR')}</span><h2>{tr('Ishtirokchilar reytingi')}</h2></div><span className="participants-count">{total} {tr('foydalanuvchi')}</span></header><div className="participant-rows">{data?.entries.map(entry=><article key={entry.id} className={`participant-row rank-${entry.rank} ${entry.isMe?'is-me':''}`}><span className="participant-place">#{entry.rank}</span><Avatar entry={entry}/><div className="participant-user"><UserName entry={entry}/><span>{entry.correct}/{entry.total} {tr('to‘g‘ri javob')}</span></div><CoinAmount className="participant-xp" value={entry.xp.toLocaleString()}/></article>)}</div>{data&&data.pages>1&&<div className="ranking-pagination"><Button kind="secondary" disabled={loading||data.page<=1} onClick={()=>setPage(data.page-1)}><ArrowLeft size={16}/>{tr('Oldingi')}</Button><span>{data.page} / {data.pages}</span><Button kind="secondary" disabled={loading||data.page>=data.pages} onClick={()=>setPage(data.page+1)}>{tr('Keyingi')}<ArrowRight size={16}/></Button></div>}</section><p className="settings-hint leaderboard-hint">{tr('Coin teng bo‘lsa, to‘g‘ri javoblar soni hisobga olinadi.')}</p></>}
+ </div>;
+}

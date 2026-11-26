@@ -1,0 +1,25 @@
+.ielts-panda img{width:100%;display:block}
+.ielts-shell .ielts-hero{background:linear-gradient(115deg,#dbeaff 0%,#f2f7ff 47%,#b9d9ff 100%);box-shadow:0 18px 40px rgba(46,109,209,.16)}
+.ielts-shell .ielts-feature-card{min-height:224px}
+.ielts-shell .ielts-feature-card.blue{background:linear-gradient(135deg,#1664df 0%,#2c7dff 54%,#4a9aff 100%)}
+.ielts-shell .ielts-feature-card.violet{background:linear-gradient(135deg,#6536d4 0%,#8749ea 54%,#b06cff 100%)}
+.ielts-shell .ielts-feature-card.coral{background:linear-gradient(135deg,#ed7626 0%,#f89131 54%,#ffb64f 100%)}
+.ielts-shell .ielts-section-tabs button{min-height:74px;transition:transform .16s,box-shadow .16s,border-color .16s}
+.ielts-shell .ielts-section-tabs button:hover{transform:translateY(-2px);box-shadow:0 9px 18px rgba(38,107,253,.12)}
+.ielts-shell .ielts-section-tabs button:nth-child(2) svg{color:#8254e8}.ielts-shell .ielts-section-tabs button:nth-child(3) svg{color:#ef9b2d}.ielts-shell .ielts-section-tabs button:nth-child(4) svg{color:#d94b91}
+.ielts-shell .ielts-mock-launch{background:linear-gradient(120deg,#eef6ff 0%,#fff 60%,#fff7ed 100%);border-color:#cfe0f5}
+.ielts-shell .ielts-mock-launch.listening{background:linear-gradient(120deg,#eaf5ff,#fff 58%,#e9f0ff)}
+.ielts-shell .ielts-mock-launch.reading{background:linear-gradient(120deg,#f0ebff,#fff 58%,#eaf3ff)}
+.ielts-shell .ielts-mock-launch.writing{background:linear-gradient(120deg,#fff4df,#fff 58%,#ffedf5)}
+.ielts-shell .ielts-mock-launch.speaking{background:linear-gradient(120deg,#fff0f7,#fff 58%,#e9f7ff)}
+.ielts-shell .ielts-launch-art{box-shadow:0 15px 26px rgba(35,89,170,.13);border:6px solid rgba(255,255,255,.7)}
+.ielts-shell .ielts-launch-art img{width:125%;max-width:none;margin-bottom:-12px}
+.ielts-shell .ielts-exam-toolbar{background:linear-gradient(90deg,#eef5ff,#fff)}
+.ielts-shell .ielts-reading-grid{background:#fff}
+.ielts-shell .ielts-passage{background:linear-gradient(180deg,#fbfdff,#fff)}
+.ielts-shell .ielts-question-panel{background:#fff}
+.ielts-shell .ielts-writing-prompt{background:linear-gradient(125deg,#eaf3ff,#f6eeff)}
+.ielts-shell .ielts-grammar-editor,.ielts-shell .ielts-diff-panel,.ielts-shell .ielts-results-preview{box-shadow:0 12px 30px rgba(35,85,160,.08)}
+@media(max-width:650px){.ielts-shell .ielts-feature-card{min-height:195px}.ielts-shell .ielts-launch-art img{width:125%;margin-bottom:-8px}}
+.ielts-sentence-upgrade{margin-top:18px;padding:21px;border-radius:22px;background:linear-gradient(120deg,#eef6ff,#fff8f0);border:1px solid #dbe7f5;box-shadow:0 10px 26px rgba(35,85,160,.07)}
+.ielts-upgrade-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:15px}.ielts-upgrade-heading h2{margin:6px 0 4px;font-size:23px;color:#142650}.ielts-upgrade-heading p{margin:0;max-width:660px;color:#6b7f9b;font-size:12px;line-height:1.5}.ielts-upgrade-badge{display:flex;align-items:center;gap:6px;white-space:nowrap;padding:9px 11px;border-radius:999px;background:#fff;color:var(--brand-primary);border:1px solid #cfe0fb;font-size:11px;font-weight:900}.ielts-upgrade-grid{display:grid;grid-template-columns:1fr 42px 1fr;align-items:center;gap:12px;margin-top:17px}.ielts-upgrade-grid label>span{display:block;color:#607798;font-size:11px;font-weight:850;margin-bottom:6px}.ielts-upgrade-grid textarea,.ielts-upgrade-output{width:100%;min-height:115px;padding:13px;border:1px solid #d8e5f3;border-radius:13px;background:#fff;resize:vertical;font:14px/1.55 Georgia,serif;color:#2a4162;outline:none}.ielts-upgrade-output{background:#eafff0;border-color:#bde9ca;color:#166534}.ielts-upgrade-output em{color:#8794a7;font-style:normal}.ielts-upgrade-arrow{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--brand-primary);color:#fff;justify-self:center}.ielts-upgrade-footer{display:flex;align-items:center;gap:8px;margin-top:12px}.ielts-upgrade-footer button{display:flex;align-items:center;gap:6px;border:0;border-radius:10px;padding:10px 12px;background:var(--brand-primary);color:#fff;font-weight:850;cursor:pointer}.ielts-upgrade-footer .copy-upgrade{background:#fff;color:var(--brand-primary);border:1px solid #cfe0f4}.ielts-upgrade-footer .copy-upgrade svg:last-child{color:#198754}@media(max-width:650px){.ielts-sentence-upgrade{padding:16px}.ielts-upgrade-heading{display:block}.ielts-upgrade-badge{width:max-content;margin-top:10px}.ielts-upgrade-grid{grid-template-columns:1fr;gap:8px}.ielts-upgrade-arrow{transform:rotate(90deg)}}

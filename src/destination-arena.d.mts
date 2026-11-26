@@ -1,0 +1,10 @@
+export type ArenaConfig={grammarTopic?:string;units:number[];categories:string[];sequence:'random'|'units'|'cycle'|'sections';count:number;seconds:number;direction:'en-uz'|'uz-en'|'mixed';mode:'flashcards'|'audio';battle:'individual'|'teams';venue:'classroom'|'remote';scoring:'speed'|'accuracy';music:boolean;sound:boolean;explanations:boolean;leaderboard:boolean;lateJoin:boolean;auto:boolean};
+export type ArenaEntry={id:string;unit:number;category:string;english:string;uzbek:string};
+export const arenaUnits:{id:number;title:string;page:number}[];
+export const arenaCategories:string[];
+export const arenaDefaults:ArenaConfig;
+export function eligibleEntries(config:ArenaConfig):ArenaEntry[];
+export function categoryCounts(units:number[]):Record<string,number>;
+export function scheduleArena(config:ArenaConfig,options?:{random?:()=>number;preview?:boolean}):ArenaEntry[];
+export function normalizePartyAnswer(s:unknown):string;
+export function matchesPartyAnswer(input:string,answer:string):boolean;

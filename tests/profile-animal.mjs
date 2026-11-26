@@ -1,0 +1,80 @@
+import assert from 'node:assert/strict';
+import {webcrypto} from 'node:crypto';
+import {applyNameAnimal,isHippoName,profileAnimal} from '../src/profile-animal.mjs';
+import {freshProfile,makeApi} from '../server/core.mjs';
+
+globalThis.crypto??=webcrypto;
+for(const name of ['madi','Madina','MADINA','Madi Prime','Ali madina','Madin'])assert.equal(isHippoName(name),true,name);
+for(const name of ['Ali','Mad','',undefined,null,42])assert.equal(isHippoName(name),false,String(name));
+assert.equal(profileAnimal('MaDiNa','fox'),'hippo');
+assert.equal(profileAnimal('Ali','fox'),'fox');
+assert.equal(profileAnimal('Ali','unknown'),'panda');
+const profile={name:'Madina',animal:'fox'};
+assert.equal(applyNameAnimal(profile),profile);
+assert.deepEqual(profile,{name:'Madina',animal:'hippo',preferredAnimal:'fox'});
+applyNameAnimal(profile);assert.equal(profile.preferredAnimal,'fox');
+profile.name='Madi Prime';applyNameAnimal(profile);assert.equal(profile.preferredAnimal,'fox');
+profile.name='Ali';applyNameAnimal(profile);assert.deepEqual(profile,{name:'Ali',animal:'fox'});
+assert.deepEqual(applyNameAnimal({name:'Madina',animal:'hippo'}),{name:'Madina',animal:'hippo',preferredAnimal:'panda'});
+assert.deepEqual(applyNameAnimal({name:'Ali',animal:'hippo',preferredAnimal:'unknown'}),{name:'Ali',animal:'panda'});
+
+const data=new Map();let queue=Promise.resolve();
+const db={get:async key=>structuredClone(data.get(key)||null),change(key,fn,initial=null){
+  const result=queue.then(()=>{const next=fn(structuredClone(data.get(key)||initial));if(next)data.set(key,next);return structuredClone(next)});
+  queue=result.catch(()=>{});return result;
+}};
+const handler=makeApi(db);
+async function call(token,path,body,expected=200){
+  const response=await handler(new Request('https://test/api/'+path,{method:body===undefined?'GET':'POST',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},...(body===undefined?{}:{body:JSON.stringify(body)})}));
+  const output=await response.json();assert.equal(response.status,expected,JSON.stringify(output));return output;
+}
+const learner=crypto.randomUUID();
+await call(learner,'profile',{animal:'fox'});
+let saved=await call(learner,'profile',{name:'MADINA',animal:'tiger',preferredAnimal:'tiger'});
+assert.equal(saved.animal,'hippo');assert.equal(saved.preferredAnimal,'fox');
+saved=await call(learner,'profile',{animal:'penguin',preferredAnimal:'penguin'});
+assert.equal(saved.animal,'hippo');assert.equal(saved.preferredAnimal,'fox');
+await call(learner,'profile',{animal:'unknown'},400);
+saved=await call(learner,'profile',{name:'Madi Prime'});
+assert.equal(saved.animal,'hippo');assert.equal(saved.preferredAnimal,'fox');
+saved=await call(learner,'profile',{name:'Ali'});
+assert.equal(saved.animal,'fox');assert.equal(Object.hasOwn(saved,'preferredAnimal'),false);
+await call(learner,'profile',{name:'Madina'});
+saved=await call(learner,'profile',{name:'Vali',animal:'cat'});
+assert.equal(saved.animal,'cat');assert.equal(Object.hasOwn(saved,'preferredAnimal'),false);
+const legacy=crypto.randomUUID();data.set('learner:'+legacy,{...freshProfile(),name:'Legacy Madina',animal:'lion',xp:123});
+saved=await call(legacy,'profile');
+assert.equal(saved.animal,'hippo');assert.equal(saved.preferredAnimal,'lion');assert.equal(saved.xp,123);
+assert.equal(data.get('learner:'+legacy).animal,'hippo');
+assert.deepEqual(await call(legacy,'profile'),saved);
+assert.equal((await call(legacy,'profile',{name:'Legacy learner'})).animal,'lion');
+
+const host=crypto.randomUUID(),room=await call(host,'rooms/create',{topics:['m02'],count:1});
+const first=crypto.randomUUID(),second=crypto.randomUUID();
+await call(first,'profile',{animal:'wolf'});
+let joined=await call(first,'rooms/'+room.code+'/join',{name:'Madina',animal:'koala'});
+assert.equal(joined.profile.animal,'hippo');assert.equal(joined.profile.preferredAnimal,'wolf');
+assert.equal(joined.players[0].animal,'hippo');
+joined=await call(second,'rooms/'+room.code+'/join',{name:'MADI',animal:'fox'});
+assert.equal(joined.players.length,2);assert.ok(joined.players.every(player=>player.animal==='hippo'));
+await call(crypto.randomUUID(),'rooms/'+room.code+'/join',{name:'Other learner',animal:'hippo'},409);
+const concurrent=await Promise.all(Array.from({length:2},()=>call(crypto.randomUUID(),'rooms/'+room.code+'/join',{name:'Concurrent Madina',animal:'cat'})));
+assert.ok(concurrent.every(result=>result.profile.animal==='hippo'));
+joined=await call(first,'rooms/'+room.code+'/join',{name:'Ali',animal:'cat'});
+assert.equal(joined.profile.name,'Madina');assert.equal(joined.profile.animal,'hippo');assert.equal(joined.profile.preferredAnimal,'wolf');
+assert.equal((await call(first,'profile',{name:'Ali'})).animal,'wolf');
+const oldRoom=data.get('room:'+room.code);oldRoom.players[1].animal='cat';delete oldRoom.players[1].preferredAnimal;
+const skinState=await call(second,'rooms/'+room.code+'/skins');
+assert.equal(skinState.mine,'hippo');assert.equal(data.get('room:'+room.code).players[1].animal,'hippo');
+while(data.get('room:'+room.code).players.length<40)await call(crypto.randomUUID(),'rooms/'+room.code+'/join',{name:'Madi '+data.get('room:'+room.code).players.length,animal:'fox'});
+await call(crypto.randomUUID(),'rooms/'+room.code+'/join',{name:'Madina overflow',animal:'fox'},409);
+assert.equal((await call(host,'rooms/'+room.code)).players.length,40);
+const ordinaryRoom=await call(host,'rooms/create',{topics:['m02'],count:1});
+await call(crypto.randomUUID(),'rooms/'+ordinaryRoom.code+'/join',{name:'Ordinary learner',animal:'fox'});
+await call(crypto.randomUUID(),'rooms/'+ordinaryRoom.code+'/join',{name:'Other learner',animal:'fox'},409);
+await call(first,'profile',{name:'Madina'});
+joined=await call(first,'rooms/'+ordinaryRoom.code+'/join',{name:'Ali'});
+assert.equal(joined.profile.animal,'wolf');assert.equal(Object.hasOwn(joined.profile,'preferredAnimal'),false);
+assert.equal(joined.players.find(player=>player.isMe).animal,'wolf');
+
+console.log('PASS case-insensitive name avatars, saved preference restoration, legacy migration, profile/body bypass protection, locked hippo room sharing, idempotent joins, ordinary skin uniqueness and 40-player capacity');

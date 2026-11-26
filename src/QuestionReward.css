@@ -1,0 +1,9 @@
+.question-special-reward{position:fixed;z-index:90;inset:50% auto auto 50%;display:flex;align-items:center;gap:14px;width:min(430px,calc(100vw - 32px));padding:16px 18px 16px 12px;border:1px solid #f4c95d;border-radius:24px;background:linear-gradient(135deg,#fff9df,#fff 72%);box-shadow:0 20px 60px #6b4b172e;transform:translate(-50%,-50%);animation:question-special-reward-in .32s cubic-bezier(.2,.8,.2,1) both}
+.question-special-reward img{width:112px;height:112px;flex:none;object-fit:contain}
+.question-special-reward div{display:grid;gap:5px;min-width:0}
+.question-special-reward strong{font-size:20px;color:#9a6500}
+.question-special-reward span{font-size:14px;line-height:1.55;color:#5f4a1e;font-weight:700}
+.question-special-reward button{position:absolute;top:8px;right:8px;width:28px;min-height:28px;padding:0;border:0;border-radius:50%;background:#fff1bd;color:#8a5b00;font-size:20px;line-height:1;cursor:pointer}
+@keyframes question-special-reward-in{from{opacity:0;transform:translate(-50%,-44%) scale(.88)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+@media(max-width:520px){.question-special-reward{gap:8px;padding:12px 14px 12px 8px}.question-special-reward img{width:92px;height:92px}.question-special-reward strong{font-size:17px}.question-special-reward span{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.question-special-reward{animation:none}}

@@ -1,0 +1,16 @@
+export type TutorSkill='slope'|'intercept'|'evaluate'|'model';
+export type TutorMethod='story'|'visual'|'steps';
+export type TutorStage='discovery'|'learn'|'guided'|'mastery'|'focused'|'reteach'|'transfer'|'complete';
+export type TutorQuestion={id:string;skill:TutorSkill;conceptType?:'slope'|'intercept'|'evaluate'|'table'|'rate'|'reverse'|'transfer';kind:'choice'|'numeric';prompt:string;language:string;options?:string[]};
+export type TutorFeedback={correct:boolean;independent:boolean;studentAnswer:string;correctAnswer:string;explanation:string;skill:TutorSkill};
+export type TutorSession={id:string;stage:TutorStage;method:TutorMethod;methodHistory:TutorMethod[];concept:TutorSkill;sequence:number;index:number;questions:TutorQuestion[];answers:{questionId:string;skill:TutorSkill;correct:boolean;independent:boolean;at:string}[];feedback:TutorFeedback|null;hint:string|null;hintUsed:boolean;weakSkills:TutorSkill[];retries:number;checks:number;assessment:{percent:number;correct:number;independent:number;total:number}|null;assessmentHistory:{percent:number;total:number}[];paused:boolean;startedAt:number;reviewEligible:boolean;earned:number};
+export type TutorLesson={topicId:string;masteredAt:number|null;reviewDue:number|null;reviewStep:number;awarded:boolean;history:{at:string;percent:number;independent:boolean;earned:number;sessionId:string}[];current:TutorSession|null};
+export type LearningError={topicId:string;subskillId:TutorSkill;questionId:string;prompt:string;studentAnswer:string;correctAnswer:string;explanation:string;attemptNumber:number;method:TutorMethod;hintUsed:boolean;potentialMisconception:string;outcome:string;at:string;resolved:boolean};
+export const TUTOR_TOPIC:string;
+export const thresholds:{mastery:number;focused:number;maxRetries:number};
+export const reviewDays:readonly number[];
+export const skillNames:Record<TutorSkill,string>;
+export const methods:TutorMethod[];
+export function numericAnswer(value:unknown):number|null;
+export function linearValue(m:number,b:number,x:number):number;
+export function createQuestions(stage:string,sessionId:string,sequence?:number,rng?:()=>number,weak?:string[]):TutorQuestion[];

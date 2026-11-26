@@ -1,0 +1,7 @@
+.coin-amount{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;vertical-align:middle}
+.stat-card .coin-amount{display:inline-flex;align-items:center;gap:5px;font-size:inherit}
+.coin-amount img{width:1.35em;height:1.35em;object-fit:contain;filter:drop-shadow(0 3px 4px #b7791f38);animation:coin-amount-bob 1.8s ease-in-out infinite}
+.coin-amount strong{font-weight:950;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.coin-amount>span:last-child{font-weight:850}
+@keyframes coin-amount-bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-3px) rotate(4deg)}}
+@media(prefers-reduced-motion:reduce){.coin-amount img{animation:none}}

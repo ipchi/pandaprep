@@ -1,0 +1,85 @@
+.mobile-home-2{display:none}.home-page-shell{background:#f8faff}
+.mh2-header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:18px 16px 12px}.mh2-profile{display:flex;align-items:center;gap:10px;border:0;background:none;color:#14213d;text-align:left;padding:0;min-width:0}.mh2-profile>.animal-skin{width:52px;height:52px;flex:0 0 52px;border:3px solid #1769ff;border-radius:50%;background:#dbeafe}.mh2-profile>span:nth-child(2){display:grid;gap:2px;min-width:0}.mh2-profile strong{font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mh2-profile small{color:#64748b;font-size:13px}.mh2-chevron{font-size:28px;color:#64748b}.mh2-actions{display:flex;gap:7px}.mh2-actions button{position:relative;width:42px;height:42px;display:grid;place-items:center;border:1px solid #d7e6ff;border-radius:14px;background:#fff;color:#1769ff;box-shadow:0 4px 12px #1769ff12}.mh2-actions button i{position:absolute;right:7px;top:7px;width:7px;height:7px;border-radius:50%;background:#fb7185}
+.mh2-hero{position:relative;display:flex;min-height:178px;margin:6px 16px 14px;padding:20px 16px 16px 20px;overflow:hidden;border-radius:24px;background:linear-gradient(120deg,#1769ff,#2563eb 58%,#38bdf8);color:#fff;box-shadow:0 10px 24px #1769ff2e}.mh2-hero-copy{position:relative;z-index:2;min-width:0;flex:1}.mh2-pill{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;background:#ffffffed;color:#1749b7;font-size:12px;font-weight:900}.mh2-hero h1{margin:14px 0 11px;font-size:34px;line-height:1;color:#fff}.mh2-progress{width:190px;height:9px;overflow:hidden;border-radius:99px;background:#ffffff55}.mh2-progress i{display:block;height:100%;border-radius:inherit;background:#fff}.mh2-progress-value{position:absolute;left:215px;top:101px;font-size:22px}.mh2-hero-copy>button{display:flex;align-items:center;gap:8px;margin-top:15px;border:0;border-radius:999px;background:#fff;color:#1246b8;padding:9px 12px;font-weight:900;box-shadow:0 4px 0 #1246b833}.mh2-hero-copy>button span{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#1769ff;color:#fff}.mh2-hero-copy>button b{font-size:20px}.mh2-hero-art{position:absolute;right:-12px;bottom:-23px;width:48%;height:100%}.mh2-hero-art img{position:absolute;z-index:2;right:-8px;bottom:0;width:190px;height:190px;object-fit:contain;filter:drop-shadow(0 8px 8px #1246b844)}.mh2-cloud{position:absolute;border-radius:50%;background:#8bd7ff66}.cloud-a{right:16px;bottom:18px;width:145px;height:80px}.cloud-b{right:70px;bottom:55px;width:100px;height:50px}
+.mh2-stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 16px}.mh2-stat{display:flex;align-items:center;gap:9px;min-height:78px;padding:11px;border:1px solid transparent;border-radius:19px;text-align:left}.mh2-stat>svg{width:34px;height:34px;flex:0 0 34px}.mh2-stat>span{display:grid;gap:2px;min-width:0}.mh2-stat strong{font-size:20px;color:#14213d;line-height:1}.mh2-stat small{font-size:11px;color:#64748b}.mh2-stat>b{margin-left:auto;font-size:25px;color:#1769ff}.mh2-stat.coins{background:#fff7dc;border-color:#ffe7a4}.mh2-stat.coins>svg{color:#f59e0b}.mh2-stat.score{background:#edf5ff;border-color:#cfe3ff}.mh2-stat.score>svg{color:#fbbf24;fill:#fbbf24}.mh2-stat-rank{background:#ddf7ff;border-color:#b7edf8}.mh2-stat-rank>svg{color:#22b8e6}.mh2-stat.streak{background:#fff0db;border-color:#ffd8a1}.mh2-stat.streak>svg{color:#ff9f1c;fill:#ff9f1c}
+.mh2-arena{position:relative;display:block;width:calc(100% - 32px);min-height:128px;margin:14px 16px 0;overflow:hidden;border:0;border-radius:23px;background:linear-gradient(120deg,#1246b8,#1769ff 55%,#38bdf8);color:#fff;text-align:left;box-shadow:0 9px 20px #1769ff2e}.mh2-arena>div{position:relative;z-index:2;padding:16px}.mh2-arena span{display:flex;align-items:center;gap:5px;font-size:12px;font-weight:900}.mh2-arena h2{margin:4px 0;font-size:28px;font-style:italic;letter-spacing:.02em}.mh2-arena p{margin:0 0 9px;color:#fff;font-size:12px;font-weight:800}.mh2-arena strong{display:inline-flex;align-items:center;gap:10px;padding:8px 13px;border-radius:999px;background:#ffd54f;color:#14213d;font-size:12px}.mh2-arena strong b{font-size:18px}.mh2-arena img{position:absolute;right:-16px;bottom:-35px;width:178px;height:178px;object-fit:contain;filter:drop-shadow(0 8px 6px #092b7b55)}.mh2-dots{display:flex;justify-content:center;gap:8px;padding:12px}.mh2-dots i{width:9px;height:9px;border-radius:50%;background:#c9d7ed}.mh2-dots i.active{width:25px;border-radius:99px;background:#1769ff}
+.mh2-library,.mh2-quick{padding:0 16px}.mh2-section-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:2px 0 11px}.mh2-section-title h2,.mh2-quick h2{display:flex;align-items:center;gap:8px;margin:0;color:#14213d;font-size:21px}.mh2-section-title h2 svg{color:#1769ff}.mh2-section-title button{border:0;background:none;color:#1769ff;font-weight:900;font-size:12px}.mh2-library-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mh2-library-grid button{display:flex;align-items:center;gap:9px;min-height:83px;padding:11px;border:1px solid transparent;border-radius:19px;text-align:left}.mh2-library-grid button>span{display:grid;place-items:center;width:40px;height:40px;flex:0 0 40px;border-radius:13px;color:#fff}.mh2-library-grid button>div{display:grid;gap:4px;min-width:0}.mh2-library-grid strong{font-size:14px;color:#14213d}.mh2-library-grid small{font-size:10px;color:#64748b}.mh2-library-grid .podcast{background:#eee9ff;border-color:#ded0ff}.mh2-library-grid .podcast>span{background:#7138f5}.mh2-library-grid .videos{background:#ffe7e2;border-color:#ffc9c0}.mh2-library-grid .videos>span{background:#f43f5e}.mh2-quick{padding-top:18px;padding-bottom:24px}.mh2-quick h2{margin-bottom:11px}.mh2-quick h2 svg{color:#ff9f1c}.mh2-quick>div{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.mh2-quick button{display:grid;justify-items:center;gap:6px;padding:10px 4px;border:0;background:none;color:#14213d}.mh2-quick button svg{width:29px;height:29px;padding:9px;box-sizing:content-box;border-radius:15px}.mh2-quick button:nth-child(1) svg{color:#1769ff;background:#dceaff}.mh2-quick button:nth-child(2) svg{color:#ff9f1c;background:#fff0db}.mh2-quick button:nth-child(3) svg{color:#7138f5;background:#eee5ff}.mh2-quick button:nth-child(4) svg{color:#22b8e6;background:#ddf7ff}.mh2-quick span{font-size:10px;font-weight:900;text-align:center}
+@media(max-width:370px){.mh2-actions button{width:36px;height:36px}.mh2-profile>.animal-skin{width:46px;height:46px;flex-basis:46px}.mh2-hero{min-height:168px;padding-left:15px}.mh2-hero h1{font-size:31px}.mh2-progress{width:155px}.mh2-progress-value{left:173px}.mh2-hero-art img{width:160px;height:160px}.mh2-stat{padding:9px 7px}.mh2-stat>svg{width:29px;height:29px;flex-basis:29px}.mh2-stat strong{font-size:17px}.mh2-arena img{width:155px;height:155px}}
+@media(min-width:761px){.mobile-home-2{display:none!important}}
+@media(max-width:760px){.home-page-shell{padding:0 0 86px!important;max-width:none!important}.home-page-shell>.home-desktop-content{display:none!important}.home-page-shell>.mobile-home-2{display:block!important}}
+@media(prefers-reduced-motion:reduce){.mobile-home-2 *{transition:none!important}}
+
+/* Keep the existing layout; use smoother, shallower surfaces, per the final design request. */
+.mobile-home-2 button{border-radius:22px;transition:box-shadow .15s ease,background .15s ease}
+.mh2-actions button{border:0;border-radius:16px;background:linear-gradient(180deg,#f5f9ff,#e8f1ff);box-shadow:inset 0 1px 0 #fff,0 3px 10px #174fbd12}
+.mh2-hero,.mh2-arena{border-radius:28px;box-shadow:0 5px 16px #1769ff20}
+.mh2-hero-copy>button{min-height:44px;padding-block:7px;border-radius:999px;background:linear-gradient(180deg,#fff,#f0f7ff);box-shadow:inset 0 1px 0 #fff,0 2px 5px #1246b81c}
+.mh2-stat,.mh2-library-grid button{border:0;border-radius:24px;box-shadow:inset 0 1px 0 #ffffffb0,0 3px 10px #31538a0a}
+.mh2-arena strong{border-radius:999px;box-shadow:inset 0 1px 0 #fff5,0 2px 5px #173a6c14}
+.mh2-library-grid button>span,.mh2-quick button svg{border-radius:16px;box-shadow:inset 0 1px 0 #ffffff60,0 2px 6px #31538a0b}
+.mh2-hero-art img{bottom:-26px;right:0;width:190px;height:225px;object-position:top}
+.mh2-arena img{bottom:-46px;right:-5px;width:173px;height:196px;object-position:top}
+@media(max-width:370px){.mh2-hero-art img{width:160px;height:190px;bottom:-14px}.mh2-arena img{width:149px;height:178px;bottom:-38px}}
+@media(prefers-reduced-motion:reduce){.mobile-home-2 button{transition:none}}
+/* Shallower cards and controls, keeping their original content and placement. */
+.mh2-stat{min-height:68px;padding:9px 11px;box-shadow:0 2px 7px #31538a08}
+.mh2-library-grid button{min-height:72px;padding:9px 11px;box-shadow:0 2px 7px #31538a08}
+.mh2-library-grid button>span{width:36px;height:36px;flex-basis:36px;box-shadow:inset 0 1px 0 #ffffff35}
+.mh2-actions button{min-width:44px;min-height:44px;box-shadow:0 2px 6px #174fbd0d}
+.mh2-hero-copy>button,.mh2-arena strong{box-shadow:0 1px 4px #1246b814}
+.mh2-quick button svg{box-shadow:none}
+
+/* Small original 3D icons use the existing icon slots. */
+.mh2-icon{display:block;object-fit:contain;flex-shrink:0;pointer-events:none}
+.mh2-actions .mh2-icon{width:31px;height:31px}
+.mh2-stat>.mh2-icon{width:34px;height:34px;flex:0 0 34px}
+.mh2-library-grid button>span>.mh2-icon{width:34px;height:34px}
+.mh2-library-grid .podcast>span,.mh2-library-grid .videos>span{background:transparent;box-shadow:none}
+.mh2-quick button>.mh2-icon{width:47px;height:47px;padding:5px;border-radius:16px;background:#e8f2ff}
+.mh2-quick button:nth-child(2)>.mh2-icon{background:#fff4d6}.mh2-quick button:nth-child(3)>.mh2-icon{background:#f1eaff}.mh2-quick button:nth-child(4)>.mh2-icon{background:#e5f8fd}
+@media(max-width:370px){.mh2-actions{gap:4px}.mh2-profile{gap:6px}.mh2-profile strong{max-width:100px;font-size:16px}.mh2-profile small{font-size:11px}.mh2-stat>.mh2-icon{width:29px;height:29px;flex-basis:29px}}
+
+.mh2-carousel{min-width:0;touch-action:pan-y;outline-offset:3px}
+.mh2-carousel .mh2-arena{min-height:154px;margin-bottom:0}
+.mh2-carousel .mh2-arena>div{width:65%;padding-right:0}
+.mh2-carousel .mh2-arena h2{font-size:clamp(22px,6.4vw,29px);line-height:1.12;letter-spacing:-.02em;text-shadow:0 2px 8px #1250db30}
+.mh2-carousel .mh2-arena>img{width:43%;height:174px;right:-3px;bottom:-26px;object-fit:contain;object-position:bottom;pointer-events:none}
+.mh2-carousel .mh2-arena>div>span{font-size:10px;gap:4px;flex-wrap:wrap}
+.mh2-carousel .mh2-arena p{max-width:190px;line-height:1.4;font-size:11px}
+.mh2-hot{display:inline-flex;align-items:center;gap:2px;border-radius:20px;padding:3px 5px;background:#ff6b252b;color:#ffe493;font-size:8px;font-style:normal}
+.mh2-carousel .seasonal-vs{background:linear-gradient(120deg,#1244c6,#0866ff 60%,#66d4f4)}
+.mh2-carousel .seasonal-shadowing{background:linear-gradient(120deg,#5c4bd8,#5379ed 61%,#8ed6ff)}
+.mh2-carousel .seasonal-listening{background:linear-gradient(120deg,#315cd9,#087ee9 61%,#6cc8ec)}
+.mh2-season-spark{position:absolute;display:block!important;background:#ffffff50;border-radius:50%;pointer-events:none}
+.season-one{width:96px;height:96px;right:-22px;top:-18px}.season-two{width:42px;height:42px;right:115px;bottom:-13px}
+.mh2-carousel-controls{display:flex;align-items:center;justify-content:center;gap:2px;margin:0 16px}
+.mh2-carousel-controls .mh2-dots{padding:0;gap:0;display:flex;justify-content:center}
+.mh2-dots button,.mh2-carousel-arrow,.mh2-carousel-pause{display:grid;place-items:center;width:44px;height:44px;min-width:44px;min-height:44px;border:0;background:transparent;color:#62789e;padding:0;border-radius:14px}
+.mh2-dots button>span{display:block;width:8px;height:8px;background:#c9d7ed;border-radius:50%;transition:width .2s,background .2s}
+.mh2-dots button.active>span{width:23px;border-radius:99px;background:#0866ff}
+.mh2-carousel-arrow:hover,.mh2-carousel-pause:hover{background:#e8f2ff;color:#0866ff}
+.mh2-carousel-pause{margin-left:4px;color:#8a9abb}
+.mh2-library-grid button>div{flex:1;min-width:0}.mh2-library-grid strong{font-size:clamp(12px,3.4vw,14px);line-height:1.2}
+.mh2-quick>div{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.mh2-quick button{min-width:0;min-height:78px;padding:8px 3px;align-content:start}
+.mh2-quick span{font-size:11px;line-height:1.3;max-width:105px}
+@media(min-width:500px) and (max-width:760px){.mh2-quick>div{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:360px){.mh2-carousel .mh2-arena{min-height:151px}.mh2-carousel .mh2-arena>div{width:67%;padding-left:13px}.mh2-carousel .mh2-arena strong{font-size:10px;padding:8px 10px}.mh2-carousel .mh2-arena p{max-width:155px}.mh2-carousel .mh2-arena>img{width:42%;height:157px}}
+@media(prefers-reduced-motion:reduce){.mh2-dots button>span{transition:none}}
+
+.mh2-carousel .mh2-arena{display:flex;align-items:center;height:176px;min-height:176px}
+.mh2-carousel .mh2-arena>div{padding-block:14px}
+.mh2-carousel .mh2-arena>img{height:190px;width:46%;bottom:-12px;right:-7px}
+@media(max-width:360px){.mh2-carousel .mh2-arena{height:176px;min-height:176px}.mh2-carousel .mh2-arena>img{height:174px;width:44%;bottom:-9px}}
+
+.mh2-quick>.mh2-all-pages{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;min-height:46px;margin-top:12px;padding:8px 14px;background:#e8f2ff;color:#0866ff;border-radius:18px;font-weight:800;font-size:12px}
+.mh2-all-pages>.mh2-icon{width:27px;height:27px}.mh2-all-pages>span{margin-left:auto;font-size:19px}
+
+.mh2-stat-rank{text-decoration:none;color:inherit;cursor:pointer}
+
+/* Avoid the global .rank text styles that shrink unrelated ranking numbers. */
+.mh2-stat-grid>.mh2-stat-rank{grid-column:1;grid-row:2;display:grid;grid-template-columns:clamp(30px,8.5vw,36px) minmax(0,1fr) 20px;gap:6px;align-items:center;width:100%;min-width:0;padding:9px 10px;box-sizing:border-box;background:linear-gradient(135deg,#edfdff,#d1f5fb);border-radius:24px}
+.mh2-stat-rank>.mh2-icon{width:100%;height:36px;min-width:0}
+.mh2-stat-rank>span{min-width:0;gap:3px}.mh2-stat-rank strong{font-size:clamp(16px,4.2vw,19px);line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mh2-stat-rank small{font-size:11px;line-height:1.15;color:#56627f}
+.mh2-stat-rank>b{display:grid;place-items:center;width:20px;height:24px;margin:0;border-radius:50%;background:#ffffffb8;color:#1250db;font-size:24px;line-height:1;box-shadow:0 2px 7px #2b83b51a}

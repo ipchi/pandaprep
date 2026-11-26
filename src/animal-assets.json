@@ -1,0 +1,207 @@
+{
+  "collection": "https://github.com/microsoft/fluentui-emoji",
+  "license": "MIT",
+  "copyright": "Copyright (c) Microsoft Corporation.",
+  "skins": {
+    "panda": {
+      "name": "Panda",
+      "emoji": "🐼",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Panda/3D/panda_3d.png"
+    },
+    "fox": {
+      "name": "Tulki",
+      "emoji": "🦊",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Fox/3D/fox_3d.png"
+    },
+    "frog": {
+      "name": "Qurbaqa",
+      "emoji": "🐸",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Frog/3D/frog_3d.png"
+    },
+    "koala": {
+      "name": "Koala",
+      "emoji": "🐨",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Koala/3D/koala_3d.png"
+    },
+    "tiger": {
+      "name": "Yo‘lbars",
+      "emoji": "🐯",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Tiger%20face/3D/tiger_face_3d.png"
+    },
+    "penguin": {
+      "name": "Pingvin",
+      "emoji": "🐧",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Penguin/3D/penguin_3d.png"
+    },
+    "wolf": {
+      "name": "Bo‘ri",
+      "emoji": "🐺",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Wolf/3D/wolf_3d.png"
+    },
+    "cat": {
+      "name": "Mushuk",
+      "emoji": "🐱",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cat%20face/3D/cat_face_3d.png"
+    },
+    "dog": {
+      "name": "Kuchuk",
+      "emoji": "🐶",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Dog%20face/3D/dog_face_3d.png"
+    },
+    "rabbit": {
+      "name": "Quyon",
+      "emoji": "🐰",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rabbit%20face/3D/rabbit_face_3d.png"
+    },
+    "lion": {
+      "name": "Arslon",
+      "emoji": "🦁",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Lion/3D/lion_3d.png"
+    },
+    "bear": {
+      "name": "Ayiq",
+      "emoji": "🐻",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bear/3D/bear_3d.png"
+    },
+    "hamster": {
+      "name": "Xomyak",
+      "emoji": "🐹",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Hamster/3D/hamster_3d.png"
+    },
+    "raccoon": {
+      "name": "Yenot",
+      "emoji": "🦝",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Raccoon/3D/raccoon_3d.png"
+    },
+    "monkey": {
+      "name": "Maymun",
+      "emoji": "🐵",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Monkey%20face/3D/monkey_face_3d.png"
+    },
+    "mouse": {
+      "name": "Sichqon",
+      "emoji": "🐭",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Mouse%20face/3D/mouse_face_3d.png"
+    },
+    "pig": {
+      "name": "Cho‘chqa",
+      "emoji": "🐷",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Pig%20face/3D/pig_face_3d.png"
+    },
+    "cow": {
+      "name": "Sigir",
+      "emoji": "🐮",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cow%20face/3D/cow_face_3d.png"
+    },
+    "polarbear": {
+      "name": "Oq ayiq",
+      "emoji": "🐻‍❄️",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Polar%20bear/3D/polar_bear_3d.png"
+    },
+    "unicorn": {
+      "name": "Yakkashox",
+      "emoji": "🦄",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Unicorn/3D/unicorn_3d.png"
+    },
+    "dragon": {
+      "name": "Ajdarho",
+      "emoji": "🐲",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Dragon%20face/3D/dragon_face_3d.png"
+    },
+    "owl": {
+      "name": "Boyqush",
+      "emoji": "🦉",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Owl/3D/owl_3d.png"
+    },
+    "eagle": {
+      "name": "Burgut",
+      "emoji": "🦅",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Eagle/3D/eagle_3d.png"
+    },
+    "duck": {
+      "name": "O‘rdak",
+      "emoji": "🦆",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Duck/3D/duck_3d.png"
+    },
+    "chicken": {
+      "name": "Tovuq",
+      "emoji": "🐔",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Chicken/3D/chicken_3d.png"
+    },
+    "parrot": {
+      "name": "To‘tiqush",
+      "emoji": "🦜",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Parrot/3D/parrot_3d.png"
+    },
+    "peacock": {
+      "name": "Tovus",
+      "emoji": "🦚",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Peacock/3D/peacock_3d.png"
+    },
+    "flamingo": {
+      "name": "Flamingo",
+      "emoji": "🦩",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Flamingo/3D/flamingo_3d.png"
+    },
+    "hedgehog": {
+      "name": "Tipratikan",
+      "emoji": "🦔",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Hedgehog/3D/hedgehog_3d.png"
+    },
+    "otter": {
+      "name": "Suv qunduzi",
+      "emoji": "🦦",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Otter/3D/otter_3d.png"
+    },
+    "sloth": {
+      "name": "Yalqov",
+      "emoji": "🦥",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Sloth/3D/sloth_3d.png"
+    },
+    "beaver": {
+      "name": "Qunduz",
+      "emoji": "🦫",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Beaver/3D/beaver_3d.png"
+    },
+    "deer": {
+      "name": "Kiyik",
+      "emoji": "🦌",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Deer/3D/deer_3d.png"
+    },
+    "giraffe": {
+      "name": "Jirafa",
+      "emoji": "🦒",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Giraffe/3D/giraffe_3d.png"
+    },
+    "elephant": {
+      "name": "Fil",
+      "emoji": "🐘",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Elephant/3D/elephant_3d.png"
+    },
+    "hippo": {
+      "name": "Begemot",
+      "emoji": "🦛",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Hippopotamus/3D/hippopotamus_3d.png"
+    },
+    "rhino": {
+      "name": "Karkidon",
+      "emoji": "🦏",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Rhinoceros/3D/rhinoceros_3d.png"
+    },
+    "crocodile": {
+      "name": "Timsoh",
+      "emoji": "🐊",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Crocodile/3D/crocodile_3d.png"
+    },
+    "turtle": {
+      "name": "Toshbaqa",
+      "emoji": "🐢",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Turtle/3D/turtle_3d.png"
+    },
+    "octopus": {
+      "name": "Sakkizoyoq",
+      "emoji": "🐙",
+      "image": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Octopus/3D/octopus_3d.png"
+    }
+  }
+}

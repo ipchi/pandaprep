@@ -1,0 +1,5 @@
+export interface PremiumDatabase {get(key:string):Promise<any>;keys?(prefix?:string):Promise<string[]>;change(key:string,fn:(value:any)=>any|Promise<any>,initial?:any):Promise<any>}
+export interface PremiumContext {learnerId:string;account:Record<string,unknown>|null;session?:Record<string,unknown>;token?:string}
+export interface PremiumPaymentProvider {id:string;verifyWebhook(request:Request):Promise<{verified:boolean;id:string;paymentId:string;externalReference?:string;amount:number;currency:string;type:'verified'|'refunded'|'chargeback'|'failed'}|null>}
+export interface PremiumOptions {now?:()=>number;adminIds?:string[];adminPublicIds?:string[];adminNomination?:{rank:number;animal:string;origin:string;requestedAt:string}|null;starsCreditPublicIds?:string[];starsCreditNomination?:{key:string;rank:number;origin:string;requestedAt:string;publicId?:string;name?:string;animal?:string}|null;telegramUsername?:string;paymentProvider?:PremiumPaymentProvider|null;founderCutoff?:number|null}
+export function makePremiumApi(db:PremiumDatabase,options?:PremiumOptions):{handle:(request:Request,context?:PremiumContext|null)=>Promise<Response|null>};

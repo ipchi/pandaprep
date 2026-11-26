@@ -1,0 +1,11 @@
+.ielts-sentence-upgrade .ielts-upgrade-grid label{min-width:0}
+.ielts-sentence-upgrade .ielts-upgrade-grid textarea{min-height:72px;margin-top:8px}
+.original-upgrade{background:#fff4f5;border-color:#ffcdd2}
+.corrected-upgrade{background:#edfff2;border-color:#bff3cd}
+.ielts-word-change{border-radius:4px;padding:1px 3px}
+.original-upgrade .ielts-word-change{background:#ffcdd2;color:#a62230}
+.corrected-upgrade .ielts-word-change{background:#bff3cd;color:#166534}
+.ielts-upgrade-legend{display:flex;gap:15px;flex-wrap:wrap;margin-top:10px;color:#6e7f99;font-size:10px;font-weight:750}
+.ielts-upgrade-legend span{display:flex;align-items:center;gap:5px}
+.ielts-upgrade-legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.ielts-upgrade-legend .red-word{background:#ffcdd2}.ielts-upgrade-legend .green-word{background:#bff3cd}

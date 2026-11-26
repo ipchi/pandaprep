@@ -1,0 +1,179 @@
+[
+  {
+    "id": "diamond",
+    "name": "Diamond Badge",
+    "sourceUrl": "https://rive.app/marketplace/545-1023-diamond-badge/",
+    "author": null,
+    "localPath": null,
+    "license": {
+      "id": null,
+      "url": null,
+      "verified": false,
+      "commercialUse": null,
+      "attributionRequired": null,
+      "evidence": "Listing unavailable via web and built-in browser unavailable; no license assumption"
+    },
+    "stateMachine": null,
+    "animation": null,
+    "artboard": null,
+    "status": "asset-pending",
+    "reason": "A permitted downloadable .riv file has not been obtained; purchase disabled",
+    "verifiedAt": "2026-10-12",
+    "performance": {
+      "lazy": true,
+      "pauseOffscreen": true,
+      "pauseHidden": true,
+      "maxPixelRatio": 1.5,
+      "maxConcurrent": 2,
+      "reducedMotion": "static"
+    }
+  },
+  {
+    "id": "tag-label",
+    "name": "Animated Badge / Tag Label",
+    "sourceUrl": "https://rive.app/marketplace/18291-34330-badge-taglabel-animation-light-theme/",
+    "author": null,
+    "localPath": null,
+    "license": {
+      "id": null,
+      "url": null,
+      "verified": false,
+      "commercialUse": null,
+      "attributionRequired": null,
+      "evidence": "Listing unavailable via web and built-in browser unavailable; no license assumption"
+    },
+    "stateMachine": null,
+    "animation": null,
+    "artboard": null,
+    "status": "asset-pending",
+    "reason": "A permitted downloadable .riv file has not been obtained; purchase disabled",
+    "verifiedAt": "2026-10-12",
+    "performance": {
+      "lazy": true,
+      "pauseOffscreen": true,
+      "pauseHidden": true,
+      "maxPixelRatio": 1.5,
+      "maxConcurrent": 2,
+      "reducedMotion": "static"
+    }
+  },
+  {
+    "id": "premium",
+    "name": "Premium Badge",
+    "sourceUrl": "https://rive.app/marketplace/20147-37907-premium-badge/",
+    "author": null,
+    "localPath": null,
+    "license": {
+      "id": null,
+      "url": null,
+      "verified": false,
+      "commercialUse": null,
+      "attributionRequired": null,
+      "evidence": "Listing unavailable via web and built-in browser unavailable; no license assumption"
+    },
+    "stateMachine": null,
+    "animation": null,
+    "artboard": null,
+    "status": "asset-pending",
+    "reason": "A permitted downloadable .riv file has not been obtained; purchase disabled",
+    "verifiedAt": "2026-10-12",
+    "performance": {
+      "lazy": true,
+      "pauseOffscreen": true,
+      "pauseHidden": true,
+      "maxPixelRatio": 1.5,
+      "maxConcurrent": 2,
+      "reducedMotion": "static"
+    }
+  },
+  {
+    "id": "crown",
+    "name": "Crown",
+    "sourceUrl": "https://rive.app/marketplace/27197-51363-crown/",
+    "author": "tavanigiacomo",
+    "localPath": null,
+    "license": {
+      "id": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "verified": true,
+      "commercialUse": true,
+      "attributionRequired": true,
+      "evidence": "Marketplace lists CC BY and links Attribution 4.0"
+    },
+    "stateMachine": "Crown_State_Machine",
+    "animation": null,
+    "artboard": "Artboard",
+    "status": "asset-pending",
+    "reason": "A permitted downloadable .riv file has not been obtained; purchase disabled",
+    "verifiedAt": "2026-10-12",
+    "performance": {
+      "lazy": true,
+      "pauseOffscreen": true,
+      "pauseHidden": true,
+      "maxPixelRatio": 1.5,
+      "maxConcurrent": 2,
+      "reducedMotion": "static"
+    },
+    "previewUrl": "https://editor.rive.app/preview/27197-51363-crown/38268642?animation=Crown_State_Machine&artboard=Artboard&mode=animate"
+  },
+  {
+    "id": "sobo",
+    "name": "Sobo",
+    "sourceUrl": "https://rive.app/marketplace/28761-54484-sobo/",
+    "author": "Patgrivet",
+    "localPath": null,
+    "license": {
+      "id": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "verified": true,
+      "commercialUse": true,
+      "attributionRequired": true,
+      "evidence": "Marketplace lists CC BY and links Attribution 4.0"
+    },
+    "stateMachine": "State Machine 1",
+    "animation": null,
+    "artboard": "SOBO-Marketplace",
+    "status": "asset-pending",
+    "reason": "A permitted downloadable .riv file has not been obtained; purchase disabled",
+    "verifiedAt": "2026-10-12",
+    "performance": {
+      "lazy": true,
+      "pauseOffscreen": true,
+      "pauseHidden": true,
+      "maxPixelRatio": 1.5,
+      "maxConcurrent": 2,
+      "reducedMotion": "static"
+    },
+    "previewUrl": "https://editor.rive.app/preview/28761-54484-sobo/46659417?animation=State+Machine+1&artboard=SOBO-Marketplace&mode=animate"
+  },
+  {
+    "id": "panda",
+    "name": "Panda",
+    "sourceUrl": "https://rive.app/marketplace/12764-24189-panda/",
+    "author": "samitas",
+    "localPath": null,
+    "license": {
+      "id": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "verified": true,
+      "commercialUse": true,
+      "attributionRequired": true,
+      "evidence": "Marketplace lists CC BY and links Attribution 4.0"
+    },
+    "stateMachine": "State Machine 1",
+    "animation": null,
+    "artboard": "Artboard",
+    "status": "asset-pending",
+    "reason": "A permitted downloadable .riv file has not been obtained; purchase disabled",
+    "verifiedAt": "2026-10-12",
+    "performance": {
+      "lazy": true,
+      "pauseOffscreen": true,
+      "pauseHidden": true,
+      "maxPixelRatio": 1.5,
+      "maxConcurrent": 2,
+      "reducedMotion": "static"
+    },
+    "previewUrl": "https://editor.rive.app/preview/12764-24189-panda/10858955?animation=State+Machine+1&artboard=Artboard&mode=animate"
+  }
+]

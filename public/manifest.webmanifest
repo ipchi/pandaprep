@@ -1,0 +1,13 @@
+{
+  "name": "PandaPrep",
+  "short_name": "PandaPrep",
+  "description": "PandaPrep — o‘ynab o‘rganing.",
+  "start_url": "/#home",
+  "display": "standalone",
+  "background_color": "#FAF8FF",
+  "theme_color": "#3159D9",
+  "icons": [
+    {"src": "/logo.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/logo.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

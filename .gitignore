@@ -1,0 +1,17 @@
+node_modules/
+.data/
+dist/
+.sites-runtime/
+.cache/
+test-results/
+*.log
+.env*
+!.env.example
+
+.DS_Store
+*.tsbuildinfo
+
+# Native signing material is never source code.
+*.keystore
+*.p12
+*.mobileprovision

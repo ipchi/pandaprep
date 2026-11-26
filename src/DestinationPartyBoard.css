@@ -1,0 +1,30 @@
+/* Live teacher board: status cards should read like a calm dashboard, not a raw list. */
+.teacher-board-students article {
+  grid-template-columns: 46px minmax(0, 1fr) auto;
+  padding: 14px 15px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #fff, #f8fbff);
+  box-shadow: 0 6px 15px #36558d0d;
+}
+.teacher-board-students article.has-answered {
+  background: linear-gradient(135deg, #eef6ff, #f7fbff);
+  box-shadow: 0 7px 18px #2f80ed1c;
+}
+.teacher-board-students .animal-skin {
+  width: 46px;
+  height: 46px;
+  flex-basis: 46px;
+  filter: drop-shadow(0 4px 4px #315ac826);
+}
+.teacher-board-students strong { font-size: 14px; color: #1e335d; }
+.teacher-board-students b {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #eef3fb;
+  color: #94a3bd;
+  font-size: 15px;
+}
+.teacher-board-students article.has-answered b { background: #d8edff; color: #1769ff; }

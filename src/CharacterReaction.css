@@ -1,0 +1,61 @@
+.character-reaction{display:flex;justify-content:flex-end;position:relative;z-index:20;min-height:0;width:min(100%,980px);margin:0 auto 14px;pointer-events:none}
+.game-page{position:relative}
+.game-page > .character-reaction{position:absolute;top:168px;right:18px;width:min(280px,28%);z-index:30;margin:0;pointer-events:none}
+.game-page .game-main > .character-reaction{display:none}
+.character-reaction-bubble{position:relative;display:flex;align-items:center;gap:10px;width:min(100%,510px);padding:8px 14px 8px 8px;border:1px solid #e2d5fa;border-radius:24px;background:#fff;box-shadow:0 12px 30px #7138f529;color:#3d285d;pointer-events:auto;animation:character-reaction-in .28s cubic-bezier(.2,.8,.2,1) both}
+.game-page > .character-reaction .character-reaction-bubble{display:block;width:100%;padding:8px 8px 10px;border-radius:22px;text-align:center;background:#fffdfdE8;backdrop-filter:blur(8px)}
+.game-page > .character-reaction .character-reaction-copy{padding:0 8px}
+.popout-avatar{position:relative;display:block;flex:0 0 180px;width:180px;height:190px;isolation:isolate;overflow:visible;transform:translate3d(0,0,0);animation:popout-float 4.2s ease-in-out infinite}
+.popout-avatar-portal{position:absolute;z-index:0;left:8%;right:8%;top:18%;bottom:5%;border-radius:50%;background:radial-gradient(circle at 33% 24%,#b99aff 0%,#7c4de8 42%,#4522a2 76%,#241254 100%);box-shadow:inset 0 0 0 5px #ffffff2b,inset 0 -18px 24px #1f0e5a66,0 18px 26px #3f258a45;transform:rotate(-4deg);-webkit-mask-image:linear-gradient(to bottom,#000 0 84%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0 84%,transparent 100%)}
+.popout-avatar-portal::before{content:'';position:absolute;inset:8%;border-radius:50%;border:1px solid #ffffff42;box-shadow:0 0 22px #d8c5ff55}
+.popout-avatar-shadow{position:absolute;z-index:1;left:14%;right:14%;bottom:0;height:18%;border-radius:50%;background:#24144b78;filter:blur(11px);transform:translate3d(0,5px,0) scaleX(.9);opacity:.75;animation:popout-shadow 4.2s ease-in-out infinite}
+.popout-avatar img{position:absolute;z-index:2;inset:0;width:100%;height:100%;object-fit:contain;display:block;background:transparent;border:0;border-radius:0;transform:translate3d(0,-5%,0) scale(1.08);filter:drop-shadow(0 13px 8px #20124755) drop-shadow(0 24px 18px #3c208633);animation:popout-character 4.2s ease-in-out infinite}
+.popout-avatar-foreground{display:none}
+.popout-avatar-foreground::after{content:'';position:absolute;left:13%;right:13%;top:15%;height:3px;border-radius:50%;background:#ffffff55;filter:blur(1px)}
+.popout-avatar-correct .popout-avatar-portal{background:radial-gradient(circle at 34% 24%,#c4f5dc,#5ecf9a 47%,#1d8c73 78%,#0b4f4c)}
+.popout-avatar-wrong .popout-avatar-portal{background:radial-gradient(circle at 34% 24%,#ffd1db,#e56a9a 45%,#9e3472 78%,#551d55)}
+.dv-shell{position:relative}
+.dv-flash-wrap{position:relative}
+.dv-shell > .character-reaction,.dv-session > .character-reaction{position:absolute;top:42px;right:18px;width:245px;margin:0;z-index:25;pointer-events:none}
+.dv-flash-wrap > .character-reaction{position:absolute;top:-4px;right:-270px;width:245px;margin:0;z-index:25;pointer-events:none}
+.dv-shell > .character-reaction .character-reaction-bubble,.dv-session > .character-reaction .character-reaction-bubble{display:block;width:100%;padding:4px 5px 8px;text-align:center;background:#ffffffed;backdrop-filter:blur(8px)}
+.dv-shell > .character-reaction .popout-avatar,.dv-session > .character-reaction .popout-avatar{width:150px;height:160px;margin:0 auto}
+.dv-shell > .character-reaction .character-reaction-copy,.dv-session > .character-reaction .character-reaction-copy{padding:0 5px}
+.character-reaction-copy{display:flex;min-width:0;flex-direction:column;gap:6px;padding-right:4px}
+.character-reaction-copy strong{color:#7138f5;font:900 14px 'Nunito',sans-serif;letter-spacing:.02em}
+.character-reaction-copy span{font:800 15px/1.45 'Nunito',sans-serif;color:#4b3761}
+.character-reaction-close{position:absolute;right:8px;top:7px;z-index:1;width:26px;height:26px;border:0;border-radius:50%;background:#f1ebff;color:#7138f5;font-size:19px;line-height:1;cursor:pointer}
+.character-reaction-close:hover{background:#e5d9ff}
+@keyframes character-reaction-in{from{opacity:0;transform:scale(.8) translateY(12px)}to{opacity:1;transform:scale(1) translateY(0)}}
+@keyframes popout-float{0%,100%{transform:translate3d(0,0,0) rotate(-.6deg)}50%{transform:translate3d(0,-5px,0) rotate(.7deg)}}
+@keyframes popout-character{0%,100%{transform:translate3d(0,-5%,0) scale(1.08) rotate(-.2deg)}50%{transform:translate3d(0,-7%,0) scale(1.09) rotate(.5deg)}}
+@keyframes popout-shadow{0%,100%{transform:translate3d(0,5px,0) scaleX(.9);opacity:.72}50%{transform:translate3d(0,8px,0) scaleX(.78);opacity:.52}}
+@media(max-width:700px){.character-reaction{justify-content:center;width:100%;margin:0 0 12px}.character-reaction-bubble{width:min(100%,430px);gap:8px;padding:5px 28px 5px 5px;border-radius:20px}.popout-avatar{flex-basis:120px;width:120px;height:130px}.character-reaction-copy strong{font-size:12px}.character-reaction-copy span{font-size:12px;line-height:1.4}.character-reaction-close{right:6px;top:6px;width:23px;height:23px;font-size:17px}.game-page > .character-reaction{position:relative;top:auto;right:auto;width:100%;margin:0 0 12px}.game-page > .character-reaction .character-reaction-bubble{display:flex;width:min(100%,430px);margin:0 auto;text-align:left;background:#fff}}
+@media(max-width:700px){.dv-shell > .character-reaction,.dv-session > .character-reaction,.dv-flash-wrap > .character-reaction{position:relative;top:auto;right:auto;width:100%;margin:0 0 10px}.dv-shell > .character-reaction .character-reaction-bubble,.dv-session > .character-reaction .character-reaction-bubble,.dv-flash-wrap > .character-reaction .character-reaction-bubble{display:flex;width:min(100%,430px);margin:0 auto;text-align:left}.dv-shell > .character-reaction .popout-avatar,.dv-session > .character-reaction .popout-avatar,.dv-flash-wrap > .character-reaction .popout-avatar{width:120px;height:130px;margin:0}}
+@media(prefers-reduced-motion:reduce){.character-reaction-bubble{animation:none}}
+
+/* The mascot sits in the question's open space; never wrap it in a second card. */
+.game-page > .character-reaction .character-reaction-bubble,
+.dv-session > .character-reaction .character-reaction-bubble,
+.dv-shell > .character-reaction .character-reaction-bubble{
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+  backdrop-filter:none!important;
+  padding:0!important;
+  border-radius:0!important;
+}
+.game-page > .character-reaction .character-reaction-copy,
+.dv-session > .character-reaction .character-reaction-copy,
+.dv-shell > .character-reaction .character-reaction-copy{background:transparent;padding:0 4px}
+
+/* Ordinary quiz card: keep the reaction inside the card's right edge. */
+@media(min-width:901px){.game-page > .character-reaction{top:225px;right:245px;width:190px}.game-page > .character-reaction .popout-avatar{width:160px;height:170px;margin-left:auto;margin-right:0}}
+@media(min-width:701px) and (max-width:900px){.game-page > .character-reaction{top:220px;right:205px;width:170px}.game-page > .character-reaction .popout-avatar{width:145px;height:155px;margin-left:auto;margin-right:0}}
+@media(max-width:700px){.game-page > .character-reaction{position:absolute;top:205px;right:7px;left:auto;width:120px;margin:0}.game-page > .character-reaction .popout-avatar{width:108px;height:118px;margin:0 auto}.game-page > .character-reaction .character-reaction-copy{font-size:10px;line-height:1.2;text-align:center}}
+.game-page .question-card{position:relative;overflow:visible;padding-right:128px}
+@media(min-width:701px){.game-page .question-card{padding-right:160px}.game-page > .character-reaction{width:132px;height:110px}.game-page > .character-reaction .character-reaction-bubble{width:132px;height:110px}.game-page > .character-reaction .popout-avatar{width:132px;height:110px}.game-page > .character-reaction .popout-avatar-portal{left:31px;top:2px;width:70px;height:70px}.game-page > .character-reaction .popout-avatar img{left:14px;top:-8px;inset:auto;width:104px;height:90px;transform:none;animation:none}.game-page > .character-reaction .character-reaction-copy{top:78px;right:6px;width:120px;gap:0;font-size:9px;line-height:11px}.game-page > .character-reaction .character-reaction-copy strong{display:block;margin-top:7px;font-size:10px;line-height:10px}.game-page > .character-reaction .character-reaction-copy span{display:block;margin-top:2px;font-size:9px;line-height:11px}}
+@media(max-width:700px){.game-page .question-card{padding-right:145px}.game-page > .character-reaction{top:205px;right:12px;width:124px;height:108px}.game-page > .character-reaction .character-reaction-bubble,.game-page > .character-reaction .popout-avatar{width:124px;height:108px}.game-page > .character-reaction .popout-avatar-portal{left:27px;top:2px;width:70px;height:70px}.game-page > .character-reaction .popout-avatar img{left:10px;top:-7px;inset:auto;width:104px;height:90px;transform:none;animation:none}.game-page > .character-reaction .character-reaction-copy{top:76px;right:2px;width:120px;gap:0;font-size:9px;line-height:11px}}
+@media(min-width:901px){.game-page > .character-reaction{top:292px;right:350px;width:170px;height:150px}.game-page > .character-reaction .character-reaction-bubble{width:170px;height:150px}.game-page > .character-reaction .popout-avatar{width:170px;height:150px}.game-page > .character-reaction .popout-avatar-portal{left:25px;top:12px;width:120px;height:120px}.game-page > .character-reaction .popout-avatar img{left:10px;top:-10px;inset:auto;width:150px;height:132px;transform:none;animation:none}.game-page > .character-reaction .character-reaction-copy{top:126px;right:0;width:150px;gap:0;font-size:9px;line-height:11px}.game-page > .character-reaction .character-reaction-copy strong{font-size:10px;line-height:10px}.game-page > .character-reaction .character-reaction-copy span{font-size:9px;line-height:11px}}
+@media(min-width:901px){.game-page > .character-reaction{top:310px;right:300px;width:210px;height:190px}.game-page > .character-reaction .character-reaction-bubble{width:210px;height:190px}.game-page > .character-reaction .popout-avatar{width:210px;height:190px}.game-page > .character-reaction .popout-avatar-portal{left:30px;top:18px;width:150px;height:150px}.game-page > .character-reaction .popout-avatar img{left:5px;top:-12px;inset:auto;width:200px;height:175px;transform:none;animation:none}.game-page > .character-reaction .character-reaction-copy{top:158px;right:10px;width:190px;gap:0;font-size:10px;line-height:12px}.game-page > .character-reaction .character-reaction-copy strong{font-size:11px;line-height:11px}.game-page > .character-reaction .character-reaction-copy span{font-size:10px;line-height:12px}}
+@media(min-width:901px){.game-page .question-card .question-label{position:relative;z-index:3;padding-right:160px}.game-page > .character-reaction .character-reaction-copy{top:120px}}

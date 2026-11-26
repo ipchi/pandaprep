@@ -1,0 +1,8 @@
+.pss-translation-card{border-color:#bfdbfe;background:linear-gradient(135deg,#eff6ff,#fff 65%,#f5f3ff)}
+.pss-translation-card .pss-section-title{margin-bottom:13px}
+.pss-translation-card .pss-section-title h2{font-size:20px;color:#1d4ed8}
+.pss-close-translation{min-width:34px;min-height:34px!important;padding:5px!important;border:0!important;border-radius:50%!important;background:#dbeafe!important;color:#2563eb!important;font-size:20px!important;line-height:1}
+.pss-translation-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:12px;align-items:center;margin:4px 0 12px;padding:14px 16px;border:1px solid #dbeafe;border-radius:16px;background:#ffffffc9}
+.pss-translation-pair strong{font-size:20px;color:#14213d;overflow-wrap:anywhere}
+.pss-translation-pair span{color:#1e40af;font-size:16px;font-weight:750;line-height:1.6;overflow-wrap:anywhere}
+@media(max-width:560px){.pss-translation-pair{grid-template-columns:1fr;gap:4px}.pss-translation-pair span{font-size:14px}}

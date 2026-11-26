@@ -1,0 +1,9 @@
+import assert from 'node:assert/strict';
+import {makeAuthenticatedApi} from '../server/auth.mjs';
+import {validPassword} from '../server/password-security.mjs';
+import {freshProfile} from '../server/core.mjs';
+const records=new Map();let chain=Promise.resolve();const db={get:async k=>structuredClone(records.get(k)??null),keys:async prefix=>[...records.keys()].filter(k=>k.startsWith(prefix)),change(k,fn,initial=null){const p=chain.then(async()=>{const v=await fn(structuredClone(records.get(k)??initial));if(v!==null)records.set(k,structuredClone(v));return v});chain=p.catch(()=>{});return p}};
+for(const value of ['123456','pattern:0123','abc123'])assert.equal(validPassword(value),true);for(const value of ['12345','pattern:012','pattern:0012','pattern:9999'])assert.equal(validPassword(value),false);
+const handler=makeAuthenticatedApi(db);async function post(token,path,body,expected=200){const r=await handler(new Request('http://localhost/api/auth/password/'+path,{method:'POST',headers:{authorization:'Bearer '+token,'content-type':'application/json',origin:'http://localhost'},body:JSON.stringify(body)}));const v=await r.json();assert.equal(r.status,expected,JSON.stringify(v));return v}
+for(const [i,secret] of ['123456','pattern:0123'].entries()){const token=crypto.randomUUID();records.set('learner:'+token,{...freshProfile(),xp:137});const username='newuser'+i;const set=await post(token,'set',{username,newPassword:secret,confirmPassword:secret});const login=await post(crypto.randomUUID(),'login',{username,password:secret});assert.equal(login.profileId,token);assert.equal(login.profile.xp,137);assert.ok(set.recoveryCode);await post(crypto.randomUUID(),'login',{username,password:secret+'9'},401)}
+console.log('PASS PIN and drawn-pattern creation, secure login, wrong-secret rejection and profile persistence');

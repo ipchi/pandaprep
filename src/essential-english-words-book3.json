@@ -1,0 +1,4359 @@
+{
+  "title": "4000 Essential English Words 3 · English–Uzbek",
+  "source": "Book 3 target words extracted from supplied PDF; Uzbek translations merged from supplied Uzbek-version PDF",
+  "book": 3,
+  "units": [
+    {
+      "id": 1,
+      "title": "Unit 1",
+      "page": 8
+    },
+    {
+      "id": 2,
+      "title": "Unit 2",
+      "page": 14
+    },
+    {
+      "id": 3,
+      "title": "Unit 3",
+      "page": 20
+    },
+    {
+      "id": 4,
+      "title": "Unit 4",
+      "page": 26
+    },
+    {
+      "id": 5,
+      "title": "Unit 5",
+      "page": 32
+    },
+    {
+      "id": 6,
+      "title": "Unit 6",
+      "page": 38
+    },
+    {
+      "id": 7,
+      "title": "Unit 7",
+      "page": 44
+    },
+    {
+      "id": 8,
+      "title": "Unit 8",
+      "page": 50
+    },
+    {
+      "id": 9,
+      "title": "Unit 9",
+      "page": 56
+    },
+    {
+      "id": 10,
+      "title": "Unit 10",
+      "page": 62
+    },
+    {
+      "id": 11,
+      "title": "Unit 11",
+      "page": 68
+    },
+    {
+      "id": 12,
+      "title": "Unit 12",
+      "page": 74
+    },
+    {
+      "id": 13,
+      "title": "Unit 13",
+      "page": 80
+    },
+    {
+      "id": 14,
+      "title": "Unit 14",
+      "page": 86
+    },
+    {
+      "id": 15,
+      "title": "Unit 15",
+      "page": 92
+    },
+    {
+      "id": 16,
+      "title": "Unit 16",
+      "page": 98
+    },
+    {
+      "id": 17,
+      "title": "Unit 17",
+      "page": 104
+    },
+    {
+      "id": 18,
+      "title": "Unit 18",
+      "page": 110
+    },
+    {
+      "id": 19,
+      "title": "Unit 19",
+      "page": 116
+    },
+    {
+      "id": 20,
+      "title": "Unit 20",
+      "page": 122
+    },
+    {
+      "id": 21,
+      "title": "Unit 21",
+      "page": 128
+    },
+    {
+      "id": 22,
+      "title": "Unit 22",
+      "page": 134
+    },
+    {
+      "id": 23,
+      "title": "Unit 23",
+      "page": 140
+    },
+    {
+      "id": 24,
+      "title": "Unit 24",
+      "page": 146
+    },
+    {
+      "id": 25,
+      "title": "Unit 25",
+      "page": 152
+    },
+    {
+      "id": 26,
+      "title": "Unit 26",
+      "page": 158
+    },
+    {
+      "id": 27,
+      "title": "Unit 27",
+      "page": 164
+    },
+    {
+      "id": 28,
+      "title": "Unit 28",
+      "page": 170
+    },
+    {
+      "id": 29,
+      "title": "Unit 29",
+      "page": 176
+    },
+    {
+      "id": 30,
+      "title": "Unit 30",
+      "page": 182
+    }
+  ],
+  "entries": [
+    {
+      "id": "eew-3-1-1",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "arise",
+      "uzbek": "paydo bo'lmoq, tug'ilmoq"
+    },
+    {
+      "id": "eew-3-1-2",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "benefactor",
+      "uzbek": "muruvvat ko'rsatuvchi"
+    },
+    {
+      "id": "eew-3-1-3",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "blacksmith",
+      "uzbek": "temirchi"
+    },
+    {
+      "id": "eew-3-1-4",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "charitable",
+      "uzbek": "marhamatli"
+    },
+    {
+      "id": "eew-3-1-5",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "chimney",
+      "uzbek": "mo'ri"
+    },
+    {
+      "id": "eew-3-1-6",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "compensate",
+      "uzbek": "pul to'lamoq"
+    },
+    {
+      "id": "eew-3-1-7",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "encounter",
+      "uzbek": "ro'baro kelmoq, duch kelmoq"
+    },
+    {
+      "id": "eew-3-1-8",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "exceed",
+      "uzbek": "oshirib yubormoq"
+    },
+    {
+      "id": "eew-3-1-9",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "forge",
+      "uzbek": "munosabatlarni yo'lga qo'ymoq"
+    },
+    {
+      "id": "eew-3-1-10",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "humble",
+      "uzbek": "kamtar, tavozeli"
+    },
+    {
+      "id": "eew-3-1-11",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "iron",
+      "uzbek": "metal, temir"
+    },
+    {
+      "id": "eew-3-1-12",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "ladder",
+      "uzbek": "narvon, shoti"
+    },
+    {
+      "id": "eew-3-1-13",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "modest",
+      "uzbek": "kamtar, kamtarin"
+    },
+    {
+      "id": "eew-3-1-14",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "occupy",
+      "uzbek": "yashamoq, turmoq"
+    },
+    {
+      "id": "eew-3-1-15",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "penny",
+      "uzbek": "sent"
+    },
+    {
+      "id": "eew-3-1-16",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "preach",
+      "uzbek": "va'z o'qimoq"
+    },
+    {
+      "id": "eew-3-1-17",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "prosper",
+      "uzbek": "muvaffaqiyatli rivojlanmoq"
+    },
+    {
+      "id": "eew-3-1-18",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "province",
+      "uzbek": "viloyat, provinsiya"
+    },
+    {
+      "id": "eew-3-1-19",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "satisfaction",
+      "uzbek": "qoniqish, mamnuniyat"
+    },
+    {
+      "id": "eew-3-1-20",
+      "unit": 1,
+      "category": "Topic vocabulary",
+      "english": "sustain",
+      "uzbek": "ta'minlamoq"
+    },
+    {
+      "id": "eew-3-2-1",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "acquire",
+      "uzbek": "topib olmoq, orttirmoq"
+    },
+    {
+      "id": "eew-3-2-2",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "awkward",
+      "uzbek": "noqulay, xijolatli"
+    },
+    {
+      "id": "eew-3-2-3",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "caretaker",
+      "uzbek": "qarovchi, g'amxo'r"
+    },
+    {
+      "id": "eew-3-2-4",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "deceive",
+      "uzbek": "aldamoq, yolg'on gapirmoq"
+    },
+    {
+      "id": "eew-3-2-5",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "discourage",
+      "uzbek": "umidsizlantirmoq, fikridan qaytarmoq"
+    },
+    {
+      "id": "eew-3-2-6",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "fake",
+      "uzbek": "sun'iy, yasama"
+    },
+    {
+      "id": "eew-3-2-7",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "hatred",
+      "uzbek": "nafrat, yoqtirmaslik"
+    },
+    {
+      "id": "eew-3-2-8",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "hut",
+      "uzbek": "kulba, chayla"
+    },
+    {
+      "id": "eew-3-2-9",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "inferior",
+      "uzbek": "past sifatli, sifati yomon"
+    },
+    {
+      "id": "eew-3-2-10",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "lodge",
+      "uzbek": "ovchilar uyi"
+    },
+    {
+      "id": "eew-3-2-11",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "neglect",
+      "uzbek": "mensimay qaramoq, beparvo bo'lmoq"
+    },
+    {
+      "id": "eew-3-2-12",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "newcomer",
+      "uzbek": "yangi kelgan kishi"
+    },
+    {
+      "id": "eew-3-2-13",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "offense",
+      "uzbek": "jinoyat, qonunbuzarlik"
+    },
+    {
+      "id": "eew-3-2-14",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "overlook",
+      "uzbek": "ahamiyat bermaslik"
+    },
+    {
+      "id": "eew-3-2-15",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "repay",
+      "uzbek": "qarzni to'lamoq"
+    },
+    {
+      "id": "eew-3-2-16",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "ridiculous",
+      "uzbek": "be'mani, kulgili"
+    },
+    {
+      "id": "eew-3-2-17",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "satisfactory",
+      "uzbek": "qoniqarli"
+    },
+    {
+      "id": "eew-3-2-18",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "shepherd",
+      "uzbek": "cho'pon, podachi"
+    },
+    {
+      "id": "eew-3-2-19",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "venture",
+      "uzbek": "xatarli joyga bormoq"
+    },
+    {
+      "id": "eew-3-2-20",
+      "unit": 2,
+      "category": "Topic vocabulary",
+      "english": "wheat",
+      "uzbek": "bug'doy"
+    },
+    {
+      "id": "eew-3-3-1",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "alley",
+      "uzbek": "bolta"
+    },
+    {
+      "id": "eew-3-3-2",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "ax",
+      "uzbek": "bir bosh, bir dasta"
+    },
+    {
+      "id": "eew-3-3-3",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "bunch",
+      "uzbek": "majburiy yumush"
+    },
+    {
+      "id": "eew-3-3-4",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "chore",
+      "uzbek": "qoniqarli, juda yaxshi"
+    },
+    {
+      "id": "eew-3-3-5",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "decent",
+      "uzbek": "uyat, sharmandalik"
+    },
+    {
+      "id": "eew-3-3-6",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "disgrace",
+      "uzbek": "tirsak"
+    },
+    {
+      "id": "eew-3-3-7",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "elbow",
+      "uzbek": "minnatdor"
+    },
+    {
+      "id": "eew-3-3-8",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "grateful",
+      "uzbek": ","
+    },
+    {
+      "id": "eew-3-3-9",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "irritate",
+      "uzbek": "g'azablantirmoq, achchiqlantirmoq"
+    },
+    {
+      "id": "eew-3-3-10",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "kid",
+      "uzbek": "hazillashmoq"
+    },
+    {
+      "id": "eew-3-3-11",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "loose",
+      "uzbek": "bo'sh, mahkamlanmagan"
+    },
+    {
+      "id": "eew-3-3-12",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "offend",
+      "uzbek": "xafa qilmoq, ranjitmoq"
+    },
+    {
+      "id": "eew-3-3-13",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "overnight",
+      "uzbek": "tuni bilan"
+    },
+    {
+      "id": "eew-3-3-14",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "persist",
+      "uzbek": "davom ettirmoq, qat'iy turmoq"
+    },
+    {
+      "id": "eew-3-3-15",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "pine",
+      "uzbek": "qarag'ay"
+    },
+    {
+      "id": "eew-3-3-16",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "scar",
+      "uzbek": "chandiq"
+    },
+    {
+      "id": "eew-3-3-17",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "sensation",
+      "uzbek": "his, tuyg'u"
+    },
+    {
+      "id": "eew-3-3-18",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "sled",
+      "uzbek": "chana"
+    },
+    {
+      "id": "eew-3-3-19",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "tease",
+      "uzbek": "mazzax qilmoq, ermak qilmoq"
+    },
+    {
+      "id": "eew-3-3-20",
+      "unit": 3,
+      "category": "Topic vocabulary",
+      "english": "valentine",
+      "uzbek": "mashuqa, yor"
+    },
+    {
+      "id": "eew-3-4-1",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "bloom",
+      "uzbek": "gullamoq"
+    },
+    {
+      "id": "eew-3-4-2",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "compact",
+      "uzbek": "ixcham"
+    },
+    {
+      "id": "eew-3-4-3",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "curl",
+      "uzbek": "zulf, gajak"
+    },
+    {
+      "id": "eew-3-4-4",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "decay",
+      "uzbek": "chirimoq, yemirilmoq"
+    },
+    {
+      "id": "eew-3-4-5",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "dessert",
+      "uzbek": "desert"
+    },
+    {
+      "id": "eew-3-4-6",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "dip",
+      "uzbek": "botirmoq"
+    },
+    {
+      "id": "eew-3-4-7",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "distant",
+      "uzbek": "uzoq, olisdagi"
+    },
+    {
+      "id": "eew-3-4-8",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "eclipse",
+      "uzbek": "quyosh tutilishi, oy tutilishi"
+    },
+    {
+      "id": "eew-3-4-9",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "fairy",
+      "uzbek": "sohira, elf"
+    },
+    {
+      "id": "eew-3-4-10",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "grace",
+      "uzbek": "silliq va jozibali harakat"
+    },
+    {
+      "id": "eew-3-4-11",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "leisure",
+      "uzbek": "bo'sh vaqt"
+    },
+    {
+      "id": "eew-3-4-12",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "mankind",
+      "uzbek": "insoniyat"
+    },
+    {
+      "id": "eew-3-4-13",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "passion",
+      "uzbek": "kuchli ehtiros"
+    },
+    {
+      "id": "eew-3-4-14",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "pillow",
+      "uzbek": "yostiq"
+    },
+    {
+      "id": "eew-3-4-15",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "pulse",
+      "uzbek": "puls, tomir urishi"
+    },
+    {
+      "id": "eew-3-4-16",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "refresh",
+      "uzbek": "tetiklashtirmoq"
+    },
+    {
+      "id": "eew-3-4-17",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "sneeze",
+      "uzbek": "aksirmoq, chuchkirmoq"
+    },
+    {
+      "id": "eew-3-4-18",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "spice",
+      "uzbek": "ziravor"
+    },
+    {
+      "id": "eew-3-4-19",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "whistle",
+      "uzbek": "hushtak chalmoq"
+    },
+    {
+      "id": "eew-3-4-20",
+      "unit": 4,
+      "category": "Topic vocabulary",
+      "english": "wool",
+      "uzbek": "jun, yung"
+    },
+    {
+      "id": "eew-3-5-1",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "acquaint",
+      "uzbek": "tanishtirmoq"
+    },
+    {
+      "id": "eew-3-5-2",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "cemetery",
+      "uzbek": "qabriston, mozor"
+    },
+    {
+      "id": "eew-3-5-3",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "curse",
+      "uzbek": "qarg'amoq, la'natlamoq"
+    },
+    {
+      "id": "eew-3-5-4",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "disguise",
+      "uzbek": "niqob, maska"
+    },
+    {
+      "id": "eew-3-5-5",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "fancy",
+      "uzbek": "antiqa, ajoyib"
+    },
+    {
+      "id": "eew-3-5-6",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "flashlight",
+      "uzbek": "fonar, fonus"
+    },
+    {
+      "id": "eew-3-5-7",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "hood",
+      "uzbek": "kapyushon"
+    },
+    {
+      "id": "eew-3-5-8",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "inhabitant",
+      "uzbek": "istiqomat qiluvchi"
+    },
+    {
+      "id": "eew-3-5-9",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "nourish",
+      "uzbek": "ovqatlantirmoq, ovqat bermoq"
+    },
+    {
+      "id": "eew-3-5-10",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "pirate",
+      "uzbek": "dengiz qaroqchisi"
+    },
+    {
+      "id": "eew-3-5-11",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "publication",
+      "uzbek": "nashr qilingan asar"
+    },
+    {
+      "id": "eew-3-5-12",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "riddle",
+      "uzbek": "topishmoq"
+    },
+    {
+      "id": "eew-3-5-13",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "rot",
+      "uzbek": "chirimoq"
+    },
+    {
+      "id": "eew-3-5-14",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "scare",
+      "uzbek": "qo'rqitmoq"
+    },
+    {
+      "id": "eew-3-5-15",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "shortly",
+      "uzbek": "tez orada"
+    },
+    {
+      "id": "eew-3-5-16",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "skeleton",
+      "uzbek": "skelet"
+    },
+    {
+      "id": "eew-3-5-17",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "spoil",
+      "uzbek": "achimoq, aynimoq"
+    },
+    {
+      "id": "eew-3-5-18",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "starve",
+      "uzbek": "och qolmoq, ochdan o'lmoq"
+    },
+    {
+      "id": "eew-3-5-19",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "thrill",
+      "uzbek": "hayajon"
+    },
+    {
+      "id": "eew-3-5-20",
+      "unit": 5,
+      "category": "Topic vocabulary",
+      "english": "wicked",
+      "uzbek": "yovuz, vaxshiy"
+    },
+    {
+      "id": "eew-3-6-1",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "alert",
+      "uzbek": "ogohlantirmoq"
+    },
+    {
+      "id": "eew-3-6-2",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "broadcast",
+      "uzbek": "teleko'rsatuv, radioeshittirish"
+    },
+    {
+      "id": "eew-3-6-3",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "bulletin",
+      "uzbek": "qisqa yangiliklar"
+    },
+    {
+      "id": "eew-3-6-4",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "bump",
+      "uzbek": "g'urra, shish"
+    },
+    {
+      "id": "eew-3-6-5",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "chop",
+      "uzbek": "to'g'ramoq"
+    },
+    {
+      "id": "eew-3-6-6",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "closet",
+      "uzbek": "devoriy shkaf"
+    },
+    {
+      "id": "eew-3-6-7",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "console",
+      "uzbek": "taskin bermoq, yupatmoq"
+    },
+    {
+      "id": "eew-3-6-8",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "district",
+      "uzbek": "tuman, okrug"
+    },
+    {
+      "id": "eew-3-6-9",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "drawer",
+      "uzbek": "g'aladon, tortma"
+    },
+    {
+      "id": "eew-3-6-10",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "endure",
+      "uzbek": "chidamoq, sabr qilmoq"
+    },
+    {
+      "id": "eew-3-6-11",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "execute",
+      "uzbek": "qatl etmoq"
+    },
+    {
+      "id": "eew-3-6-12",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "grasp",
+      "uzbek": "ushlamoq, tutmoq"
+    },
+    {
+      "id": "eew-3-6-13",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "rear",
+      "uzbek": "orqa taraf"
+    },
+    {
+      "id": "eew-3-6-14",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "senator",
+      "uzbek": "senator"
+    },
+    {
+      "id": "eew-3-6-15",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "skull",
+      "uzbek": "bosh suyagi"
+    },
+    {
+      "id": "eew-3-6-16",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "stir",
+      "uzbek": "aralashtirmoq"
+    },
+    {
+      "id": "eew-3-6-17",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "tap",
+      "uzbek": "asta urmoq, bosmoq"
+    },
+    {
+      "id": "eew-3-6-18",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "tremendous",
+      "uzbek": "juda katta, ulkan"
+    },
+    {
+      "id": "eew-3-6-19",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "underneath",
+      "uzbek": "tagida, ostida"
+    },
+    {
+      "id": "eew-3-6-20",
+      "unit": 6,
+      "category": "Topic vocabulary",
+      "english": "worm",
+      "uzbek": "chuvalchang"
+    },
+    {
+      "id": "eew-3-7-1",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "abandon",
+      "uzbek": "tashlab ketmoq, tark etmoq"
+    },
+    {
+      "id": "eew-3-7-2",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "ambitious",
+      "uzbek": "shuhratparast"
+    },
+    {
+      "id": "eew-3-7-3",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "bark",
+      "uzbek": "vovullamoq"
+    },
+    {
+      "id": "eew-3-7-4",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "bay",
+      "uzbek": "qo'ltiq, ko'rfaz"
+    },
+    {
+      "id": "eew-3-7-5",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "brilliant",
+      "uzbek": "aqlli, intelligent"
+    },
+    {
+      "id": "eew-3-7-6",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "chin",
+      "uzbek": "jag', chakak"
+    },
+    {
+      "id": "eew-3-7-7",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "complaint",
+      "uzbek": "shikoyat, arz"
+    },
+    {
+      "id": "eew-3-7-8",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "deaf",
+      "uzbek": "kar, qulog'i og'ir"
+    },
+    {
+      "id": "eew-3-7-9",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "enthusiastic",
+      "uzbek": "zavqlangan"
+    },
+    {
+      "id": "eew-3-7-10",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "expedition",
+      "uzbek": "ekspeditsiya"
+    },
+    {
+      "id": "eew-3-7-11",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "horizon",
+      "uzbek": "gorizont, ufq"
+    },
+    {
+      "id": "eew-3-7-12",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "loyal",
+      "uzbek": "sodiq, vafodor"
+    },
+    {
+      "id": "eew-3-7-13",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "mayor",
+      "uzbek": "hokim"
+    },
+    {
+      "id": "eew-3-7-14",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "mutual",
+      "uzbek": "o'zaro, ikki taraflama"
+    },
+    {
+      "id": "eew-3-7-15",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "overweight",
+      "uzbek": "juda semiz"
+    },
+    {
+      "id": "eew-3-7-16",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "refuge",
+      "uzbek": "pana joy, xavfsiz joy"
+    },
+    {
+      "id": "eew-3-7-17",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "restore",
+      "uzbek": "oldingi joyiga qo'ymoq"
+    },
+    {
+      "id": "eew-3-7-18",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "rub",
+      "uzbek": "ishqalamoq, ishqamoq"
+    },
+    {
+      "id": "eew-3-7-19",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "senses",
+      "uzbek": "sezgi"
+    },
+    {
+      "id": "eew-3-7-20",
+      "unit": 7,
+      "category": "Topic vocabulary",
+      "english": "veterinarian",
+      "uzbek": "veterinar"
+    },
+    {
+      "id": "eew-3-8-1",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "anniversary",
+      "uzbek": "yillik, yubiley"
+    },
+    {
+      "id": "eew-3-8-2",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "arithmetic",
+      "uzbek": "arifmetika"
+    },
+    {
+      "id": "eew-3-8-3",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "ashamed",
+      "uzbek": "uyalgan"
+    },
+    {
+      "id": "eew-3-8-4",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "burst",
+      "uzbek": "portlamoq"
+    },
+    {
+      "id": "eew-3-8-5",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "carpenter",
+      "uzbek": "duradgor"
+    },
+    {
+      "id": "eew-3-8-6",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "coal",
+      "uzbek": "ko'mir"
+    },
+    {
+      "id": "eew-3-8-7",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "couch",
+      "uzbek": "kushetka, divan"
+    },
+    {
+      "id": "eew-3-8-8",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "drip",
+      "uzbek": "tommoq, tomchilamoq"
+    },
+    {
+      "id": "eew-3-8-9",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "elegant",
+      "uzbek": "orasta, xushbichim"
+    },
+    {
+      "id": "eew-3-8-10",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "fabric",
+      "uzbek": "mato, gazlama"
+    },
+    {
+      "id": "eew-3-8-11",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "highlands",
+      "uzbek": "yassi tog'lik"
+    },
+    {
+      "id": "eew-3-8-12",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "ivory",
+      "uzbek": "muguz"
+    },
+    {
+      "id": "eew-3-8-13",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "mill",
+      "uzbek": "tegirmon"
+    },
+    {
+      "id": "eew-3-8-14",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "needle",
+      "uzbek": "igna, nina"
+    },
+    {
+      "id": "eew-3-8-15",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "polish",
+      "uzbek": "pardoz bermoq"
+    },
+    {
+      "id": "eew-3-8-16",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "sew",
+      "uzbek": "tikmoq"
+    },
+    {
+      "id": "eew-3-8-17",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "shed",
+      "uzbek": "omborxona"
+    },
+    {
+      "id": "eew-3-8-18",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "thread",
+      "uzbek": "ip"
+    },
+    {
+      "id": "eew-3-8-19",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "trim",
+      "uzbek": "ozroq kesmoq"
+    },
+    {
+      "id": "eew-3-8-20",
+      "unit": 8,
+      "category": "Topic vocabulary",
+      "english": "upwards",
+      "uzbek": "yuqoriga, tepaga"
+    },
+    {
+      "id": "eew-3-9-1",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "ail",
+      "uzbek": "bezovta qilmoq, og'ritmoq"
+    },
+    {
+      "id": "eew-3-9-2",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "ally",
+      "uzbek": "ittifoqchi"
+    },
+    {
+      "id": "eew-3-9-3",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "boast",
+      "uzbek": "maqtanmoq"
+    },
+    {
+      "id": "eew-3-9-4",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "bounce",
+      "uzbek": "uchirib yubormoq"
+    },
+    {
+      "id": "eew-3-9-5",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "bully",
+      "uzbek": "bezori"
+    },
+    {
+      "id": "eew-3-9-6",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "carbohydrate",
+      "uzbek": "uglevod"
+    },
+    {
+      "id": "eew-3-9-7",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "crawl",
+      "uzbek": "emaklamoq"
+    },
+    {
+      "id": "eew-3-9-8",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "defeat",
+      "uzbek": "mag'lub etmoq"
+    },
+    {
+      "id": "eew-3-9-9",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "dial",
+      "uzbek": "tsiferblat"
+    },
+    {
+      "id": "eew-3-9-10",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "dominant",
+      "uzbek": "hukmron, ustun"
+    },
+    {
+      "id": "eew-3-9-11",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "mercy",
+      "uzbek": "rahm-shavqat"
+    },
+    {
+      "id": "eew-3-9-12",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "nod",
+      "uzbek": "bosh qimirlatmoq"
+    },
+    {
+      "id": "eew-3-9-13",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "opponent",
+      "uzbek": "raqib"
+    },
+    {
+      "id": "eew-3-9-14",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "quarrel",
+      "uzbek": "janjallashmoq, tortishmoq"
+    },
+    {
+      "id": "eew-3-9-15",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "rival",
+      "uzbek": "musobaqadosh, raqib"
+    },
+    {
+      "id": "eew-3-9-16",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "sore",
+      "uzbek": "nosog', xasta"
+    },
+    {
+      "id": "eew-3-9-17",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "sting",
+      "uzbek": "sanchmoq, sanchilmoq"
+    },
+    {
+      "id": "eew-3-9-18",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "strain",
+      "uzbek": "zo'r bermoq, qattiq urinmoq"
+    },
+    {
+      "id": "eew-3-9-19",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "torture",
+      "uzbek": "azob, qiynoq"
+    },
+    {
+      "id": "eew-3-9-20",
+      "unit": 9,
+      "category": "Topic vocabulary",
+      "english": "wrestle",
+      "uzbek": "kurashmoq, bel olishmoq"
+    },
+    {
+      "id": "eew-3-10-1",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "absence",
+      "uzbek": "yo'qlik"
+    },
+    {
+      "id": "eew-3-10-2",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "aloud",
+      "uzbek": "ovoz chiqarib, baralla"
+    },
+    {
+      "id": "eew-3-10-3",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "bald",
+      "uzbek": "kal"
+    },
+    {
+      "id": "eew-3-10-4",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "blanket",
+      "uzbek": "adyol"
+    },
+    {
+      "id": "eew-3-10-5",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "creep",
+      "uzbek": "asta o'rmalamoq"
+    },
+    {
+      "id": "eew-3-10-6",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "divorce",
+      "uzbek": "nihokdan ajralish"
+    },
+    {
+      "id": "eew-3-10-7",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "imitate",
+      "uzbek": "taqlid qilmoq"
+    },
+    {
+      "id": "eew-3-10-8",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "infant",
+      "uzbek": "go'dak, chaqaloq"
+    },
+    {
+      "id": "eew-3-10-9",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "kidnap",
+      "uzbek": "odam o'g'irlamoq"
+    },
+    {
+      "id": "eew-3-10-10",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "nap",
+      "uzbek": "qisqa uyqu"
+    },
+    {
+      "id": "eew-3-10-11",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "nowhere",
+      "uzbek": "hech qayerda"
+    },
+    {
+      "id": "eew-3-10-12",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "pat",
+      "uzbek": "sekin-sekin urib ko'rmoq"
+    },
+    {
+      "id": "eew-3-10-13",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "relief",
+      "uzbek": "yengillik"
+    },
+    {
+      "id": "eew-3-10-14",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "reproduce",
+      "uzbek": "nusxasini yaratmoq"
+    },
+    {
+      "id": "eew-3-10-15",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "rhyme",
+      "uzbek": "qofiya"
+    },
+    {
+      "id": "eew-3-10-16",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "suck",
+      "uzbek": "so'rmoq, simirmoq"
+    },
+    {
+      "id": "eew-3-10-17",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "urgent",
+      "uzbek": "shoshilinch, muhim"
+    },
+    {
+      "id": "eew-3-10-18",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "vanish",
+      "uzbek": "g'oyib bo'lmoq, yo'qolmoq"
+    },
+    {
+      "id": "eew-3-10-19",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "wagon",
+      "uzbek": "arava"
+    },
+    {
+      "id": "eew-3-10-20",
+      "unit": 10,
+      "category": "Topic vocabulary",
+      "english": "wrinkle",
+      "uzbek": "ajin"
+    },
+    {
+      "id": "eew-3-11-1",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "abnormal",
+      "uzbek": "g'ayrioddiy"
+    },
+    {
+      "id": "eew-3-11-2",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "bamboo",
+      "uzbek": "bambuk"
+    },
+    {
+      "id": "eew-3-11-3",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "blossom",
+      "uzbek": "gul"
+    },
+    {
+      "id": "eew-3-11-4",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "compass",
+      "uzbek": "kompas"
+    },
+    {
+      "id": "eew-3-11-5",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "dialect",
+      "uzbek": "sheva, dialekt"
+    },
+    {
+      "id": "eew-3-11-6",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "dishonest",
+      "uzbek": "vijdonsiz, noinsof"
+    },
+    {
+      "id": "eew-3-11-7",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "dwarf",
+      "uzbek": "gnom, pakana odam"
+    },
+    {
+      "id": "eew-3-11-8",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "ecosystem",
+      "uzbek": "ekotizim, flora va fauna"
+    },
+    {
+      "id": "eew-3-11-9",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "fatal",
+      "uzbek": "halokatli, mash'um"
+    },
+    {
+      "id": "eew-3-11-10",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "impatient",
+      "uzbek": "sabrsiz, toqatsiz"
+    },
+    {
+      "id": "eew-3-11-11",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "leaf",
+      "uzbek": "barg"
+    },
+    {
+      "id": "eew-3-11-12",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "manuscript",
+      "uzbek": "qadimiy qo'lyozma"
+    },
+    {
+      "id": "eew-3-11-13",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "marsh",
+      "uzbek": "botqoq"
+    },
+    {
+      "id": "eew-3-11-14",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "patience",
+      "uzbek": "sabr, toqat"
+    },
+    {
+      "id": "eew-3-11-15",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "perfume",
+      "uzbek": "atir, duxi"
+    },
+    {
+      "id": "eew-3-11-16",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "pond",
+      "uzbek": "hovuz"
+    },
+    {
+      "id": "eew-3-11-17",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "proverb",
+      "uzbek": "maqol"
+    },
+    {
+      "id": "eew-3-11-18",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "pursuit",
+      "uzbek": "ta'qib, ketidan quvish"
+    },
+    {
+      "id": "eew-3-11-19",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "recite",
+      "uzbek": "bayon qilmoq, deklamatsiya qilmoq"
+    },
+    {
+      "id": "eew-3-11-20",
+      "unit": 11,
+      "category": "Topic vocabulary",
+      "english": "wilderness",
+      "uzbek": "chakalakzor"
+    },
+    {
+      "id": "eew-3-12-1",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "anticipate",
+      "uzbek": "oldindan his qilmoq, oldindan bilmoq"
+    },
+    {
+      "id": "eew-3-12-2",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "barrel",
+      "uzbek": "bochka"
+    },
+    {
+      "id": "eew-3-12-3",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "beam",
+      "uzbek": "to'sin, sinch"
+    },
+    {
+      "id": "eew-3-12-4",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "casual",
+      "uzbek": "norasmiy, oddiy"
+    },
+    {
+      "id": "eew-3-12-5",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "caution",
+      "uzbek": "ehtiyotkorlik"
+    },
+    {
+      "id": "eew-3-12-6",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "contrary",
+      "uzbek": "zid, teskari"
+    },
+    {
+      "id": "eew-3-12-7",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "deliberate",
+      "uzbek": "uyushtirilgan"
+    },
+    {
+      "id": "eew-3-12-8",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "dissolve",
+      "uzbek": "eritmoq, erimoq"
+    },
+    {
+      "id": "eew-3-12-9",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "explode",
+      "uzbek": "portlamoq"
+    },
+    {
+      "id": "eew-3-12-10",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "fasten",
+      "uzbek": "bog'lamoq, mahkamlamoq"
+    },
+    {
+      "id": "eew-3-12-11",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "germ",
+      "uzbek": "mikrob"
+    },
+    {
+      "id": "eew-3-12-12",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "kit",
+      "uzbek": "zarur buyumlar sumkasi, aptechka"
+    },
+    {
+      "id": "eew-3-12-13",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "puff",
+      "uzbek": "tutun parchasi"
+    },
+    {
+      "id": "eew-3-12-14",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "rag",
+      "uzbek": "latta"
+    },
+    {
+      "id": "eew-3-12-15",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "scatter",
+      "uzbek": "sochib yubormoq"
+    },
+    {
+      "id": "eew-3-12-16",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "scent",
+      "uzbek": "hid, is"
+    },
+    {
+      "id": "eew-3-12-17",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "steel",
+      "uzbek": "po'lat"
+    },
+    {
+      "id": "eew-3-12-18",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "swift",
+      "uzbek": "tezop, jadal"
+    },
+    {
+      "id": "eew-3-12-19",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "toss",
+      "uzbek": "irg'itmoq"
+    },
+    {
+      "id": "eew-3-12-20",
+      "unit": 12,
+      "category": "Topic vocabulary",
+      "english": "triumph",
+      "uzbek": "zafar, g'alaba"
+    },
+    {
+      "id": "eew-3-13-1",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "aboard",
+      "uzbek": "bortda"
+    },
+    {
+      "id": "eew-3-13-2",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "bitter",
+      "uzbek": "achchiqlangan, g'azablangan"
+    },
+    {
+      "id": "eew-3-13-3",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "bullet",
+      "uzbek": "o'q"
+    },
+    {
+      "id": "eew-3-13-4",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "devil",
+      "uzbek": "shayton"
+    },
+    {
+      "id": "eew-3-13-5",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "drift",
+      "uzbek": "oqib ketmoq"
+    },
+    {
+      "id": "eew-3-13-6",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "enforce",
+      "uzbek": "joriy qilmoq, tatbiq qilmoq"
+    },
+    {
+      "id": "eew-3-13-7",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "fountain",
+      "uzbek": "fontan, favvora"
+    },
+    {
+      "id": "eew-3-13-8",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "harbor",
+      "uzbek": "gavn, liman"
+    },
+    {
+      "id": "eew-3-13-9",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "inhabit",
+      "uzbek": "yashamoq, istiqomat qilmoq"
+    },
+    {
+      "id": "eew-3-13-10",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "march",
+      "uzbek": "marsh qilmoq"
+    },
+    {
+      "id": "eew-3-13-11",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "millionaire",
+      "uzbek": "millioner"
+    },
+    {
+      "id": "eew-3-13-12",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "port",
+      "uzbek": "port, bandargoh"
+    },
+    {
+      "id": "eew-3-13-13",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "sheriff",
+      "uzbek": "sherif"
+    },
+    {
+      "id": "eew-3-13-14",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "startle",
+      "uzbek": "qo'rqitib yubormoq, cho'chitib yubormoq"
+    },
+    {
+      "id": "eew-3-13-15",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "sweat",
+      "uzbek": "terlamoq"
+    },
+    {
+      "id": "eew-3-13-16",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "trigger",
+      "uzbek": "miltiq tepkisi"
+    },
+    {
+      "id": "eew-3-13-17",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "unify",
+      "uzbek": "birlashtirmoq"
+    },
+    {
+      "id": "eew-3-13-18",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "vessel",
+      "uzbek": "kema"
+    },
+    {
+      "id": "eew-3-13-19",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "voyage",
+      "uzbek": "safar, sayohat"
+    },
+    {
+      "id": "eew-3-13-20",
+      "unit": 13,
+      "category": "Topic vocabulary",
+      "english": "worship",
+      "uzbek": "toat-ibodat qilmoq"
+    },
+    {
+      "id": "eew-3-14-1",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "apprentice",
+      "uzbek": "shogird"
+    },
+    {
+      "id": "eew-3-14-2",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "assure",
+      "uzbek": "kafolat bermoq, ishontirmoq"
+    },
+    {
+      "id": "eew-3-14-3",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "bandage",
+      "uzbek": "bint"
+    },
+    {
+      "id": "eew-3-14-4",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "bleed",
+      "uzbek": "qon yo'qotmoq, qonamoq"
+    },
+    {
+      "id": "eew-3-14-5",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "bond",
+      "uzbek": "do'stlashmoq"
+    },
+    {
+      "id": "eew-3-14-6",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "chef",
+      "uzbek": "bosh oshpaz"
+    },
+    {
+      "id": "eew-3-14-7",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "crown",
+      "uzbek": "toj"
+    },
+    {
+      "id": "eew-3-14-8",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "departure",
+      "uzbek": "jo'nab ketish"
+    },
+    {
+      "id": "eew-3-14-9",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "diligent",
+      "uzbek": "tirishqoq, quntli"
+    },
+    {
+      "id": "eew-3-14-10",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "emperor",
+      "uzbek": "imperator"
+    },
+    {
+      "id": "eew-3-14-11",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "fiber",
+      "uzbek": "tola"
+    },
+    {
+      "id": "eew-3-14-12",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "horrible",
+      "uzbek": "dahshatli, mudhish"
+    },
+    {
+      "id": "eew-3-14-13",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "impolite",
+      "uzbek": "odobsiz, beodob"
+    },
+    {
+      "id": "eew-3-14-14",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "kneel",
+      "uzbek": "cho'kkalamoq"
+    },
+    {
+      "id": "eew-3-14-15",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "luxury",
+      "uzbek": "dabdabali"
+    },
+    {
+      "id": "eew-3-14-16",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "massive",
+      "uzbek": "juda katta"
+    },
+    {
+      "id": "eew-3-14-17",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "panic",
+      "uzbek": "sarosimaga tushmoq"
+    },
+    {
+      "id": "eew-3-14-18",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "priority",
+      "uzbek": "muhim vazifa"
+    },
+    {
+      "id": "eew-3-14-19",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "robe",
+      "uzbek": "mantiya"
+    },
+    {
+      "id": "eew-3-14-20",
+      "unit": 14,
+      "category": "Topic vocabulary",
+      "english": "scold",
+      "uzbek": "so'kmoq, koyimoq"
+    },
+    {
+      "id": "eew-3-15-1",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "affair",
+      "uzbek": "-* The company exploits their workers and makes them stay 12 hours adoy.|"
+    },
+    {
+      "id": "eew-3-15-2",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "assembly",
+      "uzbek": "famine [faemin] n."
+    },
+    {
+      "id": "eew-3-15-3",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "bless",
+      "uzbek": "A famine is a long time with little or no food."
+    },
+    {
+      "id": "eew-3-15-4",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "cereal",
+      "uzbek": "-* The farmers couldn’t grow any food on the dry soil, so there wasafamm"
+    },
+    {
+      "id": "eew-3-15-5",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "cheerful",
+      "uzbek": "harvest [ha:/vist] n."
+    },
+    {
+      "id": "eew-3-15-6",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "diameter",
+      "uzbek": "A harvest is the act of collecting food from farming."
+    },
+    {
+      "id": "eew-3-15-7",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "exploit",
+      "uzbek": "-+ They had a lot of wheat from the last harvest."
+    },
+    {
+      "id": "eew-3-15-8",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "famine",
+      "uzbek": "merry Imeri] adj."
+    },
+    {
+      "id": "eew-3-15-9",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "harvest",
+      "uzbek": "If someone is merry, they are very happy."
+    },
+    {
+      "id": "eew-3-15-10",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "merry",
+      "uzbek": "-* They felt merry because the weather was great."
+    },
+    {
+      "id": "eew-3-15-11",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "nut",
+      "uzbek": "-♦ Mickey and Minnie came up with a scheme to solve the problem."
+    },
+    {
+      "id": "eew-3-15-12",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "pardon",
+      "uzbek": "slim [slim] adj."
+    },
+    {
+      "id": "eew-3-15-13",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "pharaoh",
+      "uzbek": "If something or someone is slim, they are thin."
+    },
+    {
+      "id": "eew-3-15-14",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "ripe",
+      "uzbek": "-* Look at my new cell phone. It’s very slim."
+    },
+    {
+      "id": "eew-3-15-15",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "roast",
+      "uzbek": "StOVe [stouv] n."
+    },
+    {
+      "id": "eew-3-15-16",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "routine",
+      "uzbek": "A stove is a device used to cook food."
+    },
+    {
+      "id": "eew-3-15-17",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "scheme",
+      "uzbek": "-* Our new stove helps us to cook food much faster than before."
+    },
+    {
+      "id": "eew-3-15-18",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "slim",
+      "uzbek": "theft [eeft] n."
+    },
+    {
+      "id": "eew-3-15-19",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "stove",
+      "uzbek": "A theft is a criminal act that involves someone stealing something."
+    },
+    {
+      "id": "eew-3-15-20",
+      "unit": 15,
+      "category": "Topic vocabulary",
+      "english": "theft\fUnit Target Words Page)",
+      "uzbek": "-> The theft of his TVtook place when he was at work."
+    },
+    {
+      "id": "eew-3-16-1",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "adolescent",
+      "uzbek": "Liberty is freedom to do what you want."
+    },
+    {
+      "id": "eew-3-16-2",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "aptitude",
+      "uzbek": "-* To many people, the Statue of Liberty is a symbol offreedom."
+    },
+    {
+      "id": "eew-3-16-3",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "compliment",
+      "uzbek": "literary [litereri] a d j . I"
+    },
+    {
+      "id": "eew-3-16-4",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "hinder",
+      "uzbek": "If someone or something is literary, it is involved with literature in somewaJ"
+    },
+    {
+      "id": "eew-3-16-5",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "journalism",
+      "uzbek": "-» He worked hard to create a successful literary career."
+    },
+    {
+      "id": "eew-3-16-6",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "jury",
+      "uzbek": "pharmacy [faxmesi] n ."
+    },
+    {
+      "id": "eew-3-16-7",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "justice",
+      "uzbek": "A pharmacy is a place where medicine is sold."
+    },
+    {
+      "id": "eew-3-16-8",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "liberty",
+      "uzbek": "-* My mother sells medicine to people at the pharmacy."
+    },
+    {
+      "id": "eew-3-16-9",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "literary",
+      "uzbek": "maqtab qo'ymoq"
+    },
+    {
+      "id": "eew-3-16-10",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "pharmacy",
+      "uzbek": "adabiyotga oid, adabiy, badiiy"
+    },
+    {
+      "id": "eew-3-16-11",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "pill",
+      "uzbek": "-» Some people believe that a person’s hand can tell their fate."
+    },
+    {
+      "id": "eew-3-16-12",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "presume",
+      "uzbek": "la va [I6:va] n."
+    },
+    {
+      "id": "eew-3-16-13",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "privacy",
+      "uzbek": "Lava is the hot substance made of melted rock that shoots from volcanoes."
+    },
+    {
+      "id": "eew-3-16-14",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "punishment",
+      "uzbek": "-» The red hot lava poured from the volcano."
+    },
+    {
+      "id": "eew-3-16-15",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "sensible",
+      "uzbek": "miserable [mizerabal] adj."
+    },
+    {
+      "id": "eew-3-16-16",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "slice",
+      "uzbek": "If someone is miserable, they are very unhappy."
+    },
+    {
+      "id": "eew-3-16-17",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "sorrow",
+      "uzbek": "-* He was miserable after his dog died."
+    },
+    {
+      "id": "eew-3-16-18",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "straw",
+      "uzbek": "navigate [naevageit] v."
+    },
+    {
+      "id": "eew-3-16-19",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "swell",
+      "uzbek": "To navigate something is to control the way it moves or goes."
+    },
+    {
+      "id": "eew-3-16-20",
+      "unit": 16,
+      "category": "Topic vocabulary",
+      "english": "tidy",
+      "uzbek": "-* She navigated the ship across the ocean."
+    },
+    {
+      "id": "eew-3-17-1",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "affection",
+      "uzbek": "It is a superstition that Friday the 13this an unlucky day."
+    },
+    {
+      "id": "eew-3-17-2",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "agency",
+      "uzbek": "sympathy [sfmpaei] n."
+    },
+    {
+      "id": "eew-3-17-3",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "ash",
+      "uzbek": "Sympathy is a feeling of being sad for another person."
+    },
+    {
+      "id": "eew-3-17-4",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "confine",
+      "uzbek": "I felt sympathy for my sister so I got her a balloon to cheer her up."
+    },
+    {
+      "id": "eew-3-17-5",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "dismiss",
+      "uzbek": "vibrate [vaibreit] v."
+    },
+    {
+      "id": "eew-3-17-6",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "erupt",
+      "uzbek": "To vibrate is to shake very hard."
+    },
+    {
+      "id": "eew-3-17-7",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "fate",
+      "uzbek": "-*■ The machine made his whole body vibrate as he broke up the ground."
+    },
+    {
+      "id": "eew-3-17-8",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "lava",
+      "uzbek": "wander [wandax] v."
+    },
+    {
+      "id": "eew-3-17-9",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "miserable",
+      "uzbek": "To wander is to walk without going to a certain place."
+    },
+    {
+      "id": "eew-3-17-10",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "navigate",
+      "uzbek": "-» The boys like to wander in the woods and look at birds."
+    },
+    {
+      "id": "eew-3-17-11",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "originate",
+      "uzbek": "sovut"
+    },
+    {
+      "id": "eew-3-17-12",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "remainder",
+      "uzbek": "alanga olmoq"
+    },
+    {
+      "id": "eew-3-17-13",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "retrieve",
+      "uzbek": "baland ovoz chiqarmoq"
+    },
+    {
+      "id": "eew-3-17-14",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "shallow",
+      "uzbek": "tik qoya"
+    },
+    {
+      "id": "eew-3-17-15",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "slope",
+      "uzbek": "alanga, olov"
+    },
+    {
+      "id": "eew-3-17-16",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "span",
+      "uzbek": "mustaqillik, ozodlik"
+    },
+    {
+      "id": "eew-3-17-17",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "superstition",
+      "uzbek": "istilo, okkupatsiya"
+    },
+    {
+      "id": "eew-3-17-18",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "sympathy",
+      "uzbek": "ritsar"
+    },
+    {
+      "id": "eew-3-17-19",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "vibrate",
+      "uzbek": "chaqmoq, yashin"
+    },
+    {
+      "id": "eew-3-17-20",
+      "unit": 17,
+      "category": "Topic vocabulary",
+      "english": "wander",
+      "uzbek": "isyonchi, muxolifatchi"
+    },
+    {
+      "id": "eew-3-18-1",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "armor",
+      "uzbek": "chekinmoq"
+    },
+    {
+      "id": "eew-3-18-2",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "blaze",
+      "uzbek": "inqilob"
+    },
+    {
+      "id": "eew-3-18-3",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "boom",
+      "uzbek": "nayza"
+    },
+    {
+      "id": "eew-3-18-4",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "cliff",
+      "uzbek": "tik, tikka"
+    },
+    {
+      "id": "eew-3-18-5",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "flame",
+      "uzbek": "cho'qqi"
+    },
+    {
+      "id": "eew-3-18-6",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "independence",
+      "uzbek": "chaqmoq ovozi"
+    },
+    {
+      "id": "eew-3-18-7",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "invasion",
+      "uzbek": "qo'shin, askarlar"
+    },
+    {
+      "id": "eew-3-18-8",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "knight",
+      "uzbek": "jangchi, askar"
+    },
+    {
+      "id": "eew-3-18-9",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "lightning",
+      "uzbek": "chekinmoq, ortga qaytmoq"
+    },
+    {
+      "id": "eew-3-18-10",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "rebel",
+      "uzbek": "yon bermoq, o'tkazib yubormoq"
+    },
+    {
+      "id": "eew-3-18-11",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "retreat",
+      "uzbek": "-» The forest was covered with mist."
+    },
+    {
+      "id": "eew-3-18-12",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "revolution",
+      "uzbek": "O bject [abd3ikt] n."
+    },
+    {
+      "id": "eew-3-18-13",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "spear",
+      "uzbek": "An object is an inanimate thing that you can see or touch."
+    },
+    {
+      "id": "eew-3-18-14",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "steep",
+      "uzbek": "-* The shopping cart was filled with objects."
+    },
+    {
+      "id": "eew-3-18-15",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "summit",
+      "uzbek": "orphan [oirrfan] n."
+    },
+    {
+      "id": "eew-3-18-16",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "thunder",
+      "uzbek": "An orphan is a child who does not have parents."
+    },
+    {
+      "id": "eew-3-18-17",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "troops",
+      "uzbek": "-» The orphan frequently cried during the night."
+    },
+    {
+      "id": "eew-3-18-18",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "warrior",
+      "uzbek": "plot [plot] v."
+    },
+    {
+      "id": "eew-3-18-19",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "withdraw",
+      "uzbek": "To plot is to make a secret plan to do something that is wrong or mean."
+    },
+    {
+      "id": "eew-3-18-20",
+      "unit": 18,
+      "category": "Topic vocabulary",
+      "english": "yield",
+      "uzbek": "-» The group was plotting to ruin the company’s financial reports."
+    },
+    {
+      "id": "eew-3-19-1",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "bench",
+      "uzbek": "-* I wanted to help him but I couldn’t spare a tire."
+    },
+    {
+      "id": "eew-3-19-2",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "confront",
+      "uzbek": "Stem [stem] n."
+    },
+    {
+      "id": "eew-3-19-3",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "daisy",
+      "uzbek": "The stem of a plant is the stick that grows leaves or flowers."
+    },
+    {
+      "id": "eew-3-19-4",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "dispute",
+      "uzbek": "-+ The rose had a long thin stem."
+    },
+    {
+      "id": "eew-3-19-5",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "horror",
+      "uzbek": "S U p p e r [sApar] n."
+    },
+    {
+      "id": "eew-3-19-6",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "incident",
+      "uzbek": "Supper is a meal that is eaten in the evening."
+    },
+    {
+      "id": "eew-3-19-7",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "mist",
+      "uzbek": "We usually have supper around 6 o’clock at my house."
+    },
+    {
+      "id": "eew-3-19-8",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "object",
+      "uzbek": "tender [tender] adj."
+    },
+    {
+      "id": "eew-3-19-9",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "orphan",
+      "uzbek": "When something is tender, it is soft and easy to chew."
+    },
+    {
+      "id": "eew-3-19-10",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "plot",
+      "uzbek": "-►The meat was so tender they didn’t need knives to cut it with."
+    },
+    {
+      "id": "eew-3-19-11",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "pregnant",
+      "uzbek": "-+ The wolfhowled at the moon."
+    },
+    {
+      "id": "eew-3-19-12",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "rage",
+      "uzbek": "leap [ii:p] v."
+    },
+    {
+      "id": "eew-3-19-13",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "revenge",
+      "uzbek": "To leap means to jump a long distance."
+    },
+    {
+      "id": "eew-3-19-14",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "shame",
+      "uzbek": "-* He had to leap over the gap to reach the other side of the hill."
+    },
+    {
+      "id": "eew-3-19-15",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "sigh",
+      "uzbek": "magnificent [maegntfasant] adj."
+    },
+    {
+      "id": "eew-3-19-16",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "sneak",
+      "uzbek": "When something is magnificent, it is beautiful and grand."
+    },
+    {
+      "id": "eew-3-19-17",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "spare",
+      "uzbek": "-*■ The man gave his wife a pair ofmagnificent diamond earrings."
+    },
+    {
+      "id": "eew-3-19-18",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "stem",
+      "uzbek": "beneath [binke] prep."
+    },
+    {
+      "id": "eew-3-19-19",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "supper",
+      "uzbek": "If something is beneath something else, it is under it."
+    },
+    {
+      "id": "eew-3-19-20",
+      "unit": 19,
+      "category": "Topic vocabulary",
+      "english": "tender",
+      "uzbek": "-* The largest part of an iceberg lies beneath the waterline."
+    },
+    {
+      "id": "eew-3-20-1",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "beneath",
+      "uzbek": "-♦ The supreme officer was in charge of keeping the citizens calm."
+    },
+    {
+      "id": "eew-3-20-2",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "cub",
+      "uzbek": "terrific [tarffik] adj."
+    },
+    {
+      "id": "eew-3-20-3",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "dawn",
+      "uzbek": "When something is terrific, it is very good."
+    },
+    {
+      "id": "eew-3-20-4",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "dissatisfied",
+      "uzbek": "-*■My youngest daughter is a terrific painter."
+    },
+    {
+      "id": "eew-3-20-5",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "ease",
+      "uzbek": "trait [treit] n."
+    },
+    {
+      "id": "eew-3-20-6",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "evident",
+      "uzbek": "A trait is part of someone’s personality."
+    },
+    {
+      "id": "eew-3-20-7",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "hail",
+      "uzbek": "-* One trait ofSalvador’s personality is his cheerfulness."
+    },
+    {
+      "id": "eew-3-20-8",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "howl",
+      "uzbek": "vital [vaitl] adj."
+    },
+    {
+      "id": "eew-3-20-9",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "leap",
+      "uzbek": "When something is vital, it is necessary for life."
+    },
+    {
+      "id": "eew-3-20-10",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "magnificent",
+      "uzbek": "-♦ The heart is a vital organ."
+    },
+    {
+      "id": "eew-3-20-11",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "necessity",
+      "uzbek": "-* The students put special emphasis on chapter 4 because it will be onti"
+    },
+    {
+      "id": "eew-3-20-12",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "outcome",
+      "uzbek": "fable [feibal] n."
+    },
+    {
+      "id": "eew-3-20-13",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "pile",
+      "uzbek": "A fable is a short story that teaches a lesson."
+    },
+    {
+      "id": "eew-3-20-14",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "profound",
+      "uzbek": "-* In the fable about the tortoise and the hare, the lesson is consistency."
+    },
+    {
+      "id": "eew-3-20-15",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "seize",
+      "uzbek": "feast [first] n."
+    },
+    {
+      "id": "eew-3-20-16",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "squeeze",
+      "uzbek": "A feast is a large meal for many people."
+    },
+    {
+      "id": "eew-3-20-17",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "supreme",
+      "uzbek": "-+ At Thanksgiving, I enjoy a wonderful feast with my family."
+    },
+    {
+      "id": "eew-3-20-18",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "terrific",
+      "uzbek": "glow [glou] v."
+    },
+    {
+      "id": "eew-3-20-19",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "trait",
+      "uzbek": "To glow is to make a soft light."
+    },
+    {
+      "id": "eew-3-20-20",
+      "unit": 20,
+      "category": "Topic vocabulary",
+      "english": "vital",
+      "uzbek": "-* The small flame glowed softly."
+    },
+    {
+      "id": "eew-3-21-1",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "accustomed",
+      "uzbek": "-* The bird was standing on the tree’s stiff branch."
+    },
+    {
+      "id": "eew-3-21-2",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "affirm",
+      "uzbek": "stroke [strouk] v."
+    },
+    {
+      "id": "eew-3-21-3",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "astonished",
+      "uzbek": "To stroke is to move a hand over something or someone."
+    },
+    {
+      "id": "eew-3-21-4",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "bang",
+      "uzbek": "-* She stroked her cheek to see if there was something on it."
+    },
+    {
+      "id": "eew-3-21-5",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "clan",
+      "uzbek": "tragic [traedjik] adj."
+    },
+    {
+      "id": "eew-3-21-6",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "dim",
+      "uzbek": "When something is tragic, it is connected with death and suffering."
+    },
+    {
+      "id": "eew-3-21-7",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "emphasis",
+      "uzbek": "— The airplane crashed in a tragic accident."
+    },
+    {
+      "id": "eew-3-21-8",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "fable",
+      "uzbek": "tim e [tju:n] n."
+    },
+    {
+      "id": "eew-3-21-9",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "feast",
+      "uzbek": "A tune is a song."
+    },
+    {
+      "id": "eew-3-21-10",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "glow",
+      "uzbek": "— The students played a familiar tune for the audience."
+    },
+    {
+      "id": "eew-3-21-11",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "hollow",
+      "uzbek": "-+ The headline on the front page was about the economy."
+    },
+    {
+      "id": "eew-3-21-12",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "instinct",
+      "uzbek": "informal [informal] adj."
+    },
+    {
+      "id": "eew-3-21-13",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "joint",
+      "uzbek": "When something is informal, it is not official."
+    },
+    {
+      "id": "eew-3-21-14",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "leak",
+      "uzbek": "-* They had an informal meeting to talk about their experiences."
+    },
+    {
+      "id": "eew-3-21-15",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "physician",
+      "uzbek": "doza, miqdor"
+    },
+    {
+      "id": "eew-3-21-16",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "sacrifice",
+      "uzbek": "bo'yamoq"
+    },
+    {
+      "id": "eew-3-21-17",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "stiff",
+      "uzbek": "daraja"
+    },
+    {
+      "id": "eew-3-21-18",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "stroke",
+      "uzbek": "jins"
+    },
+    {
+      "id": "eew-3-21-19",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "tragic",
+      "uzbek": "sarlavha"
+    },
+    {
+      "id": "eew-3-21-20",
+      "unit": 21,
+      "category": "Topic vocabulary",
+      "english": "tune",
+      "uzbek": "norasmiy"
+    },
+    {
+      "id": "eew-3-22-1",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "accommodate",
+      "uzbek": "so'ramoq, so'rab bilmoq"
+    },
+    {
+      "id": "eew-3-22-2",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "circus",
+      "uzbek": "xabarchi, darakchi"
+    },
+    {
+      "id": "eew-3-22-3",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "coincide",
+      "uzbek": "diqqat bilan qaramoq"
+    },
+    {
+      "id": "eew-3-22-4",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "commission",
+      "uzbek": "portret, sur'at"
+    },
+    {
+      "id": "eew-3-22-5",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "dose",
+      "uzbek": "qimirlamay turmoq"
+    },
+    {
+      "id": "eew-3-22-6",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "dye",
+      "uzbek": "rancho, ferma"
+    },
+    {
+      "id": "eew-3-22-7",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "extent",
+      "uzbek": "boshqarmoq"
+    },
+    {
+      "id": "eew-3-22-8",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "gender",
+      "uzbek": "yo'l-yo'l chiziq"
+    },
+    {
+      "id": "eew-3-22-9",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "headline",
+      "uzbek": "qo'lga o'rgangan"
+    },
+    {
+      "id": "eew-3-22-10",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "informal",
+      "uzbek": "undamoq"
+    },
+    {
+      "id": "eew-3-22-11",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "inquire",
+      "uzbek": "aborigen"
+    },
+    {
+      "id": "eew-3-22-12",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "messenger",
+      "uzbek": "taqiqlamoq"
+    },
+    {
+      "id": "eew-3-22-13",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "peer",
+      "uzbek": "ehtiyotkor"
+    },
+    {
+      "id": "eew-3-22-14",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "portrait",
+      "uzbek": "tan olmoq"
+    },
+    {
+      "id": "eew-3-22-15",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "pose",
+      "uzbek": "qishloq uyi, kotedj"
+    },
+    {
+      "id": "eew-3-22-16",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "ranch",
+      "uzbek": "kunduz kuni"
+    },
+    {
+      "id": "eew-3-22-17",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "steer",
+      "uzbek": "ilojsiz"
+    },
+    {
+      "id": "eew-3-22-18",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "stripe",
+      "uzbek": "rangini yo'qotmoq"
+    },
+    {
+      "id": "eew-3-22-19",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "tame",
+      "uzbek": "yirtqich, vaxshiy"
+    },
+    {
+      "id": "eew-3-22-20",
+      "unit": 22,
+      "category": "Topic vocabulary",
+      "english": "tempt",
+      "uzbek": "qumor o'ynamoq"
+    },
+    {
+      "id": "eew-3-23-1",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "Aborigine",
+      "uzbek": "maysazor"
+    },
+    {
+      "id": "eew-3-23-2",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "ban",
+      "uzbek": "o't o'rmoq"
+    },
+    {
+      "id": "eew-3-23-3",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "cautious",
+      "uzbek": "quvg'indi, qidiruvdagi shaxs"
+    },
+    {
+      "id": "eew-3-23-4",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "confess",
+      "uzbek": "maqsad, niyat"
+    },
+    {
+      "id": "eew-3-23-5",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "cottage",
+      "uzbek": "karmon"
+    },
+    {
+      "id": "eew-3-23-6",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "daytime",
+      "uzbek": "qalmoq"
+    },
+    {
+      "id": "eew-3-23-7",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "desperate",
+      "uzbek": "kamdan-kam"
+    },
+    {
+      "id": "eew-3-23-8",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "fade",
+      "uzbek": "soqol olmoq"
+    },
+    {
+      "id": "eew-3-23-9",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "fierce",
+      "uzbek": "juda qo'rqqan"
+    },
+    {
+      "id": "eew-3-23-10",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "gamble",
+      "uzbek": "sehrgar"
+    },
+    {
+      "id": "eew-3-23-11",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "lawn",
+      "uzbek": "yuk"
+    },
+    {
+      "id": "eew-3-23-12",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "mow",
+      "uzbek": "lampochka"
+    },
+    {
+      "id": "eew-3-23-13",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "outlaw",
+      "uzbek": "pochka, dasta"
+    },
+    {
+      "id": "eew-3-23-14",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "prospect",
+      "uzbek": "chorva mollari"
+    },
+    {
+      "id": "eew-3-23-15",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "purse",
+      "uzbek": "qochmoq, qochib qutulmoq"
+    },
+    {
+      "id": "eew-3-23-16",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "rod",
+      "uzbek": "o't/maysa yemoq"
+    },
+    {
+      "id": "eew-3-23-17",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "seldom",
+      "uzbek": "ochko'zlik"
+    },
+    {
+      "id": "eew-3-23-18",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "shave",
+      "uzbek": "poda"
+    },
+    {
+      "id": "eew-3-23-19",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "terrified",
+      "uzbek": "ishga tushirmoq, yoqmoq"
+    },
+    {
+      "id": "eew-3-23-20",
+      "unit": 23,
+      "category": "Topic vocabulary",
+      "english": "wizard",
+      "uzbek": "yo'lak"
+    },
+    {
+      "id": "eew-3-24-1",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "baggage",
+      "uzbek": "jasorat"
+    },
+    {
+      "id": "eew-3-24-2",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "bulb",
+      "uzbek": "optimist, nekbin"
+    },
+    {
+      "id": "eew-3-24-3",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "bundle",
+      "uzbek": "parad, namoyish"
+    },
+    {
+      "id": "eew-3-24-4",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "cattle",
+      "uzbek": "tosh yotqizmoq"
+    },
+    {
+      "id": "eew-3-24-5",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "flee",
+      "uzbek": "arvoh, sharpa"
+    },
+    {
+      "id": "eew-3-24-6",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "graze",
+      "uzbek": "ixcham, ko'tarib yurishga qulay"
+    },
+    {
+      "id": "eew-3-24-7",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "greed",
+      "uzbek": "plakat, afisha"
+    },
+    {
+      "id": "eew-3-24-8",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "herd",
+      "uzbek": "qashimoq"
+    },
+    {
+      "id": "eew-3-24-9",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "initiate",
+      "uzbek": "simfoniya"
+    },
+    {
+      "id": "eew-3-24-10",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "lane",
+      "uzbek": "beva, tul"
+    },
+    {
+      "id": "eew-3-24-11",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "luggage",
+      "uzbek": "tarqatmoq, yoymoq"
+    },
+    {
+      "id": "eew-3-24-12",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "nerve",
+      "uzbek": "oqibatda, natija o'laroq"
+    },
+    {
+      "id": "eew-3-24-13",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "optimist",
+      "uzbek": "kelib chiqmoq, hosil bo'lmoq"
+    },
+    {
+      "id": "eew-3-24-14",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "parade",
+      "uzbek": "cho'kib o'lmoq"
+    },
+    {
+      "id": "eew-3-24-15",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "pave",
+      "uzbek": "sulola"
+    },
+    {
+      "id": "eew-3-24-16",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "phantom",
+      "uzbek": "bo'lak, parcha"
+    },
+    {
+      "id": "eew-3-24-17",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "portable",
+      "uzbek": "qirov"
+    },
+    {
+      "id": "eew-3-24-18",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "poster",
+      "uzbek": "illyuziya"
+    },
+    {
+      "id": "eew-3-24-19",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "scratch",
+      "uzbek": "kirib vayron qilmoq"
+    },
+    {
+      "id": "eew-3-24-20",
+      "unit": 24,
+      "category": "Topic vocabulary",
+      "english": "symphony",
+      "uzbek": "leytenant"
+    },
+    {
+      "id": "eew-3-25-1",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "widow",
+      "uzbek": "-* Some people feel so sad that they think suicide is the only answer."
+    },
+    {
+      "id": "eew-3-25-2",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "circulate",
+      "uzbek": "tremble [trembal] v ."
+    },
+    {
+      "id": "eew-3-25-3",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "consequent",
+      "uzbek": "To tremble is to shake as a result of cold weather."
+    },
+    {
+      "id": "eew-3-25-4",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "derive",
+      "uzbek": "-*■ Harry was not used to the cold, so he trembled most of the day."
+    },
+    {
+      "id": "eew-3-25-5",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "drown",
+      "uzbek": "underlying [Andarlaiir]] a d j ."
+    },
+    {
+      "id": "eew-3-25-6",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "dynasty",
+      "uzbek": "When something is underlying, it is a hidden cause of something else."
+    },
+    {
+      "id": "eew-3-25-7",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "fraction",
+      "uzbek": "-» Her underlying fear offlying reduced her traveling options."
+    },
+    {
+      "id": "eew-3-25-8",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "frost",
+      "uzbek": "V ia [vi:a] p r e p ."
+    },
+    {
+      "id": "eew-3-25-9",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "illusion",
+      "uzbek": "To travel via something means to travel through or using something."
+    },
+    {
+      "id": "eew-3-25-10",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "invade",
+      "uzbek": "-+ We arrived in the city from the airport via the train."
+    },
+    {
+      "id": "eew-3-25-11",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "lieutenant",
+      "uzbek": "quchoqlamoq, quchoqlashmoq"
+    },
+    {
+      "id": "eew-3-25-12",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "marine",
+      "uzbek": "kanalizatsiya trubasi"
+    },
+    {
+      "id": "eew-3-25-13",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "merit",
+      "uzbek": "jirkanch, qo'lansa"
+    },
+    {
+      "id": "eew-3-25-14",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "navy",
+      "uzbek": "egilmoq, bukilmoq"
+    },
+    {
+      "id": "eew-3-25-15",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "polar",
+      "uzbek": "bosmoq, preslamoq"
+    },
+    {
+      "id": "eew-3-25-16",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "ray",
+      "uzbek": "qulab tushmoq"
+    },
+    {
+      "id": "eew-3-25-17",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "resign",
+      "uzbek": "aralashtirmoq"
+    },
+    {
+      "id": "eew-3-25-18",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "suicide",
+      "uzbek": "kuz"
+    },
+    {
+      "id": "eew-3-25-19",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "tremble",
+      "uzbek": "chekkada"
+    },
+    {
+      "id": "eew-3-25-20",
+      "unit": 25,
+      "category": "Topic vocabulary",
+      "english": "underlying",
+      "uzbek": "o'zgartirmoq"
+    },
+    {
+      "id": "eew-3-26-1",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "via",
+      "uzbek": "sim"
+    },
+    {
+      "id": "eew-3-26-2",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "alter",
+      "uzbek": "artmoq"
+    },
+    {
+      "id": "eew-3-26-3",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "aside",
+      "uzbek": "kvitantsiya, tasdiq hujjati"
+    },
+    {
+      "id": "eew-3-26-4",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "autumn",
+      "uzbek": "kley, yelim"
+    },
+    {
+      "id": "eew-3-26-5",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "blend",
+      "uzbek": "hasadgo'y"
+    },
+    {
+      "id": "eew-3-26-6",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "collapse",
+      "uzbek": "zanjabil"
+    },
+    {
+      "id": "eew-3-26-7",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "crush",
+      "uzbek": "peredoxranitel"
+    },
+    {
+      "id": "eew-3-26-8",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "curve",
+      "uzbek": "un"
+    },
+    {
+      "id": "eew-3-26-9",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "disgusting",
+      "uzbek": "mushakbozlik"
+    },
+    {
+      "id": "eew-3-26-10",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "drain",
+      "uzbek": "hasad qilmoq, ko'ra olmaslik"
+    },
+    {
+      "id": "eew-3-26-11",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "embrace",
+      "uzbek": "marjon"
+    },
+    {
+      "id": "eew-3-26-12",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "envy",
+      "uzbek": "shu paytda"
+    },
+    {
+      "id": "eew-3-26-13",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "fireworks",
+      "uzbek": "haqorat qilmoq"
+    },
+    {
+      "id": "eew-3-26-14",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "flour",
+      "uzbek": "ma'daniy meros"
+    },
+    {
+      "id": "eew-3-26-15",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "fuse",
+      "uzbek": "bo'rttirmoq"
+    },
+    {
+      "id": "eew-3-26-16",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "ginger",
+      "uzbek": "sudramoq"
+    },
+    {
+      "id": "eew-3-26-17",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "jealous",
+      "uzbek": "zabt etmoq, egallab olmoq"
+    },
+    {
+      "id": "eew-3-26-18",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "paste",
+      "uzbek": "mallasoch ayol"
+    },
+    {
+      "id": "eew-3-26-19",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "receipt",
+      "uzbek": "elchi"
+    },
+    {
+      "id": "eew-3-26-20",
+      "unit": 26,
+      "category": "Topic vocabulary",
+      "english": "wipe",
+      "uzbek": "tan olmoq"
+    },
+    {
+      "id": "eew-3-27-1",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "wire",
+      "uzbek": "vaza"
+    },
+    {
+      "id": "eew-3-27-2",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "acknowledge",
+      "uzbek": "metal idish"
+    },
+    {
+      "id": "eew-3-27-3",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "ambassador",
+      "uzbek": "ishonmaydigan, gumonsiraydigan"
+    },
+    {
+      "id": "eew-3-27-4",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "blonde",
+      "uzbek": "uyum, g'aram"
+    },
+    {
+      "id": "eew-3-27-5",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "conquer",
+      "uzbek": "manzara"
+    },
+    {
+      "id": "eew-3-27-6",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "drag",
+      "uzbek": "gunoh"
+    },
+    {
+      "id": "eew-3-27-7",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "exaggerate",
+      "uzbek": "mish-mish"
+    },
+    {
+      "id": "eew-3-27-8",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "heritage",
+      "uzbek": "noto'g'ri fikr"
+    },
+    {
+      "id": "eew-3-27-9",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "insult",
+      "uzbek": "qadrli, ardoqli"
+    },
+    {
+      "id": "eew-3-27-10",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "meanwhile",
+      "uzbek": "zodagon, oqsuyak"
+    },
+    {
+      "id": "eew-3-27-11",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "necklace",
+      "uzbek": "-* Things like milk and cheese are dairy foods."
+    },
+    {
+      "id": "eew-3-27-12",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "noble",
+      "uzbek": "descend [disend] v."
+    },
+    {
+      "id": "eew-3-27-13",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "precious",
+      "uzbek": "To descend is to go downward."
+    },
+    {
+      "id": "eew-3-27-14",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "prejudice",
+      "uzbek": "-* I descended the stairs to get out ofthe building."
+    },
+    {
+      "id": "eew-3-27-15",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "rumor",
+      "uzbek": "g ro c e r [grouser] n."
+    },
+    {
+      "id": "eew-3-27-16",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "sin",
+      "uzbek": "A grocer is a person who sells food."
+    },
+    {
+      "id": "eew-3-27-17",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "spectacle",
+      "uzbek": "-+ Our grocer, Mr. Smith, is a very kind man."
+    },
+    {
+      "id": "eew-3-27-18",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "stack",
+      "uzbek": "hesitate [hezateit] v."
+    },
+    {
+      "id": "eew-3-27-19",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "suspicious",
+      "uzbek": "To hesitate is to wait for a short time before doing something."
+    },
+    {
+      "id": "eew-3-27-20",
+      "unit": 27,
+      "category": "Topic vocabulary",
+      "english": "tin",
+      "uzbek": "-*■He hesitated for a moment before he decided which choice to make."
+    },
+    {
+      "id": "eew-3-28-1",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "vase",
+      "uzbek": "fojia"
+    },
+    {
+      "id": "eew-3-28-2",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "ache",
+      "uzbek": "suv sathi"
+    },
+    {
+      "id": "eew-3-28-3",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "arctic",
+      "uzbek": "shaharga tutashgan posyolka"
+    },
+    {
+      "id": "eew-3-28-4",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "canal",
+      "uzbek": "qaysar, o'jar"
+    },
+    {
+      "id": "eew-3-28-5",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "chemist",
+      "uzbek": "sochilmoq"
+    },
+    {
+      "id": "eew-3-28-6",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "chill",
+      "uzbek": "keyinga qoldirmoq, kechiktirmoq"
+    },
+    {
+      "id": "eew-3-28-7",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "congress",
+      "uzbek": "itarmoq"
+    },
+    {
+      "id": "eew-3-28-8",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "dairy",
+      "uzbek": "savdogar"
+    },
+    {
+      "id": "eew-3-28-9",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "descend",
+      "uzbek": "yengil yugurmoq"
+    },
+    {
+      "id": "eew-3-28-10",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "grocer",
+      "uzbek": "tashkilot, muassasa"
+    },
+    {
+      "id": "eew-3-28-11",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "hesitate",
+      "uzbek": "nazar tashlamoq"
+    },
+    {
+      "id": "eew-3-28-12",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "institution",
+      "uzbek": "tikilib qaramoq"
+    },
+    {
+      "id": "eew-3-28-13",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "jog",
+      "uzbek": "xo'mraymoq, qovog'ini solmoq"
+    },
+    {
+      "id": "eew-3-28-14",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "merchant",
+      "uzbek": "vayron qilmoq, xarob qilmoq"
+    },
+    {
+      "id": "eew-3-28-15",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "poke",
+      "uzbek": "tanqid"
+    },
+    {
+      "id": "eew-3-28-16",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "postpone",
+      "uzbek": "yengmoq"
+    },
+    {
+      "id": "eew-3-28-17",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "splash",
+      "uzbek": "tobut"
+    },
+    {
+      "id": "eew-3-28-18",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "stubborn",
+      "uzbek": "sharoit, vaziyat"
+    },
+    {
+      "id": "eew-3-28-19",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "suburb",
+      "uzbek": "sertifikat, guvohnoma"
+    },
+    {
+      "id": "eew-3-28-20",
+      "unit": 28,
+      "category": "Topic vocabulary",
+      "english": "tide",
+      "uzbek": "bomba"
+    },
+    {
+      "id": "eew-3-29-1",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "tragedy",
+      "uzbek": "andoza olmoq"
+    },
+    {
+      "id": "eew-3-29-2",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "bomb",
+      "uzbek": "suv osti kemasi"
+    },
+    {
+      "id": "eew-3-29-3",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "certificate",
+      "uzbek": "souvenir, esdalik sovg'a"
+    },
+    {
+      "id": "eew-3-29-4",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "circumstance",
+      "uzbek": "aylantirmoq, aylanmoq"
+    },
+    {
+      "id": "eew-3-29-5",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "coffin",
+      "uzbek": "suratini chizmoq"
+    },
+    {
+      "id": "eew-3-29-6",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "cope",
+      "uzbek": "yadroviy"
+    },
+    {
+      "id": "eew-3-29-7",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "criticism",
+      "uzbek": "mikroskop"
+    },
+    {
+      "id": "eew-3-29-8",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "devastate",
+      "uzbek": "litsenziya, guvohnoma"
+    },
+    {
+      "id": "eew-3-29-9",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "frown",
+      "uzbek": "kuyov"
+    },
+    {
+      "id": "eew-3-29-10",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "gaze",
+      "uzbek": "qayg'u"
+    },
+    {
+      "id": "eew-3-29-11",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "glance",
+      "uzbek": "sakramoq"
+    },
+    {
+      "id": "eew-3-29-12",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "grief",
+      "uzbek": "ilgak"
+    },
+    {
+      "id": "eew-3-29-13",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "groom",
+      "uzbek": "kamchilik, nuqson"
+    },
+    {
+      "id": "eew-3-29-14",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "license",
+      "uzbek": "paydo bo'lmoq"
+    },
+    {
+      "id": "eew-3-29-15",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "microscope",
+      "uzbek": "nozik, nimjon"
+    },
+    {
+      "id": "eew-3-29-16",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "nuclear",
+      "uzbek": "shkaf"
+    },
+    {
+      "id": "eew-3-29-17",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "portray",
+      "uzbek": "kapalak qurti"
+    },
+    {
+      "id": "eew-3-29-18",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "rotate",
+      "uzbek": "supurgi"
+    },
+    {
+      "id": "eew-3-29-19",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "souvenir",
+      "uzbek": "rakovina"
+    },
+    {
+      "id": "eew-3-29-20",
+      "unit": 29,
+      "category": "Topic vocabulary",
+      "english": "submarine",
+      "uzbek": "asbob, anjom"
+    },
+    {
+      "id": "eew-3-30-1",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "trace",
+      "uzbek": "foydalanmoq, ishlatmoq"
+    },
+    {
+      "id": "eew-3-30-2",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "appliance",
+      "uzbek": "urmoq, silkitmoq"
+    },
+    {
+      "id": "eew-3-30-3",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "basin",
+      "uzbek": "ont ichmoq"
+    },
+    {
+      "id": "eew-3-30-4",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "broom",
+      "uzbek": "tasma"
+    },
+    {
+      "id": "eew-3-30-5",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "caterpillar",
+      "uzbek": "dog'"
+    },
+    {
+      "id": "eew-3-30-6",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "cupboard",
+      "uzbek": "umurtqa"
+    },
+    {
+      "id": "eew-3-30-7",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "delicate",
+      "uzbek": "yeng"
+    },
+    {
+      "id": "eew-3-30-8",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "emerge",
+      "uzbek": "xoxlamaydigan"
+    },
+    {
+      "id": "eew-3-30-9",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "handicap",
+      "uzbek": "ketidan quvmoq"
+    },
+    {
+      "id": "eew-3-30-10",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "hook",
+      "uzbek": "kir, kirlar"
+    },
+    {
+      "id": "eew-3-30-11",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "hop",
+      "uzbek": "sakramoq"
+    },
+    {
+      "id": "eew-3-30-12",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "laundry",
+      "uzbek": "kir yuvish"
+    },
+    {
+      "id": "eew-3-30-13",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "pursue",
+      "uzbek": "ta’qib qilmoq"
+    },
+    {
+      "id": "eew-3-30-14",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "reluctant",
+      "uzbek": "istamaydigan, ko‘ngilsiz"
+    },
+    {
+      "id": "eew-3-30-15",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "sleeve",
+      "uzbek": "yeng"
+    },
+    {
+      "id": "eew-3-30-16",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "spine",
+      "uzbek": "umurtqa pog‘onasi"
+    },
+    {
+      "id": "eew-3-30-17",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "stain",
+      "uzbek": "dog‘, bo‘yoq izi"
+    },
+    {
+      "id": "eew-3-30-18",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "strip",
+      "uzbek": "yo‘lka; yechmoq"
+    },
+    {
+      "id": "eew-3-30-19",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "swear",
+      "uzbek": "qasam ichmoq"
+    },
+    {
+      "id": "eew-3-30-20",
+      "unit": 30,
+      "category": "Topic vocabulary",
+      "english": "swing",
+      "uzbek": "tebranmoq"
+    }
+  ]
+}

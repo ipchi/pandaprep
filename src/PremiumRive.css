@@ -1,0 +1,11 @@
+.premium-rive{display:inline-flex;position:relative;align-items:center;justify-content:center;flex-shrink:0;color:#dfb859;isolation:isolate}
+.premium-rive-static{display:grid;place-items:center;width:100%;height:100%;border-radius:28%;background:radial-gradient(ellipse at 28% 20%,#fff4bd26,transparent 66%),linear-gradient(145deg,#39345f,#141c37);border:1px solid #dac18b45;box-shadow:inset 0 1px 0 #ffffff12,0 12px 28px #0b102d24}
+.premium-rive-static>svg{width:55%;height:55%;filter:drop-shadow(0 3px 5px #0c102852)}
+.premium-rive-static>.animal-skin{width:85%;height:85%}
+.premium-rive canvas{border-radius:inherit;pointer-events:auto}
+.premium-rive-pending{gap:8px;padding:8px;color:inherit;border:1px dashed #aeb9c8;background:transparent;box-shadow:none;border-radius:14px;text-align:center;align-content:center}
+.premium-rive-pending>svg{width:24px;height:24px;filter:none;opacity:.65}
+.premium-rive-pending>small{font-size:10px;line-height:1.35;font-weight:600;color:inherit}
+.premium-rive-retry{position:absolute;inset:auto 3px 3px auto;width:24px;height:24px;display:grid;place-items:center;background:var(--surface,#fff);color:inherit;border:1px solid currentColor;border-radius:50%;cursor:pointer;z-index:1}
+.premium-rive[data-status=ready]{color:inherit}
+@media(prefers-reduced-motion:reduce){.premium-rive,.premium-rive *{animation:none!important;transition:none!important}}

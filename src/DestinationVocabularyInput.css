@@ -1,0 +1,38 @@
+.dv-letter-answer{width:min(100%,560px);margin:16px auto 12px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.dv-letter-boxes{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;max-width:100%}
+.dv-letter-box{width:32px;height:42px;border:2px solid #ddd6fe;border-radius:9px;background:#fff;display:grid;place-items:center;color:#172554;font-size:17px;font-weight:850;box-shadow:0 4px 10px #1725540a;transition:transform .12s,border-color .12s,background .12s}
+.dv-letter-box.is-space{color:transparent;background:#f8fafc;border-style:dashed}
+.dv-letter-answer:focus-within .dv-letter-box{border-color:#a78bfa;transform:translateY(-1px)}
+.dv-letter-input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.dv-letter-answer .dv-check-answer{min-width:150px;justify-content:center}
+.dv-letter-answer.is-wrong .dv-letter-box{border-color:#f43f5e;background:#fff1f2;color:#be123c;animation:dv-letter-shake .4s ease-in-out}
+.dv-letter-answer.is-correct .dv-letter-box{border-color:#16a34a;background:#dcfce7;color:#166534;animation:dv-letter-success .35s ease-out}
+.dv-letter-answer p{margin:0;font-size:12px}
+.dv-letter-answer p.is-correct{color:#15803d}
+.dv-letter-answer p.is-wrong{color:#be123c}
+@keyframes dv-letter-shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-5px)}40%{transform:translateX(5px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
+@keyframes dv-letter-success{0%{transform:scale(1)}50%{transform:scale(1.08)}100%{transform:scale(1)}}
+@media (max-width:420px){.dv-letter-box{width:27px;height:38px;font-size:15px}.dv-letter-boxes{gap:4px}}
+.dv-results-xp{display:inline-flex;align-items:center;justify-content:center;margin:4px auto 0!important;padding:7px 12px;border-radius:999px;background:#fef3c7;color:#b45309!important;font-weight:850;font-size:12px!important}
+.dv-session.test{background:linear-gradient(145deg,#fff7f8 0%,#fff 48%,#fff5f9 100%);border-color:#fecdd3}
+.dv-session.test .dv-session-top{padding:10px 14px;border-radius:18px;background:#fff;border:1px solid #ffe4e6;box-shadow:0 8px 22px #f43f5e12}
+.dv-session.test .dv-session-exit{color:#be123c}
+.dv-session.test .dv-session-label strong{color:#e11d48}
+.dv-session.test .dv-session-count{color:#be123c;background:#fff1f2;border-radius:999px;padding:7px 10px}
+.dv-session.test .dv-session-progress{height:9px;background:#ffe4e6;box-shadow:inset 0 1px 3px #be123c12}
+.dv-session.test .dv-session-progress i{background:linear-gradient(90deg,#f43f5e,#fb7185,#f97316)}
+.dv-session.test .dv-question-card{background:linear-gradient(145deg,#fff,#fff8fa);border:0;box-shadow:0 20px 45px #f43f5e18;position:relative;overflow:hidden}
+.dv-session.test .dv-question-card:before{content:"";position:absolute;inset:0 0 auto;height:6px;background:linear-gradient(90deg,#f43f5e,#fb7185,#f97316)}
+.dv-session.test .dv-question-type{color:#e11d48;background:#ffe4e6;border-radius:999px;padding:7px 11px}
+.dv-session.test .dv-question-label{color:#9f1239;font-weight:800}
+.dv-session.test .dv-question-card h1{color:#172554}
+.dv-session.test .dv-answer-grid{gap:12px;margin-top:25px}
+.dv-session.test .dv-answer-option{min-height:72px;border:2px solid transparent;text-align:left;font-weight:800;box-shadow:0 7px 16px #1725540b;position:relative;overflow:hidden}
+.dv-session.test .dv-answer-option:nth-child(1){background:#eff6ff;border-color:#bfdbfe;color:#1d4ed8}
+.dv-session.test .dv-answer-option:nth-child(2){background:#f5f3ff;border-color:#ddd6fe;color:#6d28d9}
+.dv-session.test .dv-answer-option:nth-child(3){background:#ecfeff;border-color:#a5f3fc;color:#0e7490}
+.dv-session.test .dv-answer-option:nth-child(4){background:#fff7ed;border-color:#fed7aa;color:#c2410c}
+.dv-session.test .dv-answer-option:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 12px 22px #f43f5e20}
+.dv-session.test .dv-answer-option.is-correct{background:#dcfce7;border-color:#22c55e;color:#166534;box-shadow:0 10px 22px #16a34a25}
+.dv-session.test .dv-answer-option.is-wrong{background:#ffe4e6;border-color:#f43f5e;color:#be123c;box-shadow:0 10px 22px #f43f5e25}
+.dv-session.test .dv-question-footer{color:#be123c}

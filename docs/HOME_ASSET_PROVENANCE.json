@@ -1,0 +1,165 @@
+{
+  "tool": "Built-in image_gen",
+  "date": "2026-11-14",
+  "transparent_background": true,
+  "third_party_icon_downloads_retained": false,
+  "source_mascot_reference": "public/images/pandaprep-hero-panda.webp",
+  "pandas": [
+    {
+      "file": "public/images/mobile-v2/panda-learning.webp",
+      "prompt": "Premium 3D PandaPrep panda, preserving the existing mascot proportions and expressive face, wearing royal-blue hoodie and blue headphones, holding an open blue B1 book; transparent background, isolated, no UI or watermark."
+    },
+    {
+      "file": "public/images/mobile-v2/panda-champion.webp",
+      "prompt": "Premium 3D PandaPrep panda with the same identity, royal-blue hoodie, golden champion headband and gold star trophy, friendly raised paw; transparent background, isolated, no UI or watermark."
+    }
+  ],
+  "icons": [
+    {
+      "file": "public/images/mobile-v2/coin.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: A small stack of two shiny golden coins, one upright coin in front with a simple embossed five-point star. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic and soft satin metallic materials, soft studio lighting from upper left, subtle contact shadow on the object only. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with generous clear padding. Transparent background, isolated cutout, no floor or scenery, no frame, no tile background, no UI mockup, no letters, no numbers, no text, no panda or other characters, no watermark. This is a still image, not animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/bell.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: One royal blue rounded notification bell with a tiny golden clapper, no red notification dot. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic and soft satin metallic materials, soft studio lighting from upper left, subtle contact shadow on the object only. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with generous clear padding. Transparent background, isolated cutout, no floor or scenery, no frame, no tile background, no UI mockup, no letters, no numbers, no text, no panda or other characters, no watermark. This is a still image, not animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/chat.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: One royal blue rounded chat bubble with two small white horizontal lines embossed in its face. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic and soft satin metallic materials, soft studio lighting from upper left, subtle contact shadow on the object only. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with generous clear padding. Transparent background, isolated cutout, no floor or scenery, no frame, no tile background, no UI mockup, no letters, no numbers, no text, no panda or other characters, no watermark. This is a still image, not animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/headphones.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: One pair of glossy lavender and violet over-ear headphones with rounded soft cushions. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic and soft satin metallic materials, soft studio lighting from upper left, subtle contact shadow on the object only. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with generous clear padding. Transparent background, isolated cutout, no floor or scenery, no frame, no tile background, no UI mockup, no letters, no numbers, no text, no panda or other characters, no watermark. This is a still image, not animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/video.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: One coral red rounded movie clapperboard with a white triangular play symbol on the front and a coral and white striped hinged top. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic and soft satin metallic materials, soft studio lighting from upper left, subtle contact shadow on the object only. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with generous clear padding. Transparent background, isolated cutout, no floor or scenery, no frame, no tile background, no UI mockup, no letters, no numbers, no text, no panda or other characters, no watermark. This is a still image, not animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/trophy.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: One gold winner trophy with two rounded handles and an embossed five-point star. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic and soft satin metallic materials, soft studio lighting from upper left, subtle contact shadow on the object only. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with generous clear padding. Transparent background, isolated cutout, no floor or scenery, no frame, no tile background, no UI mockup, no letters, no numbers, no text, no panda or other characters, no watermark. This is a still image, not animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/star.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: One golden yellow softly inflated five-point star. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic and soft satin metallic materials, soft studio lighting from upper left, subtle contact shadow on the object only. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with generous clear padding. Transparent background, isolated cutout, no floor or scenery, no frame, no tile background, no UI mockup, no letters, no numbers, no text, no panda or other characters, no watermark. This is a still image, not animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/rank.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: A cyan and sky blue three-step winners podium with a small gold star above its tallest central step. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic and soft satin metallic materials, soft studio lighting from upper left, subtle contact shadow on the object only. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with generous clear padding. Transparent background, isolated cutout, no floor or scenery, no frame, no tile background, no UI mockup, no letters, no numbers, no text, no panda or other characters, no watermark. This is a still image, not animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/book.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: A small stack of two chunky blue and golden orange closed books with rounded corners and cream page edges. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic and soft satin metallic materials, soft studio lighting from upper left, subtle contact shadow on the object only. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with generous clear padding. Transparent background, isolated cutout, no floor or scenery, no frame, no tile background, no UI mockup, no letters, no numbers, no text, no panda or other characters, no watermark. This is a still image, not animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/flash.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: One small glossy golden yellow lightning bolt with softly rounded edges. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic and soft satin metallic materials, soft studio lighting from upper left, subtle contact shadow on the object only. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with generous clear padding. Transparent background, isolated cutout, no floor or scenery, no frame, no tile background, no UI mockup, no letters, no numbers, no text, no panda or other characters, no watermark. This is a still image, not animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/swords.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: Two small crossed toy sabers, with rounded silver blades, royal blue grips and lavender hilts, a friendly game UI symbol. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic and soft satin metallic materials, soft studio lighting from upper left, subtle contact shadow on the object only. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with generous clear padding. Transparent background, isolated cutout, no floor or scenery, no frame, no tile background, no UI mockup, no letters, no numbers, no text, no panda or other characters, no watermark. This is a still image, not animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/chart.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: Three small sky-blue and cyan ascending statistics bars on a softly rounded base. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic and soft satin metallic materials, soft studio lighting from upper left, subtle contact shadow on the object only. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with generous clear padding. Transparent background, isolated cutout, no floor or scenery, no frame, no tile background, no UI mockup, no letters, no numbers, no text, no panda or other characters, no watermark. This is a still image, not animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/home.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: One small royal-blue rounded house, glossy softly flattened blue roof, warm cream walls, tiny blue door, welcoming simple silhouette. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic with soft studio lighting from upper left. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with clear padding. Transparent background, isolated cutout, no floor, no scenery, no frame, no tile background, no UI, no words or numbers, no panda or other characters, no watermark, no animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/education.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: One soft mint-green and turquoise graduation cap with a small golden tassel. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic with soft studio lighting from upper left. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with clear padding. Transparent background, isolated cutout, no floor, no scenery, no frame, no tile background, no UI, no words or numbers, no panda or other characters, no watermark, no animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/game.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: One rounded periwinkle and royal-blue game controller with a cream d-pad and three small colorful buttons. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic with soft studio lighting from upper left. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with clear padding. Transparent background, isolated cutout, no floor, no scenery, no frame, no tile background, no UI, no words or numbers, no panda or other characters, no watermark, no animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/settings.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: One softly rounded royal-blue and lavender gear with a circular central hole. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic with soft studio lighting from upper left. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with clear padding. Transparent background, isolated cutout, no floor, no scenery, no frame, no tile background, no UI, no words or numbers, no panda or other characters, no watermark, no animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/more.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: Four small rounded glossy blue and lavender square tiles arranged in a balanced two-by-two grid. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic with soft studio lighting from upper left. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with clear padding. Transparent background, isolated cutout, no floor, no scenery, no frame, no tile background, no UI, no words or numbers, no panda or other characters, no watermark, no animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/lab.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: One rounded lilac laboratory flask with purple translucent liquid and two tiny blue bubbles. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic with soft studio lighting from upper left. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with clear padding. Transparent background, isolated cutout, no floor, no scenery, no frame, no tile background, no UI, no words or numbers, no panda or other characters, no watermark, no animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/target.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: One rounded coral red and cream archery target with a small golden arrow at its center. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic with soft studio lighting from upper left. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with clear padding. Transparent background, isolated cutout, no floor, no scenery, no frame, no tile background, no UI, no words or numbers, no panda or other characters, no watermark, no animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/timer.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: One rounded soft blue and white study timer clock with a golden small top button and simple blue hands, no numerals. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic with soft studio lighting from upper left. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with clear padding. Transparent background, isolated cutout, no floor, no scenery, no frame, no tile background, no UI, no words or numbers, no panda or other characters, no watermark, no animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/checklist.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE small static 3D UI icon for PandaPrep. Subject: One soft coral-pink clipboard with three simple blue check marks and short embossed lines, no letters. Premium toy-like 3D render, very smooth rounded geometry, gently flattened depth, clean minimal silhouette immediately legible at 32 pixels, polished plastic with soft studio lighting from upper left. Front three-quarter camera, consistent app icon style matching cute premium blue PandaPrep branding. Center the object and fill 82 percent of the square with clear padding. Transparent background, isolated cutout, no floor, no scenery, no frame, no tile background, no UI, no words or numbers, no panda or other characters, no watermark, no animation. Render exactly one icon, not a grid.",
+      "output_size": "160x160",
+      "format": "WebP, alpha, q88"
+    }
+  ],
+  "seasonalBanners": [
+    {
+      "file": "public/images/mobile-v2/arena-vs.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE original transparent cutout illustration for a PandaPrep mobile banner. Reference image is the existing PandaPrep mascot identity; preserve the same fluffy white tuft, glossy expressive eyes, rounded face, tiny nose, chubby proportions and premium fur rendering. Subject: Two cute PandaPrep panda friends in a friendly competitive face-off, facing one another with excited expressions, both in royal blue hoodies, one with a warm golden autumn scarf and the other with a soft light blue winter beanie. One raises a rounded paw for a fist bump and the other holds a little gold trophy. A small stylized golden-orange flame between them suggests an exciting HOT versus match, friendly and non-threatening. A few isolated golden autumn leaves and first tiny snowflakes around their shoulders, clear readable silhouettes.. Premium 3D render with very smooth soft rounded shapes, royal blue branding, soft studio light. Full head and upper torso and all important props visible, centered square composition with clear padding. Use only a few seasonal accents close to the characters, not a full background. Static still image. Transparent background, no UI, no frames, no typography, no watermark. B1 on the small book is allowed if present.",
+      "output_size": "640px wide",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/arena-shadowing.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE original transparent cutout illustration for a PandaPrep mobile banner. Reference image is the existing PandaPrep mascot identity; preserve the same fluffy white tuft, glossy expressive eyes, rounded face, tiny nose, chubby proportions and premium fur rendering. Subject: One cute PandaPrep panda in a royal blue hoodie and a light blue winter scarf, wearing glossy blue over-ear headphones, holding a small rounded blue microphone and speaking cheerfully. One paw gently cups the headphone ear. A few icy blue snowflakes and a small translucent blue sound-wave ribbon float close to the panda. Confident friendly expression, same rounded fluffy mascot face.. Premium 3D render with very smooth soft rounded shapes, royal blue branding, soft studio light. Full head and upper torso and all important props visible, centered square composition with clear padding. Use only a few seasonal accents close to the characters, not a full background. Static still image. Transparent background, no UI, no frames, no typography, no watermark. B1 on the small book is allowed if present.",
+      "output_size": "640px wide",
+      "format": "WebP, alpha, q88"
+    },
+    {
+      "file": "public/images/mobile-v2/arena-listening.webp",
+      "prompt": "Use case: stylized-concept. Asset type: ONE original transparent cutout illustration for a PandaPrep mobile banner. Reference image is the existing PandaPrep mascot identity; preserve the same fluffy white tuft, glossy expressive eyes, rounded face, tiny nose, chubby proportions and premium fur rendering. Subject: One cute PandaPrep panda in a royal blue hoodie and soft lavender earmuff headphones, wrapped in a small warm cream scarf, sitting and listening attentively while holding three rounded blue vocabulary cards and a small open blue B1 book. Gentle joyful focused expression. A few golden autumn leaves transitioning into pale blue snowflakes close to the panda. Cozy learning mood, no scenery.. Premium 3D render with very smooth soft rounded shapes, royal blue branding, soft studio light. Full head and upper torso and all important props visible, centered square composition with clear padding. Use only a few seasonal accents close to the characters, not a full background. Static still image. Transparent background, no UI, no frames, no typography, no watermark. B1 on the small book is allowed if present.",
+      "output_size": "640px wide",
+      "format": "WebP, alpha, q88"
+    }
+  ]
+}

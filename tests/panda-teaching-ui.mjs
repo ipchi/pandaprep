@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {build} from 'esbuild';
+import {JSDOM} from 'jsdom';
+import {createTeachingExercise,exerciseAction} from '../server/panda-exercises.mjs';
+const map=new Map(),db={get:async k=>structuredClone(map.get(k)),change:async(k,f)=>{const n=await f(structuredClone(map.get(k)));map.set(k,n);return n}};
+const cards=await createTeachingExercise(db,'student','kasr');
+const bundle=await build({stdin:{contents:`import React from 'react';import {createRoot} from 'react-dom/client';import Cards from './src/PandaTeachingCards';createRoot(document.getElementById('root')).render(React.createElement(Cards,{cards:window.cards}));`,resolveDir:process.cwd(),loader:'jsx'},bundle:true,write:false,format:'iife',platform:'browser',loader:{'.css':'empty'},define:{'process.env.NODE_ENV':'"production"'}});
+const dom=new JSDOM('<!doctype html><div id="root"></div>',{url:'https://panda.test',runScripts:'outside-only',pretendToBeVisual:true}),w=dom.window;w.cards=cards;let chats=0,checks=0,keys=0;
+w.document.addEventListener('keydown',()=>keys++);
+w.fetch=async(_path,init)=>{const body=JSON.parse(init.body);if(body.message)chats++;if(body.action==='exercise_check')checks++;return exerciseAction({db,learnerId:'student',body})};
+w.eval(bundle.outputFiles[0].text);const tick=()=>new Promise(r=>setTimeout(r,20));for(let i=0;i<50&&!w.document.querySelector('input');i++)await tick();
+const input=w.document.querySelector('input');assert.ok(input);Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype,'value').set.call(input,'1/2');input.dispatchEvent(new w.Event('input',{bubbles:true}));await tick();input.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Enter',bubbles:true}));for(let i=0;i<50&&!w.document.querySelector('.correct');i++)await tick();assert.equal(checks,1);assert.equal(chats,0);assert.equal(keys,0);assert.ok(w.document.querySelector('.correct'));assert.equal((await db.get('panda-learning:student')).topics.fraction.independent,1);dom.window.close();console.log('Card renders, Enter checks server-side, feedback and progress update without a chat message.');

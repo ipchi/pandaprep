@@ -1,0 +1,326 @@
+[
+  {
+    "id": "meditating-panda",
+    "name": "Panda",
+    "description": "Lottie animatsiyasi",
+    "icon": "panda",
+    "color": "#8b5cf6",
+    "surface": "#f1e9ff",
+    "motion": "float"
+  },
+  {
+    "id": "check-blue",
+    "name": "Ko‘k tasdiq",
+    "description": "Instagram uslubi",
+    "icon": "verified",
+    "color": "#179cf0",
+    "surface": "#e8f5ff",
+    "motion": "confirm"
+  },
+  {
+    "id": "check-gray",
+    "name": "Kulrang tasdiq",
+    "description": "YouTube uslubi",
+    "icon": "verified-round",
+    "color": "#697586",
+    "surface": "#edf0f4",
+    "motion": "confirm"
+  },
+  {
+    "id": "check-gold",
+    "name": "Oltin tasdiq",
+    "description": "Tasdiq uslubidagi bezak",
+    "icon": "verified",
+    "color": "#d99a16",
+    "surface": "#fff3d4",
+    "motion": "confirm"
+  },
+  {
+    "id": "crown",
+    "name": "Toj",
+    "description": "Qirollik kayfiyati",
+    "icon": "crown",
+    "color": "#d99015",
+    "surface": "#fff1c9",
+    "motion": "tilt"
+  },
+  {
+    "id": "star",
+    "name": "Yulduz",
+    "description": "Yorqin tanlov",
+    "icon": "star",
+    "color": "#ecae21",
+    "surface": "#fff5cb",
+    "motion": "pulse"
+  },
+  {
+    "id": "diamond",
+    "name": "Olmos",
+    "description": "Yaltiroq ko‘rinish",
+    "icon": "diamond",
+    "color": "#358fe9",
+    "surface": "#dfedff",
+    "motion": "tilt"
+  },
+  {
+    "id": "trophy",
+    "name": "Kubok",
+    "description": "G‘olib kayfiyati",
+    "icon": "trophy",
+    "color": "#d48c19",
+    "surface": "#fff0cb",
+    "motion": "float"
+  },
+  {
+    "id": "flame",
+    "name": "Olov",
+    "description": "Kuchli ishtiyoq",
+    "icon": "flame",
+    "color": "#f16b37",
+    "surface": "#ffe6d8",
+    "motion": "flicker"
+  },
+  {
+    "id": "rocket",
+    "name": "Raketa",
+    "description": "Maqsad sari",
+    "icon": "rocket",
+    "color": "#8e5ce1",
+    "surface": "#efe5ff",
+    "motion": "launch"
+  },
+  {
+    "id": "lightning",
+    "name": "Chaqmoq",
+    "description": "Tezkor fikr",
+    "icon": "lightning",
+    "color": "#e2a61b",
+    "surface": "#fff6ce",
+    "motion": "tilt"
+  },
+  {
+    "id": "heart",
+    "name": "Yurak",
+    "description": "Iliq kayfiyat",
+    "icon": "heart",
+    "color": "#e85883",
+    "surface": "#ffe0e9",
+    "motion": "heartbeat"
+  },
+  {
+    "id": "moon",
+    "name": "Oy",
+    "description": "Sokin tun",
+    "icon": "moon",
+    "color": "#7b69d8",
+    "surface": "#ece6ff",
+    "motion": "float"
+  },
+  {
+    "id": "sun",
+    "name": "Quyosh",
+    "description": "Yorug‘ kun",
+    "icon": "sun",
+    "color": "#e3a115",
+    "surface": "#fff1c6",
+    "motion": "turn"
+  },
+  {
+    "id": "planet",
+    "name": "Sayyora",
+    "description": "Keng orzular",
+    "icon": "planet",
+    "color": "#a15fc9",
+    "surface": "#f0e0fa",
+    "motion": "tilt"
+  },
+  {
+    "id": "flower",
+    "name": "Gul",
+    "description": "Bahor nafasi",
+    "icon": "flower",
+    "color": "#e56b9d",
+    "surface": "#ffe3f0",
+    "motion": "turn"
+  },
+  {
+    "id": "clover",
+    "name": "Omad",
+    "description": "To‘rt yaproq",
+    "icon": "clover",
+    "color": "#43a576",
+    "surface": "#dcf5e7",
+    "motion": "tilt"
+  },
+  {
+    "id": "leaf",
+    "name": "Yaproq",
+    "description": "Har kuni o‘sish",
+    "icon": "leaf",
+    "color": "#4d9d69",
+    "surface": "#e3f5de",
+    "motion": "float"
+  },
+  {
+    "id": "bird",
+    "name": "Qush",
+    "description": "Erkin parvoz",
+    "icon": "bird",
+    "color": "#439dd7",
+    "surface": "#dff4ff",
+    "motion": "float"
+  },
+  {
+    "id": "cat",
+    "name": "Mushuk",
+    "description": "Yoqimli hamroh",
+    "icon": "cat",
+    "color": "#df995a",
+    "surface": "#fff0df",
+    "motion": "tilt"
+  },
+  {
+    "id": "paw",
+    "name": "Panja",
+    "description": "Hayvonlar do‘sti",
+    "icon": "paw",
+    "color": "#ac77cf",
+    "surface": "#f3e5ff",
+    "motion": "pulse"
+  },
+  {
+    "id": "fish",
+    "name": "Baliq",
+    "description": "Moviy dunyo",
+    "icon": "fish",
+    "color": "#32a6b1",
+    "surface": "#dbf7f5",
+    "motion": "float"
+  },
+  {
+    "id": "ghost",
+    "name": "Arvohcha",
+    "description": "Quvnoq sir",
+    "icon": "ghost",
+    "color": "#8674d4",
+    "surface": "#ede9ff",
+    "motion": "float"
+  },
+  {
+    "id": "gamepad",
+    "name": "Geymer",
+    "description": "O‘yin ustasi",
+    "icon": "gamepad",
+    "color": "#7067d5",
+    "surface": "#e9e5ff",
+    "motion": "tilt"
+  },
+  {
+    "id": "headphones",
+    "name": "Quloqchin",
+    "description": "O‘z ritmingda",
+    "icon": "headphones",
+    "color": "#b16ac1",
+    "surface": "#f6e2fb",
+    "motion": "pulse"
+  },
+  {
+    "id": "music",
+    "name": "Musiqa",
+    "description": "Yoqimli ohang",
+    "icon": "music",
+    "color": "#df6c9e",
+    "surface": "#ffe5f1",
+    "motion": "tilt"
+  },
+  {
+    "id": "palette",
+    "name": "Rassom",
+    "description": "Ijodiy fikr",
+    "icon": "palette",
+    "color": "#ec925a",
+    "surface": "#ffecdb",
+    "motion": "tilt"
+  },
+  {
+    "id": "book",
+    "name": "Kitob",
+    "description": "Bilimga qiziqish",
+    "icon": "book",
+    "color": "#5885d1",
+    "surface": "#e4eeff",
+    "motion": "float"
+  },
+  {
+    "id": "graduate",
+    "name": "Bitiruvchi",
+    "description": "Katta maqsad",
+    "icon": "graduate",
+    "color": "#7669cb",
+    "surface": "#ebe6ff",
+    "motion": "tilt"
+  },
+  {
+    "id": "shield",
+    "name": "Qalqon",
+    "description": "Qat’iyat belgisi",
+    "icon": "shield",
+    "color": "#45a08d",
+    "surface": "#ddf5ee",
+    "motion": "pulse"
+  },
+  {
+    "id": "sparkles",
+    "name": "Yaltirash",
+    "description": "Bir chimdim sehr",
+    "icon": "sparkles",
+    "color": "#bc68d6",
+    "surface": "#f7e3ff",
+    "motion": "pulse"
+  },
+  {
+    "id": "coffee",
+    "name": "Qahva",
+    "description": "Mashq va tanaffus",
+    "icon": "coffee",
+    "color": "#ac7c55",
+    "surface": "#f7ebdf",
+    "motion": "float"
+  },
+  {
+    "id": "medal",
+    "name": "Medal",
+    "description": "Mehnat samarasi",
+    "icon": "medal",
+    "color": "#d59a22",
+    "surface": "#fff1d1",
+    "motion": "tilt"
+  },
+  {
+    "id": "flag",
+    "name": "Bayroq",
+    "description": "Yangi marralar",
+    "icon": "flag",
+    "color": "#d56880",
+    "surface": "#ffe4e9",
+    "motion": "float"
+  },
+  {
+    "id": "anchor",
+    "name": "Langar",
+    "description": "Ishonchli qadam",
+    "icon": "anchor",
+    "color": "#4c97ad",
+    "surface": "#e1f4fa",
+    "motion": "tilt"
+  },
+  {
+    "id": "infinity",
+    "name": "Cheksizlik",
+    "description": "O‘rganish davom etadi",
+    "icon": "infinity",
+    "color": "#7971dc",
+    "surface": "#e9e7ff",
+    "motion": "pulse"
+  }
+]

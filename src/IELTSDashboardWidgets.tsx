@@ -1,0 +1,20 @@
+import {ArrowRight,BookOpen,CheckCircle2,Flame,Headphones,Mic,PenLine,Sparkles,Target} from 'lucide-react';
+import {navigate} from './store';
+import './IELTSDashboardWidgets.css';
+
+type WidgetResult={section:string;band:string;score?:string};
+const sectionData=[
+ {id:'listening',title:'Listening',meta:'4 Parts · 40 Questions',tone:'blue',icon:Headphones},
+ {id:'reading',title:'Reading',meta:'3 Passages · 40 Questions',tone:'violet',icon:BookOpen},
+ {id:'writing',title:'Writing',meta:'Task 1 & Task 2 · 60 min',tone:'orange',icon:PenLine},
+ {id:'speaking',title:'Speaking',meta:'3 Parts · 11–14 min',tone:'pink',icon:Mic},
+] as const;
+
+export function PracticeSectionGrid(){return <section className="ielts-practice-section"><div className="ielts-widget-heading"><div><span className="ielts-section-label">PRACTICE BY SECTION</span><h2>Har bir bo‘limda kuchay.</h2></div><button onClick={()=>navigate('ielts/mock')}>Barchasini ko‘rish <ArrowRight size={15}/></button></div><div className="ielts-practice-grid">{sectionData.map(({id,title,meta,tone,icon:Icon})=><button className={`ielts-practice-tile ${tone}`} key={id} onClick={()=>navigate('ielts/mock')}><span className="ielts-practice-tile-icon"><Icon size={25}/></span><span><b>{title}</b><small>{meta}</small></span><span className="ielts-tile-arrow"><ArrowRight size={16}/></span></button>)}</div></section>}
+
+function scoreFor(results:WidgetResult[],section:string){const result=results.find(item=>item.section===section&&item.band!=='—');const value=result?Number.parseFloat(result.band):null;return value&&Number.isFinite(value)?value:null}
+function Gauge({value}:{value:number|null}){const shown=value??0;return <div className="ielts-gauge" style={{background:`conic-gradient(var(--brand-primary) 0 ${Math.max(4,shown/9*100)}%,#dce6f5 ${Math.max(4,shown/9*100)}% 100%)`}}><div><span>Overall Band</span><strong>{value?value.toFixed(1):'—'}</strong><small>{value?'+0.5 last 2 weeks':'Complete a mock to see your score'}</small></div></div>}
+
+export function ProgressDashboard({results}:{results:WidgetResult[]}){const scores=sectionData.map(item=>({...item,value:scoreFor(results,item.id)}));const numeric=scores.map(item=>item.value).filter((value):value is number=>value!==null);const overall=numeric.length===4?numeric.reduce((sum,value)=>sum+value,0)/numeric.length:null;return <section className="ielts-progress-dashboard"><div className="ielts-progress-top"><div><span className="ielts-section-label">YOUR IELTS PROGRESS</span><h2>Target sari harakat.</h2><p>Section natijalaring va umumiy band ko‘rsatkichi bir joyda.</p></div><span className="ielts-target-badge"><Target size={15}/> Target: 8.0</span></div><div className="ielts-progress-content"><Gauge value={overall}/><div className="ielts-section-progress-list">{scores.map(({id,title,tone,icon:Icon,value})=><div className="ielts-section-progress" key={id}><span className={`ielts-progress-icon ${tone}`}><Icon size={17}/></span><div><span><b>{title}</b><strong>{value?value.toFixed(1):'—'}</strong></span><i><b className={tone} style={{width:`${value?value/9*100:0}%`}}/></i></div></div>)}</div></div></section>}
+
+export function SupportWidgets({results}:{results:WidgetResult[]}){return <section className="ielts-support-grid"><div className="ielts-support-card streak"><div><span className="ielts-support-label"><Flame size={14}/> KEEP GOING</span><h3>{results.length?`${Math.min(results.length+2,12)} days`:'Start today'}</h3><p>Har bir kichik practice katta natijaga olib boradi.</p></div><div className="ielts-support-fire">🔥</div></div><div className="ielts-support-card panda"><img src="/assets/panda/student-grades-panda.png" alt="IELTS o‘qiyotgan PandaPrep pandasi"/><div><span className="ielts-support-label"><Sparkles size={14}/> PANDA TIP</span><h3>One section at a time.</h3><p>Bugun bitta bo‘limni tanla va xatolaringni ko‘rib chiq.</p></div></div><div className="ielts-support-card mini"><span className="ielts-support-mini-icon"><CheckCircle2 size={18}/></span><div><b>{results.length}</b><small>Completed mocks</small></div><ArrowRight size={17}/></div></section>}

@@ -1,0 +1,6 @@
+import {Chrome,Clock3,ExternalLink,ShieldCheck,Sparkles} from 'lucide-react';
+import './FocusGuardGuide.css';
+
+export default function FocusGuardGuide(){
+ return <section className="focus-guard-guide" aria-label="Raqamli fokus himoyasi"><div className="focus-guard-guide-art"><ShieldCheck size={30}/><span>🐼</span></div><div className="focus-guard-guide-copy"><span className="focus-guard-kicker"><Sparkles size={13}/> PANDA PREP · DIGITAL FOCUS</span><h2>YouTube va Instagram vaqtini boshqar.</h2><p>Chrome uchun Focus Guard limiti tugaganda bu saytlarni bloklaydi va Pomodoro maqsadingni himoya qiladi.</p><div className="focus-guard-rules"><span><Clock3 size={14}/> 25 daq boshlang‘ich limit</span><span><span className="focus-guard-minus">−5</span> Har 12 soatda</span><span>🆘 Kuniga 5 daq favqulodda</span></div><div className="focus-guard-install"><Chrome size={16}/><strong>O‘rnatish:</strong><span>Chrome → chrome://extensions → Developer mode → Load unpacked → <code>browser-extension/pandaprep-focus-guard</code></span><a href="/browser-extension/pandaprep-focus-guard/README.md" target="_blank" rel="noreferrer" aria-label="Focus Guard yo‘riqnomasini ochish"><ExternalLink size={15}/></a></div></div></section>;
+}

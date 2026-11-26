@@ -1,0 +1,61 @@
+import assert from 'node:assert/strict';
+import {build} from 'esbuild';
+import {JSDOM} from 'jsdom';
+
+const bundle=await build({stdin:{contents:`import React from 'react';import {createRoot} from 'react-dom/client';import Vocabulary from './src/DestinationVocabulary';const root=createRoot(document.getElementById('root'));window.show=route=>root.render(React.createElement(Vocabulary,{route}));`,resolveDir:process.cwd(),loader:'jsx'},bundle:true,write:false,format:'iife',platform:'browser',loader:{'.css':'empty'},define:{'process.env.NODE_ENV':'"production"'}});
+const dom=new JSDOM('<!doctype html><div id="root"></div>',{url:'https://panda.test/#english/destination-b1',runScripts:'outside-only',pretendToBeVisual:true});
+const {window}=dom,document=window.document,spoken=[];window.scrollTo=()=>{};window.AbortController=globalThis.AbortController;window.AbortSignal=globalThis.AbortSignal;
+window.SpeechSynthesisUtterance=class{constructor(text){this.text=text}};window.speechSynthesis={getVoices:()=>[{voiceURI:'us',lang:'en-US',name:'American'}],addEventListener(){},removeEventListener(){},cancel(){},speak(item){spoken.push(item.text);setTimeout(()=>item.onend?.(),1)}};
+const browserSetTimeout=window.setTimeout.bind(window);window.setTimeout=(callback,delay,...args)=>browserSetTimeout(callback,delay===2000?10:delay===4000?80:delay,...args);
+window.fetch=()=>Promise.resolve(new Response('{}',{status:404,headers:{'content-type':'application/json'}}));
+window.eval(bundle.outputFiles[0].text);
+const tick=()=>new Promise(resolve=>setTimeout(resolve,20));
+async function waitFor(selector,label){for(let i=0;i<100&&!document.querySelector(selector);i++)await tick();assert.ok(document.querySelector(selector),label)}
+function clickText(text){const button=[...document.querySelectorAll('button')].find(node=>node.textContent.trim()===text)||[...document.querySelectorAll('button')].find(node=>node.textContent.includes(text));assert.ok(button,`button ${text}`);button.click()}
+try{
+  window.show('english/destination-b1');
+  await waitFor('.dv-unit-card','unit selection renders');
+  assert.equal(document.querySelectorAll('.dv-unit-card').length,14);
+  clickText('Study');
+  await waitFor('.dv-unit-hero','selected unit renders');
+  clickText('Study vocabulary');
+  await waitFor('.dv-word-card','study list renders');
+  assert.ok(document.querySelector('.dv-auto-listening'));
+  document.querySelector('.dv-word-main').click();
+  await waitFor('.dv-word-sheet','word details sheet renders');
+  assert.ok(document.querySelector('.dv-word-sheet').textContent.includes('beat'));
+  document.querySelector('.dv-close').click();
+  clickText('Destination B1');
+  await tick();
+  clickText('Practice');
+  await waitFor('.dv-practice-card','practice menu renders');
+  [...document.querySelectorAll('.dv-practice-card')].find(node=>node.textContent.includes('Flashcards · Yodlash')).click();
+  await waitFor('.dv-settings-modal','memorize settings modal opens');
+  const automatic=document.querySelector('.dv-auto-memorize');assert.ok(automatic,'automatic option exists in memorize mode');automatic.querySelector('input').click();await tick();assert.equal(automatic.querySelector('input').checked,true);
+  clickText('Start Flashcards · Yodlash');
+  await waitFor('.dv-session.memorize','memorize session renders');
+  assert.ok(document.querySelector('.dv-session-label').textContent.includes('AUTO'));
+  await waitFor('.dv-flashcard.is-flipped','automatic memorize flips the card after two seconds');
+  assert.ok(spoken.length>=1,'first memorize card is pronounced automatically');
+  const firstSpoken=spoken.at(-1);
+  for(let i=0;i<10&&spoken.length<2;i++)await tick();
+  assert.ok(spoken.length>=2,'next memorize card is pronounced automatically');
+  assert.notEqual(spoken.at(-1),firstSpoken);
+  document.querySelector('.dv-session-exit').click();
+  await waitFor('.dv-practice-card','practice menu returns after memorize session');
+  document.querySelector('.dv-practice-card.flashcards').click();
+  await waitFor('.dv-settings-modal','settings modal opens only after mode selection');
+  assert.equal(document.querySelector('.dv-auto-memorize'),null,'automatic option is not shown in flashcard test mode');
+  assert.ok(document.querySelector('.dv-start-button.flashcards'));
+  clickText('Start Flashcards');
+  await waitFor('.dv-flashcard','flashcard session renders');
+  document.querySelector('.dv-flashcard').click();
+  await tick();
+  assert.ok(document.querySelector('.dv-flashcard.is-flipped'));
+  assert.ok(document.querySelector('.dv-letter-answer.is-wrong'),'revealing a test card immediately marks it wrong');
+  assert.ok(document.querySelector('.dv-letter-input').disabled,'cannot turn revealed answer into a correct submission');
+  assert.ok(document.querySelector('.dv-flash-nav'));
+  assert.ok(document.querySelector('.dv-session.flashcards'),'flashcard session keeps its signature mode class');
+  assert.equal(document.querySelectorAll('.dv-unit-card').length,0,'unit list is not duplicated inside a session');
+  console.log('PASS Destination vocabulary UI: units → study → details → practice menu → settings → flashcards.');
+}finally{dom.window.close()}

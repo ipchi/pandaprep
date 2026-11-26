@@ -1,0 +1,9 @@
+export const WORLD:{width:number;height:number;floor:number;playerWidth:number;playerHeight:number};
+export const GAPS:number[][];
+export const PLATFORMS:{x:number;y:number;w:number}[];
+export const TERMINALS:number[];
+export const HAZARDS:{x:number;w:number}[];
+export const COINS:number[];
+export function clamp(n:number,a:number,b:number):number;
+export function mathVictory(correct:number,total:number,minimum?:number):boolean;
+export function movePlayer(p:any,dt:number,now:number):void;

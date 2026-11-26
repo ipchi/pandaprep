@@ -1,0 +1,6 @@
+import {ArrowLeft,ExternalLink} from 'lucide-react';
+import {PageHeading} from './components';
+import {navigate} from './store';
+import {t as tr} from './i18n';
+import {premiumRiveAssets,PremiumRive} from './PremiumRive';
+export default function PremiumCredits(){return <div className="page"><button className="text-link" onClick={()=>navigate('profile')}><ArrowLeft size={16}/>{tr('Profilga qaytish')}</button><PageHeading eyebrow={tr('MANBALAR VA LITSENZIYALAR')} title={tr('Bezaklar haqida')} description={tr('Animatsiya manbalari va foydalanish ruxsatlari ochiq ko‘rsatiladi.')}/><div className="settings-grid">{premiumRiveAssets.map(asset=><article className="card settings-card" key={asset.id}><PremiumRive assetId={asset.id} size={72}/><h2>{asset.name}</h2><p>{asset.author||tr('Muallif tasdiqlanishi kutilmoqda')}</p><p>{asset.license.verified?<a href={asset.license.url!} target="_blank" rel="noreferrer">CC BY 4.0 · {tr('Muallif krediti saqlanadi')}</a>:tr('Litsenziya tasdiqlanishi kutilmoqda')}</p><p>{asset.status==='ready'?tr('Asl Rive animatsiyasi. Muallif va litsenziya quyida ko‘rsatilgan.'):tr('Animatsiya fayli kutilmoqda. Hozir statik ko‘rinish; animatsiya xaridi yopiq.')}</p><a className="text-link" href={asset.sourceUrl} target="_blank" rel="noreferrer">{tr('Asl manba')} <ExternalLink size={14}/></a></article>)}</div></div>}

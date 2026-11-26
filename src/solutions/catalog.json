@@ -1,0 +1,5791 @@
+{
+  "id": "solutions-preint-third",
+  "title": "Solutions Pre-Intermediate",
+  "edition": "Third Edition",
+  "authors": [
+    "Tim Falla",
+    "Paul A. Davies"
+  ],
+  "cefr": "B1",
+  "contentLabel": "PandaPrep original · darslik maqsadlariga mos",
+  "sources": [
+    {
+      "id": "oup-course",
+      "url": "https://www.oup.es/solutions-3rd-ed/",
+      "status": "official-metadata-inspected"
+    },
+    {
+      "id": "sb-sample",
+      "url": "https://www.oup.es/wp-content/uploads/2024/07/Solutions3ed-PreInt-SB.pdf",
+      "status": "official-link-confirmed-fetch-too-large"
+    },
+    {
+      "id": "sb",
+      "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+      "status": "third-edition-cover-and-contents-inspected",
+      "rights": "public third-party OCR; reproduction rights not established; factual mapping only"
+    },
+    {
+      "id": "tg",
+      "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+      "status": "intro-and-unit1-resource-map-inspected",
+      "rights": "third-party OCR; factual mapping only"
+    }
+  ],
+  "units": [
+    {
+      "id": "intro",
+      "title": "Introduction",
+      "pages": [
+        4,
+        7
+      ],
+      "lessons": [
+        {
+          "id": "solutions-3e-preint-intro-a",
+          "unit": "intro",
+          "section": "A",
+          "title": "Likes and dislikes",
+          "skill": "vocabulary",
+          "objectives": [
+            "Discuss preferences",
+            "School subjects",
+            "Sports and hobbies"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              4
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "lesson-inspected",
+            "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+            "reference": "SB introA pp. 4"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-intro-a-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-intro-b",
+          "unit": "intro",
+          "section": "B",
+          "title": "Present tense contrast",
+          "skill": "grammar",
+          "objectives": [
+            "Habit versus now",
+            "Stative verbs",
+            "Future arrangements",
+            "Everyday activities"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              5
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "lesson-inspected",
+            "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+            "reference": "SB introB pp. 5"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-intro-b-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-intro-c",
+          "unit": "intro",
+          "section": "C",
+          "title": "Describing people",
+          "skill": "vocabulary",
+          "objectives": [
+            "Hair and clothing",
+            "Appearance descriptions",
+            "Adjective order"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              6
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "lesson-inspected",
+            "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+            "reference": "SB introC pp. 6"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-intro-c-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-intro-d",
+          "unit": "intro",
+          "section": "D",
+          "title": "Articles",
+          "skill": "grammar",
+          "objectives": [
+            "Articles",
+            "There is / there are",
+            "School descriptions"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              7
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "lesson-inspected",
+            "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+            "reference": "SB introD pp. 7"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-intro-d-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": []
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "title": "Feelings",
+      "pages": [
+        8,
+        17
+      ],
+      "lessons": [
+        {
+          "id": "solutions-3e-preint-1-a",
+          "unit": "1",
+          "section": "A",
+          "title": "How do you feel?",
+          "skill": "vocabulary",
+          "objectives": [
+            "Emotions",
+            "Modifying adverbs"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              8,
+              9
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "lesson-inspected",
+            "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+            "reference": "SB 1A pp. 8–9"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-1-a-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-1-b",
+          "unit": "1",
+          "section": "B",
+          "title": "Past simple affirmative",
+          "skill": "grammar",
+          "objectives": [
+            "Completed past events",
+            "Regular / irregular forms",
+            "Was / were"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              10
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "lesson-inspected",
+            "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+            "reference": "SB 1B pp. 10"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-1-b-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-1-c",
+          "unit": "1",
+          "section": "C",
+          "title": "Problems, problems!",
+          "skill": "listening",
+          "objectives": [
+            "Gist listening",
+            "Personal problems",
+            "Advice with should"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              11
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "lesson-inspected",
+            "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+            "reference": "SB 1C pp. 11"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-1-c-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 2,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-1-d",
+          "unit": "1",
+          "section": "D",
+          "title": "Past simple negative and interrogative",
+          "skill": "grammar",
+          "objectives": [
+            "Did + base form",
+            "Question words",
+            "Be / can exceptions"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              12
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "lesson-inspected",
+            "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+            "reference": "SB 1D pp. 12"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-1-d-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-1-e",
+          "unit": "1",
+          "section": "E",
+          "title": "Adjective endings",
+          "skill": "word-skills",
+          "objectives": [
+            "-ed / -ing adjectives",
+            "How exclamations"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              13
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+            "reference": "SB 1E pp. 13"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-1-e-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-1-f",
+          "unit": "1",
+          "section": "F",
+          "title": "Painless",
+          "skill": "reading",
+          "objectives": [
+            "Pain and injury",
+            "Matching reading tasks"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              14,
+              15
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+            "reference": "SB 1F pp. 14–15"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-1-f-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-1-g",
+          "unit": "1",
+          "section": "G",
+          "title": "Narrating events",
+          "skill": "speaking",
+          "objectives": [
+            "Narrative sequence",
+            "Reactions and interest"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              16
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+            "reference": "SB 1G pp. 16"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-1-g-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-1-h",
+          "unit": "1",
+          "section": "H",
+          "title": "A description of an event",
+          "skill": "writing",
+          "objectives": [
+            "Narrative description",
+            "People’s reactions",
+            "Phrasal verbs and register"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              17
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+            "reference": "SB 1H pp. 17"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-1-h-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Adventure",
+      "pages": [
+        18,
+        27
+      ],
+      "lessons": [
+        {
+          "id": "solutions-3e-preint-2-a",
+          "unit": "2",
+          "section": "A",
+          "title": "Landscapes",
+          "skill": "vocabulary",
+          "objectives": [
+            "Landscape features",
+            "Descriptive adjectives",
+            "Movement prepositions"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              18,
+              19
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 2A pp. 18–19"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-2-a-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-2-b",
+          "unit": "2",
+          "section": "B",
+          "title": "Past continuous",
+          "skill": "grammar",
+          "objectives": [
+            "Past actions in progress"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              20
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 2B pp. 20"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-2-b-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-2-c",
+          "unit": "2",
+          "section": "C",
+          "title": "Adrenaline junkies",
+          "skill": "listening",
+          "objectives": [
+            "Keywords and antonyms",
+            "Adventure interview"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              21
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 2C pp. 21"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-2-c-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 2,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-2-d",
+          "unit": "2",
+          "section": "D",
+          "title": "Past tense contrast",
+          "skill": "grammar",
+          "objectives": [
+            "Past simple / continuous",
+            "When / while / as"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              22
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 2D pp. 22"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-2-d-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-2-e",
+          "unit": "2",
+          "section": "E",
+          "title": "Word building",
+          "skill": "word-skills",
+          "objectives": [
+            "Related verbs and nouns",
+            "Dictionary entries"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              23
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 2E pp. 23"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-2-e-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-2-f",
+          "unit": "2",
+          "section": "F",
+          "title": "Lost at sea",
+          "skill": "reading",
+          "objectives": [
+            "Survival narrative",
+            "Gapped sentences",
+            "Extreme adjectives"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              24,
+              25
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 2F pp. 24–25"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-2-f-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-2-g",
+          "unit": "2",
+          "section": "G",
+          "title": "Photo description",
+          "skill": "speaking",
+          "objectives": [
+            "Structured descriptions",
+            "Speculating about feelings"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              26
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 2G pp. 26"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-2-g-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-2-h",
+          "unit": "2",
+          "section": "H",
+          "title": "An invitation",
+          "skill": "writing",
+          "objectives": [
+            "Email invitation",
+            "Abbreviations",
+            "Making suggestions"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              27
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 2H pp. 27"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-2-h-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "On screen",
+      "pages": [
+        30,
+        39
+      ],
+      "lessons": [
+        {
+          "id": "solutions-3e-preint-3-a",
+          "unit": "3",
+          "section": "A",
+          "title": "Films and TV programmes",
+          "skill": "vocabulary",
+          "objectives": [
+            "Screen genres",
+            "Film adjectives",
+            "Film aspects"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              30,
+              31
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 3A pp. 30–31"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-3-a-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-3-b",
+          "unit": "3",
+          "section": "B",
+          "title": "Quantity",
+          "skill": "grammar",
+          "objectives": [
+            "Some / any",
+            "Countable / uncountable quantity"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              32
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 3B pp. 32"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-3-b-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": [
+            "en-g-quantifiers"
+          ]
+        },
+        {
+          "id": "solutions-3e-preint-3-c",
+          "unit": "3",
+          "section": "C",
+          "title": "Advertising",
+          "skill": "listening",
+          "objectives": [
+            "Task-based prediction",
+            "Advertising messages"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              33
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 3C pp. 33"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-3-c-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 2,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-3-d",
+          "unit": "3",
+          "section": "D",
+          "title": "Obligation and prohibition",
+          "skill": "grammar",
+          "objectives": [
+            "Must / mustn’t",
+            "Needn’t / don’t have to"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              34
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 3D pp. 34"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-3-d-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": [
+            "en-g-obligation"
+          ]
+        },
+        {
+          "id": "solutions-3e-preint-3-e",
+          "unit": "3",
+          "section": "E",
+          "title": "Negative adjective prefixes",
+          "skill": "word-skills",
+          "objectives": [
+            "Negative adjective formation"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              35
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 3E pp. 35"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-3-e-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-3-f",
+          "unit": "3",
+          "section": "F",
+          "title": "Video games and health",
+          "skill": "reading",
+          "objectives": [
+            "Gist / detail distinction",
+            "Verb–noun collocations"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              36,
+              37
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 3F pp. 36–37"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-3-f-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-3-g",
+          "unit": "3",
+          "section": "G",
+          "title": "Reaching an agreement",
+          "skill": "speaking",
+          "objectives": [
+            "Preferences",
+            "Negotiation"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              38
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 3G pp. 38"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-3-g-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-3-h",
+          "unit": "3",
+          "section": "H",
+          "title": "An informal letter",
+          "skill": "writing",
+          "objectives": [
+            "Invitations",
+            "Informal letter conventions"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              39
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 3H pp. 39"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-3-h-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Our planet",
+      "pages": [
+        40,
+        49
+      ],
+      "lessons": [
+        {
+          "id": "solutions-3e-preint-4-a",
+          "unit": "4",
+          "section": "A",
+          "title": "Weather",
+          "skill": "vocabulary",
+          "objectives": [
+            "Weather and temperature",
+            "Weather reports"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              40,
+              41
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 4A pp. 40–41"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-4-a-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-4-b",
+          "unit": "4",
+          "section": "B",
+          "title": "Comparison",
+          "skill": "grammar",
+          "objectives": [
+            "Comparative adjectives",
+            "As ... as",
+            "Comparative modifiers"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              42
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 4B pp. 42"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-4-b-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": [
+            "en-g-comparison"
+          ]
+        },
+        {
+          "id": "solutions-3e-preint-4-c",
+          "unit": "4",
+          "section": "C",
+          "title": "Eyewitness",
+          "skill": "listening",
+          "objectives": [
+            "Context identification",
+            "Natural disasters"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              43
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 4C pp. 43"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-4-c-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 2,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-4-d",
+          "unit": "4",
+          "section": "D",
+          "title": "Superlatives, too and enough",
+          "skill": "grammar",
+          "objectives": [
+            "Superlative comparison",
+            "Too / enough"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              44
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 4D pp. 44"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-4-d-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": [
+            "en-g-comparison"
+          ]
+        },
+        {
+          "id": "solutions-3e-preint-4-e",
+          "unit": "4",
+          "section": "E",
+          "title": "Phrasal verbs",
+          "skill": "word-skills",
+          "objectives": [
+            "Phrasal verb meanings",
+            "Environmental compounds",
+            "Opinions"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              45
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 4E pp. 45"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-4-e-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-4-f",
+          "unit": "4",
+          "section": "F",
+          "title": "Gliders in the storm",
+          "skill": "reading",
+          "objectives": [
+            "Gapped sentence checking",
+            "Movement verbs"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              46,
+              47
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 4F pp. 46–47"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-4-f-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-4-g",
+          "unit": "4",
+          "section": "G",
+          "title": "Photo comparison",
+          "skill": "speaking",
+          "objectives": [
+            "Compare and contrast",
+            "Must / can’t deductions"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              48
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 4G pp. 48"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-4-g-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-4-h",
+          "unit": "4",
+          "section": "H",
+          "title": "An article",
+          "skill": "writing",
+          "objectives": [
+            "Paragraph planning",
+            "Opinions and counterarguments"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              49
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 4H pp. 49"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-4-h-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Ambition",
+      "pages": [
+        52,
+        61
+      ],
+      "lessons": [
+        {
+          "id": "solutions-3e-preint-5-a",
+          "unit": "5",
+          "section": "A",
+          "title": "Jobs",
+          "skill": "vocabulary",
+          "objectives": [
+            "Occupations",
+            "Work activities",
+            "Job characteristics"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              52,
+              53
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 5A pp. 52–53"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-5-a-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-5-b",
+          "unit": "5",
+          "section": "B",
+          "title": "Will and going to",
+          "skill": "grammar",
+          "objectives": [
+            "Predictions",
+            "Prediction certainty"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              54
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 5B pp. 54"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-5-b-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": [
+            "en-g-future"
+          ]
+        },
+        {
+          "id": "solutions-3e-preint-5-c",
+          "unit": "5",
+          "section": "C",
+          "title": "Changing jobs",
+          "skill": "listening",
+          "objectives": [
+            "Markers and signposts",
+            "Occupations"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              55
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 5C pp. 55"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-5-c-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 2,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-5-d",
+          "unit": "5",
+          "section": "D",
+          "title": "First conditional",
+          "skill": "grammar",
+          "objectives": [
+            "Future conditions and consequences"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              56
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 5D pp. 56"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-5-d-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": [
+            "en-g-conditionals"
+          ]
+        },
+        {
+          "id": "solutions-3e-preint-5-e",
+          "unit": "5",
+          "section": "E",
+          "title": "Prefixes",
+          "skill": "word-skills",
+          "objectives": [
+            "Prefix meanings",
+            "Word / hyphen formation"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              57
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 5E pp. 57"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-5-e-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-5-f",
+          "unit": "5",
+          "section": "F",
+          "title": "Dream jobs",
+          "skill": "reading",
+          "objectives": [
+            "Work collocations",
+            "Gap-fill text"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              58,
+              59
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 5F pp. 58–59"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-5-f-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-5-g",
+          "unit": "5",
+          "section": "G",
+          "title": "Choosing a job",
+          "skill": "speaking",
+          "objectives": [
+            "Personal qualities",
+            "Detailed answers",
+            "Contrasts"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              60
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 5G pp. 60"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-5-g-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-5-h",
+          "unit": "5",
+          "section": "H",
+          "title": "An application letter",
+          "skill": "writing",
+          "objectives": [
+            "Formal letter structure"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              61
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 5H pp. 61"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-5-h-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Tourism",
+      "pages": [
+        62,
+        71
+      ],
+      "lessons": [
+        {
+          "id": "solutions-3e-preint-6-a",
+          "unit": "6",
+          "section": "A",
+          "title": "Worth a visit",
+          "skill": "vocabulary",
+          "objectives": [
+            "Visitor attractions",
+            "Attraction adjectives"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              62,
+              63
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 6A pp. 62–63"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-6-a-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-6-b",
+          "unit": "6",
+          "section": "B",
+          "title": "Present perfect",
+          "skill": "grammar",
+          "objectives": [
+            "Recent events",
+            "Been / gone"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              64
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 6B pp. 64"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-6-b-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": [
+            "en-g-perfect-past"
+          ]
+        },
+        {
+          "id": "solutions-3e-preint-6-c",
+          "unit": "6",
+          "section": "C",
+          "title": "Check your ticket!",
+          "skill": "listening",
+          "objectives": [
+            "Emphatic stress",
+            "Misunderstanding"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              65
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 6C pp. 65"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-6-c-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 2,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-6-d",
+          "unit": "6",
+          "section": "D",
+          "title": "Past simple and present perfect",
+          "skill": "grammar",
+          "objectives": [
+            "Finished time references",
+            "Past tense contrast"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              66
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 6D pp. 66"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-6-d-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": [
+            "en-g-perfect-past"
+          ]
+        },
+        {
+          "id": "solutions-3e-preint-6-e",
+          "unit": "6",
+          "section": "E",
+          "title": "Compounds",
+          "skill": "word-skills",
+          "objectives": [
+            "Compound nouns",
+            "Airport vocabulary"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              67
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 6E pp. 67"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-6-e-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-6-f",
+          "unit": "6",
+          "section": "F",
+          "title": "Holidays without parents",
+          "skill": "reading",
+          "objectives": [
+            "Multiple-choice reading",
+            "Holiday compounds"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              68,
+              69
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 6F pp. 68–69"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-6-f-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-6-g",
+          "unit": "6",
+          "section": "G",
+          "title": "Planning a holiday",
+          "skill": "speaking",
+          "objectives": [
+            "Clarification",
+            "Suggestions",
+            "No preference"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              70
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 6G pp. 70"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-6-g-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-6-h",
+          "unit": "6",
+          "section": "H",
+          "title": "A holiday blog",
+          "skill": "writing",
+          "objectives": [
+            "Informal subject omission",
+            "Holiday activities"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              71
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 6H pp. 71"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-6-h-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Money",
+      "pages": [
+        74,
+        83
+      ],
+      "lessons": [
+        {
+          "id": "solutions-3e-preint-7-a",
+          "unit": "7",
+          "section": "A",
+          "title": "Spending power",
+          "skill": "vocabulary",
+          "objectives": [
+            "Currencies",
+            "Shops and services",
+            "Shopping"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              74,
+              75
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 7A pp. 74–75"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-7-a-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-7-b",
+          "unit": "7",
+          "section": "B",
+          "title": "Second conditional",
+          "skill": "grammar",
+          "objectives": [
+            "Imagined situations",
+            "Consequences"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              76
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 7B pp. 76"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-7-b-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": [
+            "en-g-conditionals"
+          ]
+        },
+        {
+          "id": "solutions-3e-preint-7-c",
+          "unit": "7",
+          "section": "C",
+          "title": "Honesty pays",
+          "skill": "listening",
+          "objectives": [
+            "Target information selection",
+            "Money verbs"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              77
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 7C pp. 77"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-7-c-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 2,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-7-d",
+          "unit": "7",
+          "section": "D",
+          "title": "Past perfect",
+          "skill": "grammar",
+          "objectives": [
+            "Earlier past events"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              78
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 7D pp. 78"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-7-d-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": [
+            "en-g-past-perfect"
+          ]
+        },
+        {
+          "id": "solutions-3e-preint-7-e",
+          "unit": "7",
+          "section": "E",
+          "title": "Verb patterns",
+          "skill": "word-skills",
+          "objectives": [
+            "Infinitive / -ing",
+            "Dictionary patterns"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              79
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 7E pp. 79"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-7-e-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": [
+            "en-g-gerund"
+          ]
+        },
+        {
+          "id": "solutions-3e-preint-7-f",
+          "unit": "7",
+          "section": "F",
+          "title": "Aaron Levie",
+          "skill": "reading",
+          "objectives": [
+            "Business vocabulary",
+            "Gapped sentences"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              80,
+              81
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 7F pp. 80–81"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-7-f-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-7-g",
+          "unit": "7",
+          "section": "G",
+          "title": "Photo comparison and presentation",
+          "skill": "speaking",
+          "objectives": [
+            "Presentation structure",
+            "Similarities / differences"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              82
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 7G pp. 82"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-7-g-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-7-h",
+          "unit": "7",
+          "section": "H",
+          "title": "An opinion essay",
+          "skill": "writing",
+          "objectives": [
+            "Varied sentence structure"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              83
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 7H pp. 83"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-7-h-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Crime",
+      "pages": [
+        84,
+        93
+      ],
+      "lessons": [
+        {
+          "id": "solutions-3e-preint-8-a",
+          "unit": "8",
+          "section": "A",
+          "title": "Crimes and criminals",
+          "skill": "vocabulary",
+          "objectives": [
+            "Crime vocabulary",
+            "Police collocations"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              84,
+              85
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 8A pp. 84–85"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-8-a-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-8-b",
+          "unit": "8",
+          "section": "B",
+          "title": "Reported speech 1",
+          "skill": "grammar",
+          "objectives": [
+            "Reported statements",
+            "Pronoun / time changes"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              86
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 8B pp. 86"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-8-b-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": [
+            "en-g-reported"
+          ]
+        },
+        {
+          "id": "solutions-3e-preint-8-c",
+          "unit": "8",
+          "section": "C",
+          "title": "A life of crime",
+          "skill": "listening",
+          "objectives": [
+            "Paraphrase recognition",
+            "Crime reports"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              87
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 8C pp. 87"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-8-c-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 2,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-8-d",
+          "unit": "8",
+          "section": "D",
+          "title": "Reported speech 2",
+          "skill": "grammar",
+          "objectives": [
+            "Reported speech changes",
+            "Say / tell"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              88
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 8D pp. 88"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-8-d-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": [
+            "en-g-reported"
+          ]
+        },
+        {
+          "id": "solutions-3e-preint-8-e",
+          "unit": "8",
+          "section": "E",
+          "title": "Adjective suffixes",
+          "skill": "word-skills",
+          "objectives": [
+            "Adjective formation"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              89
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 8E pp. 89"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-8-e-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-8-f",
+          "unit": "8",
+          "section": "F",
+          "title": "An Australian murder mystery",
+          "skill": "reading",
+          "objectives": [
+            "Prediction before reading",
+            "Everyday objects",
+            "Compounds"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              90,
+              91
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 8F pp. 90–91"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-8-f-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-8-g",
+          "unit": "8",
+          "section": "G",
+          "title": "Photo description and comparison",
+          "skill": "speaking",
+          "objectives": [
+            "Opinion phrases",
+            "Tentative opinions"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              92
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 8G pp. 92"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-8-g-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-8-h",
+          "unit": "8",
+          "section": "H",
+          "title": "An email",
+          "skill": "writing",
+          "objectives": [
+            "Narrative sequence markers"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              93
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 8H pp. 93"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-8-h-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Science",
+      "pages": [
+        96,
+        105
+      ],
+      "lessons": [
+        {
+          "id": "solutions-3e-preint-9-a",
+          "unit": "9",
+          "section": "A",
+          "title": "Gadgets",
+          "skill": "vocabulary",
+          "objectives": [
+            "Materials",
+            "Technology descriptions"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              96,
+              97
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 9A pp. 96–97"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-9-a-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-9-b",
+          "unit": "9",
+          "section": "B",
+          "title": "Present and past passive",
+          "skill": "grammar",
+          "objectives": [
+            "Present simple passive",
+            "Past simple passive",
+            "Adverb position"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              98
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 9B pp. 98"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-9-b-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": [
+            "en-g-passive"
+          ]
+        },
+        {
+          "id": "solutions-3e-preint-9-c",
+          "unit": "9",
+          "section": "C",
+          "title": "Intentions of the speaker",
+          "skill": "listening",
+          "objectives": [
+            "Speaker intention",
+            "Apology / recommendation"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              99
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 9C pp. 99"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-9-c-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 2,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-9-d",
+          "unit": "9",
+          "section": "D",
+          "title": "Perfect and future passive",
+          "skill": "grammar",
+          "objectives": [
+            "Present perfect passive",
+            "Future passive"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              100
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 9D pp. 100"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-9-d-objective"
+          ],
+          "implementation": "reference-original",
+          "questionCount": 60,
+          "legacyIds": [
+            "en-g-passive"
+          ]
+        },
+        {
+          "id": "solutions-3e-preint-9-e",
+          "unit": "9",
+          "section": "E",
+          "title": "Verb + preposition",
+          "skill": "word-skills",
+          "objectives": [
+            "Verb–preposition patterns"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              101
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 9E pp. 101"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-9-e-objective"
+          ],
+          "implementation": "original-foundation",
+          "questionCount": 6,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-9-f",
+          "unit": "9",
+          "section": "F",
+          "title": "Great inventions!",
+          "skill": "reading",
+          "objectives": [
+            "True / false / not stated",
+            "Noun endings"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              102,
+              103
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+            "reference": "SB 9F pp. 102–103"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-9-f-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-9-g",
+          "unit": "9",
+          "section": "G",
+          "title": "Making a complaint",
+          "skill": "speaking",
+          "objectives": [
+            "Cover task points",
+            "Respond to interlocutor",
+            "Gadget parts"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              104
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 9G pp. 104"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-9-g-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        },
+        {
+          "id": "solutions-3e-preint-9-h",
+          "unit": "9",
+          "section": "H",
+          "title": "A formal letter",
+          "skill": "writing",
+          "objectives": [
+            "Conjunctions",
+            "Complex sentences"
+          ],
+          "source": {
+            "book": "Student’s Book",
+            "edition": 3,
+            "level": "Pre-Intermediate",
+            "pages": [
+              105
+            ],
+            "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+            "verification": "contents-verified",
+            "corroboratingUrl": null,
+            "reference": "SB 9H pp. 105"
+          },
+          "textbookAudio": {
+            "status": "unavailable",
+            "asset": null,
+            "trackId": null
+          },
+          "objectiveIds": [
+            "solutions-3e-preint-9-h-objective"
+          ],
+          "implementation": "pending",
+          "questionCount": 0,
+          "legacyIds": []
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "id": "solutions-3e-preint-intro-a-objective",
+      "lessonId": "solutions-3e-preint-intro-a",
+      "description": "Discuss preferences; School subjects; Sports and hobbies",
+      "skill": "vocabulary",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          4
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "lesson-inspected",
+        "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "reference": "SB introA pp. 4"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-intro-b-objective",
+      "lessonId": "solutions-3e-preint-intro-b",
+      "description": "Habit versus now; Stative verbs; Future arrangements; Everyday activities",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          5
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "lesson-inspected",
+        "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "reference": "SB introB pp. 5"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-intro-c-objective",
+      "lessonId": "solutions-3e-preint-intro-c",
+      "description": "Hair and clothing; Appearance descriptions; Adjective order",
+      "skill": "vocabulary",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          6
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "lesson-inspected",
+        "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "reference": "SB introC pp. 6"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-intro-d-objective",
+      "lessonId": "solutions-3e-preint-intro-d",
+      "description": "Articles; There is / there are; School descriptions",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          7
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "lesson-inspected",
+        "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "reference": "SB introD pp. 7"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-1-a-objective",
+      "lessonId": "solutions-3e-preint-1-a",
+      "description": "Emotions; Modifying adverbs",
+      "skill": "vocabulary",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          8,
+          9
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "lesson-inspected",
+        "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "reference": "SB 1A pp. 8–9"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-1-b-objective",
+      "lessonId": "solutions-3e-preint-1-b",
+      "description": "Completed past events; Regular / irregular forms; Was / were",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          10
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "lesson-inspected",
+        "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "reference": "SB 1B pp. 10"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-1-c-objective",
+      "lessonId": "solutions-3e-preint-1-c",
+      "description": "Gist listening; Personal problems; Advice with should",
+      "skill": "listening",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          11
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "lesson-inspected",
+        "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "reference": "SB 1C pp. 11"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-1-d-objective",
+      "lessonId": "solutions-3e-preint-1-d",
+      "description": "Did + base form; Question words; Be / can exceptions",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          12
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "lesson-inspected",
+        "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "reference": "SB 1D pp. 12"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-1-e-objective",
+      "lessonId": "solutions-3e-preint-1-e",
+      "description": "-ed / -ing adjectives; How exclamations",
+      "skill": "word-skills",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          13
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "reference": "SB 1E pp. 13"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-1-f-objective",
+      "lessonId": "solutions-3e-preint-1-f",
+      "description": "Pain and injury; Matching reading tasks",
+      "skill": "reading",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          14,
+          15
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "reference": "SB 1F pp. 14–15"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-1-g-objective",
+      "lessonId": "solutions-3e-preint-1-g",
+      "description": "Narrative sequence; Reactions and interest",
+      "skill": "speaking",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          16
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "reference": "SB 1G pp. 16"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-1-h-objective",
+      "lessonId": "solutions-3e-preint-1-h",
+      "description": "Narrative description; People’s reactions; Phrasal verbs and register",
+      "skill": "writing",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          17
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "reference": "SB 1H pp. 17"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-2-a-objective",
+      "lessonId": "solutions-3e-preint-2-a",
+      "description": "Landscape features; Descriptive adjectives; Movement prepositions",
+      "skill": "vocabulary",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          18,
+          19
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 2A pp. 18–19"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-2-b-objective",
+      "lessonId": "solutions-3e-preint-2-b",
+      "description": "Past actions in progress",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          20
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 2B pp. 20"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-2-c-objective",
+      "lessonId": "solutions-3e-preint-2-c",
+      "description": "Keywords and antonyms; Adventure interview",
+      "skill": "listening",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          21
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 2C pp. 21"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-2-d-objective",
+      "lessonId": "solutions-3e-preint-2-d",
+      "description": "Past simple / continuous; When / while / as",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          22
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 2D pp. 22"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-2-e-objective",
+      "lessonId": "solutions-3e-preint-2-e",
+      "description": "Related verbs and nouns; Dictionary entries",
+      "skill": "word-skills",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          23
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 2E pp. 23"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-2-f-objective",
+      "lessonId": "solutions-3e-preint-2-f",
+      "description": "Survival narrative; Gapped sentences; Extreme adjectives",
+      "skill": "reading",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          24,
+          25
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 2F pp. 24–25"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-2-g-objective",
+      "lessonId": "solutions-3e-preint-2-g",
+      "description": "Structured descriptions; Speculating about feelings",
+      "skill": "speaking",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          26
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 2G pp. 26"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-2-h-objective",
+      "lessonId": "solutions-3e-preint-2-h",
+      "description": "Email invitation; Abbreviations; Making suggestions",
+      "skill": "writing",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          27
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 2H pp. 27"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-3-a-objective",
+      "lessonId": "solutions-3e-preint-3-a",
+      "description": "Screen genres; Film adjectives; Film aspects",
+      "skill": "vocabulary",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          30,
+          31
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 3A pp. 30–31"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-3-b-objective",
+      "lessonId": "solutions-3e-preint-3-b",
+      "description": "Some / any; Countable / uncountable quantity",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          32
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 3B pp. 32"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-3-c-objective",
+      "lessonId": "solutions-3e-preint-3-c",
+      "description": "Task-based prediction; Advertising messages",
+      "skill": "listening",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          33
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 3C pp. 33"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-3-d-objective",
+      "lessonId": "solutions-3e-preint-3-d",
+      "description": "Must / mustn’t; Needn’t / don’t have to",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          34
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 3D pp. 34"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-3-e-objective",
+      "lessonId": "solutions-3e-preint-3-e",
+      "description": "Negative adjective formation",
+      "skill": "word-skills",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          35
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 3E pp. 35"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-3-f-objective",
+      "lessonId": "solutions-3e-preint-3-f",
+      "description": "Gist / detail distinction; Verb–noun collocations",
+      "skill": "reading",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          36,
+          37
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 3F pp. 36–37"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-3-g-objective",
+      "lessonId": "solutions-3e-preint-3-g",
+      "description": "Preferences; Negotiation",
+      "skill": "speaking",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          38
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 3G pp. 38"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-3-h-objective",
+      "lessonId": "solutions-3e-preint-3-h",
+      "description": "Invitations; Informal letter conventions",
+      "skill": "writing",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          39
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 3H pp. 39"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-4-a-objective",
+      "lessonId": "solutions-3e-preint-4-a",
+      "description": "Weather and temperature; Weather reports",
+      "skill": "vocabulary",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          40,
+          41
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 4A pp. 40–41"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-4-b-objective",
+      "lessonId": "solutions-3e-preint-4-b",
+      "description": "Comparative adjectives; As ... as; Comparative modifiers",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          42
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 4B pp. 42"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-4-c-objective",
+      "lessonId": "solutions-3e-preint-4-c",
+      "description": "Context identification; Natural disasters",
+      "skill": "listening",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          43
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 4C pp. 43"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-4-d-objective",
+      "lessonId": "solutions-3e-preint-4-d",
+      "description": "Superlative comparison; Too / enough",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          44
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 4D pp. 44"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-4-e-objective",
+      "lessonId": "solutions-3e-preint-4-e",
+      "description": "Phrasal verb meanings; Environmental compounds; Opinions",
+      "skill": "word-skills",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          45
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 4E pp. 45"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-4-f-objective",
+      "lessonId": "solutions-3e-preint-4-f",
+      "description": "Gapped sentence checking; Movement verbs",
+      "skill": "reading",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          46,
+          47
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 4F pp. 46–47"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-4-g-objective",
+      "lessonId": "solutions-3e-preint-4-g",
+      "description": "Compare and contrast; Must / can’t deductions",
+      "skill": "speaking",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          48
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 4G pp. 48"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-4-h-objective",
+      "lessonId": "solutions-3e-preint-4-h",
+      "description": "Paragraph planning; Opinions and counterarguments",
+      "skill": "writing",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          49
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 4H pp. 49"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-5-a-objective",
+      "lessonId": "solutions-3e-preint-5-a",
+      "description": "Occupations; Work activities; Job characteristics",
+      "skill": "vocabulary",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          52,
+          53
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 5A pp. 52–53"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-5-b-objective",
+      "lessonId": "solutions-3e-preint-5-b",
+      "description": "Predictions; Prediction certainty",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          54
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 5B pp. 54"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-5-c-objective",
+      "lessonId": "solutions-3e-preint-5-c",
+      "description": "Markers and signposts; Occupations",
+      "skill": "listening",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          55
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 5C pp. 55"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-5-d-objective",
+      "lessonId": "solutions-3e-preint-5-d",
+      "description": "Future conditions and consequences",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          56
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 5D pp. 56"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-5-e-objective",
+      "lessonId": "solutions-3e-preint-5-e",
+      "description": "Prefix meanings; Word / hyphen formation",
+      "skill": "word-skills",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          57
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 5E pp. 57"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-5-f-objective",
+      "lessonId": "solutions-3e-preint-5-f",
+      "description": "Work collocations; Gap-fill text",
+      "skill": "reading",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          58,
+          59
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 5F pp. 58–59"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-5-g-objective",
+      "lessonId": "solutions-3e-preint-5-g",
+      "description": "Personal qualities; Detailed answers; Contrasts",
+      "skill": "speaking",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          60
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 5G pp. 60"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-5-h-objective",
+      "lessonId": "solutions-3e-preint-5-h",
+      "description": "Formal letter structure",
+      "skill": "writing",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          61
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 5H pp. 61"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-6-a-objective",
+      "lessonId": "solutions-3e-preint-6-a",
+      "description": "Visitor attractions; Attraction adjectives",
+      "skill": "vocabulary",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          62,
+          63
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 6A pp. 62–63"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-6-b-objective",
+      "lessonId": "solutions-3e-preint-6-b",
+      "description": "Recent events; Been / gone",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          64
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 6B pp. 64"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-6-c-objective",
+      "lessonId": "solutions-3e-preint-6-c",
+      "description": "Emphatic stress; Misunderstanding",
+      "skill": "listening",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          65
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 6C pp. 65"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-6-d-objective",
+      "lessonId": "solutions-3e-preint-6-d",
+      "description": "Finished time references; Past tense contrast",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          66
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 6D pp. 66"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-6-e-objective",
+      "lessonId": "solutions-3e-preint-6-e",
+      "description": "Compound nouns; Airport vocabulary",
+      "skill": "word-skills",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          67
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 6E pp. 67"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-6-f-objective",
+      "lessonId": "solutions-3e-preint-6-f",
+      "description": "Multiple-choice reading; Holiday compounds",
+      "skill": "reading",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          68,
+          69
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 6F pp. 68–69"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-6-g-objective",
+      "lessonId": "solutions-3e-preint-6-g",
+      "description": "Clarification; Suggestions; No preference",
+      "skill": "speaking",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          70
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 6G pp. 70"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-6-h-objective",
+      "lessonId": "solutions-3e-preint-6-h",
+      "description": "Informal subject omission; Holiday activities",
+      "skill": "writing",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          71
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 6H pp. 71"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-7-a-objective",
+      "lessonId": "solutions-3e-preint-7-a",
+      "description": "Currencies; Shops and services; Shopping",
+      "skill": "vocabulary",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          74,
+          75
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 7A pp. 74–75"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-7-b-objective",
+      "lessonId": "solutions-3e-preint-7-b",
+      "description": "Imagined situations; Consequences",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          76
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 7B pp. 76"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-7-c-objective",
+      "lessonId": "solutions-3e-preint-7-c",
+      "description": "Target information selection; Money verbs",
+      "skill": "listening",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          77
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 7C pp. 77"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-7-d-objective",
+      "lessonId": "solutions-3e-preint-7-d",
+      "description": "Earlier past events",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          78
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 7D pp. 78"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-7-e-objective",
+      "lessonId": "solutions-3e-preint-7-e",
+      "description": "Infinitive / -ing; Dictionary patterns",
+      "skill": "word-skills",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          79
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 7E pp. 79"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-7-f-objective",
+      "lessonId": "solutions-3e-preint-7-f",
+      "description": "Business vocabulary; Gapped sentences",
+      "skill": "reading",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          80,
+          81
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 7F pp. 80–81"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-7-g-objective",
+      "lessonId": "solutions-3e-preint-7-g",
+      "description": "Presentation structure; Similarities / differences",
+      "skill": "speaking",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          82
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 7G pp. 82"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-7-h-objective",
+      "lessonId": "solutions-3e-preint-7-h",
+      "description": "Varied sentence structure",
+      "skill": "writing",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          83
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 7H pp. 83"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-8-a-objective",
+      "lessonId": "solutions-3e-preint-8-a",
+      "description": "Crime vocabulary; Police collocations",
+      "skill": "vocabulary",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          84,
+          85
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 8A pp. 84–85"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-8-b-objective",
+      "lessonId": "solutions-3e-preint-8-b",
+      "description": "Reported statements; Pronoun / time changes",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          86
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 8B pp. 86"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-8-c-objective",
+      "lessonId": "solutions-3e-preint-8-c",
+      "description": "Paraphrase recognition; Crime reports",
+      "skill": "listening",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          87
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 8C pp. 87"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-8-d-objective",
+      "lessonId": "solutions-3e-preint-8-d",
+      "description": "Reported speech changes; Say / tell",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          88
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 8D pp. 88"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-8-e-objective",
+      "lessonId": "solutions-3e-preint-8-e",
+      "description": "Adjective formation",
+      "skill": "word-skills",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          89
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 8E pp. 89"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-8-f-objective",
+      "lessonId": "solutions-3e-preint-8-f",
+      "description": "Prediction before reading; Everyday objects; Compounds",
+      "skill": "reading",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          90,
+          91
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 8F pp. 90–91"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-8-g-objective",
+      "lessonId": "solutions-3e-preint-8-g",
+      "description": "Opinion phrases; Tentative opinions",
+      "skill": "speaking",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          92
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 8G pp. 92"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-8-h-objective",
+      "lessonId": "solutions-3e-preint-8-h",
+      "description": "Narrative sequence markers",
+      "skill": "writing",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          93
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 8H pp. 93"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-9-a-objective",
+      "lessonId": "solutions-3e-preint-9-a",
+      "description": "Materials; Technology descriptions",
+      "skill": "vocabulary",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          96,
+          97
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 9A pp. 96–97"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-9-b-objective",
+      "lessonId": "solutions-3e-preint-9-b",
+      "description": "Present simple passive; Past simple passive; Adverb position",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          98
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 9B pp. 98"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-9-c-objective",
+      "lessonId": "solutions-3e-preint-9-c",
+      "description": "Speaker intention; Apology / recommendation",
+      "skill": "listening",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          99
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 9C pp. 99"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-9-d-objective",
+      "lessonId": "solutions-3e-preint-9-d",
+      "description": "Present perfect passive; Future passive",
+      "skill": "grammar",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          100
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 9D pp. 100"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-9-e-objective",
+      "lessonId": "solutions-3e-preint-9-e",
+      "description": "Verb–preposition patterns",
+      "skill": "word-skills",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          101
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 9E pp. 101"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-9-f-objective",
+      "lessonId": "solutions-3e-preint-9-f",
+      "description": "True / false / not stated; Noun endings",
+      "skill": "reading",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          102,
+          103
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "reference": "SB 9F pp. 102–103"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-9-g-objective",
+      "lessonId": "solutions-3e-preint-9-g",
+      "description": "Cover task points; Respond to interlocutor; Gadget parts",
+      "skill": "speaking",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          104
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 9G pp. 104"
+      }
+    },
+    {
+      "id": "solutions-3e-preint-9-h-objective",
+      "lessonId": "solutions-3e-preint-9-h",
+      "description": "Conjunctions; Complex sentences",
+      "skill": "writing",
+      "source": {
+        "book": "Student’s Book",
+        "edition": 3,
+        "level": "Pre-Intermediate",
+        "pages": [
+          105
+        ],
+        "url": "https://studylib.net/doc/28378135/solutions-pre-intermediate-3ed-students-book",
+        "verification": "contents-verified",
+        "corroboratingUrl": null,
+        "reference": "SB 9H pp. 105"
+      }
+    }
+  ],
+  "supplements": [
+    {
+      "id": "culture-1",
+      "title": "The British",
+      "skill": "culture",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-1-a-objective",
+        "solutions-3e-preint-1-b-objective",
+        "solutions-3e-preint-1-c-objective",
+        "solutions-3e-preint-1-d-objective",
+        "solutions-3e-preint-1-e-objective",
+        "solutions-3e-preint-1-f-objective",
+        "solutions-3e-preint-1-g-objective",
+        "solutions-3e-preint-1-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Culture Bank 1, SB p. 108",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "culture-2",
+      "title": "Robinson Crusoe",
+      "skill": "culture",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-2-a-objective",
+        "solutions-3e-preint-2-b-objective",
+        "solutions-3e-preint-2-c-objective",
+        "solutions-3e-preint-2-d-objective",
+        "solutions-3e-preint-2-e-objective",
+        "solutions-3e-preint-2-f-objective",
+        "solutions-3e-preint-2-g-objective",
+        "solutions-3e-preint-2-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Culture Bank 2, SB p. 109",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "culture-3",
+      "title": "Screen exports",
+      "skill": "culture",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-3-a-objective",
+        "solutions-3e-preint-3-b-objective",
+        "solutions-3e-preint-3-c-objective",
+        "solutions-3e-preint-3-d-objective",
+        "solutions-3e-preint-3-e-objective",
+        "solutions-3e-preint-3-f-objective",
+        "solutions-3e-preint-3-g-objective",
+        "solutions-3e-preint-3-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Culture Bank 3, SB p. 110",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "culture-4",
+      "title": "The English language",
+      "skill": "culture",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-4-a-objective",
+        "solutions-3e-preint-4-b-objective",
+        "solutions-3e-preint-4-c-objective",
+        "solutions-3e-preint-4-d-objective",
+        "solutions-3e-preint-4-e-objective",
+        "solutions-3e-preint-4-f-objective",
+        "solutions-3e-preint-4-g-objective",
+        "solutions-3e-preint-4-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Culture Bank 4, SB p. 111",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "culture-5",
+      "title": "British entrepreneurs",
+      "skill": "culture",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-5-a-objective",
+        "solutions-3e-preint-5-b-objective",
+        "solutions-3e-preint-5-c-objective",
+        "solutions-3e-preint-5-d-objective",
+        "solutions-3e-preint-5-e-objective",
+        "solutions-3e-preint-5-f-objective",
+        "solutions-3e-preint-5-g-objective",
+        "solutions-3e-preint-5-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Culture Bank 5, SB p. 112",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "culture-6",
+      "title": "Alcatraz",
+      "skill": "culture",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-6-a-objective",
+        "solutions-3e-preint-6-b-objective",
+        "solutions-3e-preint-6-c-objective",
+        "solutions-3e-preint-6-d-objective",
+        "solutions-3e-preint-6-e-objective",
+        "solutions-3e-preint-6-f-objective",
+        "solutions-3e-preint-6-g-objective",
+        "solutions-3e-preint-6-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Culture Bank 6, SB p. 113",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "culture-7",
+      "title": "Wall Street",
+      "skill": "culture",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-7-a-objective",
+        "solutions-3e-preint-7-b-objective",
+        "solutions-3e-preint-7-c-objective",
+        "solutions-3e-preint-7-d-objective",
+        "solutions-3e-preint-7-e-objective",
+        "solutions-3e-preint-7-f-objective",
+        "solutions-3e-preint-7-g-objective",
+        "solutions-3e-preint-7-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Culture Bank 7, SB p. 114",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "culture-8",
+      "title": "Sherlock Holmes",
+      "skill": "culture",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-8-a-objective",
+        "solutions-3e-preint-8-b-objective",
+        "solutions-3e-preint-8-c-objective",
+        "solutions-3e-preint-8-d-objective",
+        "solutions-3e-preint-8-e-objective",
+        "solutions-3e-preint-8-f-objective",
+        "solutions-3e-preint-8-g-objective",
+        "solutions-3e-preint-8-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Culture Bank 8, SB p. 115",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "culture-9",
+      "title": "Computer pioneers",
+      "skill": "culture",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-9-a-objective",
+        "solutions-3e-preint-9-b-objective",
+        "solutions-3e-preint-9-c-objective",
+        "solutions-3e-preint-9-d-objective",
+        "solutions-3e-preint-9-e-objective",
+        "solutions-3e-preint-9-f-objective",
+        "solutions-3e-preint-9-g-objective",
+        "solutions-3e-preint-9-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Culture Bank 9, SB p. 116",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "exam-1",
+      "title": "Exam Skills Trainer 1",
+      "skill": "exam",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-1-a-objective",
+        "solutions-3e-preint-1-b-objective",
+        "solutions-3e-preint-1-c-objective",
+        "solutions-3e-preint-1-d-objective",
+        "solutions-3e-preint-1-e-objective",
+        "solutions-3e-preint-1-f-objective",
+        "solutions-3e-preint-1-g-objective",
+        "solutions-3e-preint-1-h-objective",
+        "solutions-3e-preint-2-a-objective",
+        "solutions-3e-preint-2-b-objective",
+        "solutions-3e-preint-2-c-objective",
+        "solutions-3e-preint-2-d-objective",
+        "solutions-3e-preint-2-e-objective",
+        "solutions-3e-preint-2-f-objective",
+        "solutions-3e-preint-2-g-objective",
+        "solutions-3e-preint-2-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "SB pp. 28–29; after unit 2",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "exam-2",
+      "title": "Exam Skills Trainer 2",
+      "skill": "exam",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-1-a-objective",
+        "solutions-3e-preint-1-b-objective",
+        "solutions-3e-preint-1-c-objective",
+        "solutions-3e-preint-1-d-objective",
+        "solutions-3e-preint-1-e-objective",
+        "solutions-3e-preint-1-f-objective",
+        "solutions-3e-preint-1-g-objective",
+        "solutions-3e-preint-1-h-objective",
+        "solutions-3e-preint-2-a-objective",
+        "solutions-3e-preint-2-b-objective",
+        "solutions-3e-preint-2-c-objective",
+        "solutions-3e-preint-2-d-objective",
+        "solutions-3e-preint-2-e-objective",
+        "solutions-3e-preint-2-f-objective",
+        "solutions-3e-preint-2-g-objective",
+        "solutions-3e-preint-2-h-objective",
+        "solutions-3e-preint-3-a-objective",
+        "solutions-3e-preint-3-b-objective",
+        "solutions-3e-preint-3-c-objective",
+        "solutions-3e-preint-3-d-objective",
+        "solutions-3e-preint-3-e-objective",
+        "solutions-3e-preint-3-f-objective",
+        "solutions-3e-preint-3-g-objective",
+        "solutions-3e-preint-3-h-objective",
+        "solutions-3e-preint-4-a-objective",
+        "solutions-3e-preint-4-b-objective",
+        "solutions-3e-preint-4-c-objective",
+        "solutions-3e-preint-4-d-objective",
+        "solutions-3e-preint-4-e-objective",
+        "solutions-3e-preint-4-f-objective",
+        "solutions-3e-preint-4-g-objective",
+        "solutions-3e-preint-4-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "SB pp. 50–51; after unit 4",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "exam-3",
+      "title": "Exam Skills Trainer 3",
+      "skill": "exam",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-1-a-objective",
+        "solutions-3e-preint-1-b-objective",
+        "solutions-3e-preint-1-c-objective",
+        "solutions-3e-preint-1-d-objective",
+        "solutions-3e-preint-1-e-objective",
+        "solutions-3e-preint-1-f-objective",
+        "solutions-3e-preint-1-g-objective",
+        "solutions-3e-preint-1-h-objective",
+        "solutions-3e-preint-2-a-objective",
+        "solutions-3e-preint-2-b-objective",
+        "solutions-3e-preint-2-c-objective",
+        "solutions-3e-preint-2-d-objective",
+        "solutions-3e-preint-2-e-objective",
+        "solutions-3e-preint-2-f-objective",
+        "solutions-3e-preint-2-g-objective",
+        "solutions-3e-preint-2-h-objective",
+        "solutions-3e-preint-3-a-objective",
+        "solutions-3e-preint-3-b-objective",
+        "solutions-3e-preint-3-c-objective",
+        "solutions-3e-preint-3-d-objective",
+        "solutions-3e-preint-3-e-objective",
+        "solutions-3e-preint-3-f-objective",
+        "solutions-3e-preint-3-g-objective",
+        "solutions-3e-preint-3-h-objective",
+        "solutions-3e-preint-4-a-objective",
+        "solutions-3e-preint-4-b-objective",
+        "solutions-3e-preint-4-c-objective",
+        "solutions-3e-preint-4-d-objective",
+        "solutions-3e-preint-4-e-objective",
+        "solutions-3e-preint-4-f-objective",
+        "solutions-3e-preint-4-g-objective",
+        "solutions-3e-preint-4-h-objective",
+        "solutions-3e-preint-5-a-objective",
+        "solutions-3e-preint-5-b-objective",
+        "solutions-3e-preint-5-c-objective",
+        "solutions-3e-preint-5-d-objective",
+        "solutions-3e-preint-5-e-objective",
+        "solutions-3e-preint-5-f-objective",
+        "solutions-3e-preint-5-g-objective",
+        "solutions-3e-preint-5-h-objective",
+        "solutions-3e-preint-6-a-objective",
+        "solutions-3e-preint-6-b-objective",
+        "solutions-3e-preint-6-c-objective",
+        "solutions-3e-preint-6-d-objective",
+        "solutions-3e-preint-6-e-objective",
+        "solutions-3e-preint-6-f-objective",
+        "solutions-3e-preint-6-g-objective",
+        "solutions-3e-preint-6-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "SB pp. 72–73; after unit 6",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "exam-4",
+      "title": "Exam Skills Trainer 4",
+      "skill": "exam",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-1-a-objective",
+        "solutions-3e-preint-1-b-objective",
+        "solutions-3e-preint-1-c-objective",
+        "solutions-3e-preint-1-d-objective",
+        "solutions-3e-preint-1-e-objective",
+        "solutions-3e-preint-1-f-objective",
+        "solutions-3e-preint-1-g-objective",
+        "solutions-3e-preint-1-h-objective",
+        "solutions-3e-preint-2-a-objective",
+        "solutions-3e-preint-2-b-objective",
+        "solutions-3e-preint-2-c-objective",
+        "solutions-3e-preint-2-d-objective",
+        "solutions-3e-preint-2-e-objective",
+        "solutions-3e-preint-2-f-objective",
+        "solutions-3e-preint-2-g-objective",
+        "solutions-3e-preint-2-h-objective",
+        "solutions-3e-preint-3-a-objective",
+        "solutions-3e-preint-3-b-objective",
+        "solutions-3e-preint-3-c-objective",
+        "solutions-3e-preint-3-d-objective",
+        "solutions-3e-preint-3-e-objective",
+        "solutions-3e-preint-3-f-objective",
+        "solutions-3e-preint-3-g-objective",
+        "solutions-3e-preint-3-h-objective",
+        "solutions-3e-preint-4-a-objective",
+        "solutions-3e-preint-4-b-objective",
+        "solutions-3e-preint-4-c-objective",
+        "solutions-3e-preint-4-d-objective",
+        "solutions-3e-preint-4-e-objective",
+        "solutions-3e-preint-4-f-objective",
+        "solutions-3e-preint-4-g-objective",
+        "solutions-3e-preint-4-h-objective",
+        "solutions-3e-preint-5-a-objective",
+        "solutions-3e-preint-5-b-objective",
+        "solutions-3e-preint-5-c-objective",
+        "solutions-3e-preint-5-d-objective",
+        "solutions-3e-preint-5-e-objective",
+        "solutions-3e-preint-5-f-objective",
+        "solutions-3e-preint-5-g-objective",
+        "solutions-3e-preint-5-h-objective",
+        "solutions-3e-preint-6-a-objective",
+        "solutions-3e-preint-6-b-objective",
+        "solutions-3e-preint-6-c-objective",
+        "solutions-3e-preint-6-d-objective",
+        "solutions-3e-preint-6-e-objective",
+        "solutions-3e-preint-6-f-objective",
+        "solutions-3e-preint-6-g-objective",
+        "solutions-3e-preint-6-h-objective",
+        "solutions-3e-preint-7-a-objective",
+        "solutions-3e-preint-7-b-objective",
+        "solutions-3e-preint-7-c-objective",
+        "solutions-3e-preint-7-d-objective",
+        "solutions-3e-preint-7-e-objective",
+        "solutions-3e-preint-7-f-objective",
+        "solutions-3e-preint-7-g-objective",
+        "solutions-3e-preint-7-h-objective",
+        "solutions-3e-preint-8-a-objective",
+        "solutions-3e-preint-8-b-objective",
+        "solutions-3e-preint-8-c-objective",
+        "solutions-3e-preint-8-d-objective",
+        "solutions-3e-preint-8-e-objective",
+        "solutions-3e-preint-8-f-objective",
+        "solutions-3e-preint-8-g-objective",
+        "solutions-3e-preint-8-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "SB pp. 94–95; after unit 8",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "exam-5",
+      "title": "Exam Skills Trainer 5",
+      "skill": "exam",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-1-a-objective",
+        "solutions-3e-preint-1-b-objective",
+        "solutions-3e-preint-1-c-objective",
+        "solutions-3e-preint-1-d-objective",
+        "solutions-3e-preint-1-e-objective",
+        "solutions-3e-preint-1-f-objective",
+        "solutions-3e-preint-1-g-objective",
+        "solutions-3e-preint-1-h-objective",
+        "solutions-3e-preint-2-a-objective",
+        "solutions-3e-preint-2-b-objective",
+        "solutions-3e-preint-2-c-objective",
+        "solutions-3e-preint-2-d-objective",
+        "solutions-3e-preint-2-e-objective",
+        "solutions-3e-preint-2-f-objective",
+        "solutions-3e-preint-2-g-objective",
+        "solutions-3e-preint-2-h-objective",
+        "solutions-3e-preint-3-a-objective",
+        "solutions-3e-preint-3-b-objective",
+        "solutions-3e-preint-3-c-objective",
+        "solutions-3e-preint-3-d-objective",
+        "solutions-3e-preint-3-e-objective",
+        "solutions-3e-preint-3-f-objective",
+        "solutions-3e-preint-3-g-objective",
+        "solutions-3e-preint-3-h-objective",
+        "solutions-3e-preint-4-a-objective",
+        "solutions-3e-preint-4-b-objective",
+        "solutions-3e-preint-4-c-objective",
+        "solutions-3e-preint-4-d-objective",
+        "solutions-3e-preint-4-e-objective",
+        "solutions-3e-preint-4-f-objective",
+        "solutions-3e-preint-4-g-objective",
+        "solutions-3e-preint-4-h-objective",
+        "solutions-3e-preint-5-a-objective",
+        "solutions-3e-preint-5-b-objective",
+        "solutions-3e-preint-5-c-objective",
+        "solutions-3e-preint-5-d-objective",
+        "solutions-3e-preint-5-e-objective",
+        "solutions-3e-preint-5-f-objective",
+        "solutions-3e-preint-5-g-objective",
+        "solutions-3e-preint-5-h-objective",
+        "solutions-3e-preint-6-a-objective",
+        "solutions-3e-preint-6-b-objective",
+        "solutions-3e-preint-6-c-objective",
+        "solutions-3e-preint-6-d-objective",
+        "solutions-3e-preint-6-e-objective",
+        "solutions-3e-preint-6-f-objective",
+        "solutions-3e-preint-6-g-objective",
+        "solutions-3e-preint-6-h-objective",
+        "solutions-3e-preint-7-a-objective",
+        "solutions-3e-preint-7-b-objective",
+        "solutions-3e-preint-7-c-objective",
+        "solutions-3e-preint-7-d-objective",
+        "solutions-3e-preint-7-e-objective",
+        "solutions-3e-preint-7-f-objective",
+        "solutions-3e-preint-7-g-objective",
+        "solutions-3e-preint-7-h-objective",
+        "solutions-3e-preint-8-a-objective",
+        "solutions-3e-preint-8-b-objective",
+        "solutions-3e-preint-8-c-objective",
+        "solutions-3e-preint-8-d-objective",
+        "solutions-3e-preint-8-e-objective",
+        "solutions-3e-preint-8-f-objective",
+        "solutions-3e-preint-8-g-objective",
+        "solutions-3e-preint-8-h-objective",
+        "solutions-3e-preint-9-a-objective",
+        "solutions-3e-preint-9-b-objective",
+        "solutions-3e-preint-9-c-objective",
+        "solutions-3e-preint-9-d-objective",
+        "solutions-3e-preint-9-e-objective",
+        "solutions-3e-preint-9-f-objective",
+        "solutions-3e-preint-9-g-objective",
+        "solutions-3e-preint-9-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "SB pp. 106–107; after unit 9",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "review-1",
+      "title": "Unit 1 Review",
+      "skill": "review",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-1-a-objective",
+        "solutions-3e-preint-1-b-objective",
+        "solutions-3e-preint-1-c-objective",
+        "solutions-3e-preint-1-d-objective",
+        "solutions-3e-preint-1-e-objective",
+        "solutions-3e-preint-1-f-objective",
+        "solutions-3e-preint-1-g-objective",
+        "solutions-3e-preint-1-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Workbook pp. 16–17",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "grammar-builder-1",
+      "title": "Unit 1 Grammar Builder",
+      "skill": "builder",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-1-a-objective",
+        "solutions-3e-preint-1-b-objective",
+        "solutions-3e-preint-1-c-objective",
+        "solutions-3e-preint-1-d-objective",
+        "solutions-3e-preint-1-e-objective",
+        "solutions-3e-preint-1-f-objective",
+        "solutions-3e-preint-1-g-objective",
+        "solutions-3e-preint-1-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Grammar Builder practice reference SB p. 124",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "review-2",
+      "title": "Unit 2 Review",
+      "skill": "review",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-2-a-objective",
+        "solutions-3e-preint-2-b-objective",
+        "solutions-3e-preint-2-c-objective",
+        "solutions-3e-preint-2-d-objective",
+        "solutions-3e-preint-2-e-objective",
+        "solutions-3e-preint-2-f-objective",
+        "solutions-3e-preint-2-g-objective",
+        "solutions-3e-preint-2-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Workbook pp. 28–29",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "grammar-builder-2",
+      "title": "Unit 2 Grammar Builder",
+      "skill": "builder",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-2-a-objective",
+        "solutions-3e-preint-2-b-objective",
+        "solutions-3e-preint-2-c-objective",
+        "solutions-3e-preint-2-d-objective",
+        "solutions-3e-preint-2-e-objective",
+        "solutions-3e-preint-2-f-objective",
+        "solutions-3e-preint-2-g-objective",
+        "solutions-3e-preint-2-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Grammar Builder practice reference SB p. 126",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "review-3",
+      "title": "Unit 3 Review",
+      "skill": "review",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-3-a-objective",
+        "solutions-3e-preint-3-b-objective",
+        "solutions-3e-preint-3-c-objective",
+        "solutions-3e-preint-3-d-objective",
+        "solutions-3e-preint-3-e-objective",
+        "solutions-3e-preint-3-f-objective",
+        "solutions-3e-preint-3-g-objective",
+        "solutions-3e-preint-3-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Workbook pp. 38–39",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "grammar-builder-3",
+      "title": "Unit 3 Grammar Builder",
+      "skill": "builder",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-3-a-objective",
+        "solutions-3e-preint-3-b-objective",
+        "solutions-3e-preint-3-c-objective",
+        "solutions-3e-preint-3-d-objective",
+        "solutions-3e-preint-3-e-objective",
+        "solutions-3e-preint-3-f-objective",
+        "solutions-3e-preint-3-g-objective",
+        "solutions-3e-preint-3-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Grammar Builder practice reference SB p. 128",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "review-4",
+      "title": "Unit 4 Review",
+      "skill": "review",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-4-a-objective",
+        "solutions-3e-preint-4-b-objective",
+        "solutions-3e-preint-4-c-objective",
+        "solutions-3e-preint-4-d-objective",
+        "solutions-3e-preint-4-e-objective",
+        "solutions-3e-preint-4-f-objective",
+        "solutions-3e-preint-4-g-objective",
+        "solutions-3e-preint-4-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Workbook pp. 50–51",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "grammar-builder-4",
+      "title": "Unit 4 Grammar Builder",
+      "skill": "builder",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-4-a-objective",
+        "solutions-3e-preint-4-b-objective",
+        "solutions-3e-preint-4-c-objective",
+        "solutions-3e-preint-4-d-objective",
+        "solutions-3e-preint-4-e-objective",
+        "solutions-3e-preint-4-f-objective",
+        "solutions-3e-preint-4-g-objective",
+        "solutions-3e-preint-4-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Grammar Builder practice reference SB p. 130",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "review-5",
+      "title": "Unit 5 Review",
+      "skill": "review",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-5-a-objective",
+        "solutions-3e-preint-5-b-objective",
+        "solutions-3e-preint-5-c-objective",
+        "solutions-3e-preint-5-d-objective",
+        "solutions-3e-preint-5-e-objective",
+        "solutions-3e-preint-5-f-objective",
+        "solutions-3e-preint-5-g-objective",
+        "solutions-3e-preint-5-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Workbook pp. 60–61",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "grammar-builder-5",
+      "title": "Unit 5 Grammar Builder",
+      "skill": "builder",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-5-a-objective",
+        "solutions-3e-preint-5-b-objective",
+        "solutions-3e-preint-5-c-objective",
+        "solutions-3e-preint-5-d-objective",
+        "solutions-3e-preint-5-e-objective",
+        "solutions-3e-preint-5-f-objective",
+        "solutions-3e-preint-5-g-objective",
+        "solutions-3e-preint-5-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Grammar Builder practice reference SB p. 132",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "review-6",
+      "title": "Unit 6 Review",
+      "skill": "review",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-6-a-objective",
+        "solutions-3e-preint-6-b-objective",
+        "solutions-3e-preint-6-c-objective",
+        "solutions-3e-preint-6-d-objective",
+        "solutions-3e-preint-6-e-objective",
+        "solutions-3e-preint-6-f-objective",
+        "solutions-3e-preint-6-g-objective",
+        "solutions-3e-preint-6-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Workbook pp. 72–73",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "grammar-builder-6",
+      "title": "Unit 6 Grammar Builder",
+      "skill": "builder",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-6-a-objective",
+        "solutions-3e-preint-6-b-objective",
+        "solutions-3e-preint-6-c-objective",
+        "solutions-3e-preint-6-d-objective",
+        "solutions-3e-preint-6-e-objective",
+        "solutions-3e-preint-6-f-objective",
+        "solutions-3e-preint-6-g-objective",
+        "solutions-3e-preint-6-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Grammar Builder practice reference SB p. 134",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "review-7",
+      "title": "Unit 7 Review",
+      "skill": "review",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-7-a-objective",
+        "solutions-3e-preint-7-b-objective",
+        "solutions-3e-preint-7-c-objective",
+        "solutions-3e-preint-7-d-objective",
+        "solutions-3e-preint-7-e-objective",
+        "solutions-3e-preint-7-f-objective",
+        "solutions-3e-preint-7-g-objective",
+        "solutions-3e-preint-7-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Workbook pp. 82–83",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "grammar-builder-7",
+      "title": "Unit 7 Grammar Builder",
+      "skill": "builder",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-7-a-objective",
+        "solutions-3e-preint-7-b-objective",
+        "solutions-3e-preint-7-c-objective",
+        "solutions-3e-preint-7-d-objective",
+        "solutions-3e-preint-7-e-objective",
+        "solutions-3e-preint-7-f-objective",
+        "solutions-3e-preint-7-g-objective",
+        "solutions-3e-preint-7-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Grammar Builder practice reference SB p. 136",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "review-8",
+      "title": "Unit 8 Review",
+      "skill": "review",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-8-a-objective",
+        "solutions-3e-preint-8-b-objective",
+        "solutions-3e-preint-8-c-objective",
+        "solutions-3e-preint-8-d-objective",
+        "solutions-3e-preint-8-e-objective",
+        "solutions-3e-preint-8-f-objective",
+        "solutions-3e-preint-8-g-objective",
+        "solutions-3e-preint-8-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Workbook pp. 94–95",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "grammar-builder-8",
+      "title": "Unit 8 Grammar Builder",
+      "skill": "builder",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-8-a-objective",
+        "solutions-3e-preint-8-b-objective",
+        "solutions-3e-preint-8-c-objective",
+        "solutions-3e-preint-8-d-objective",
+        "solutions-3e-preint-8-e-objective",
+        "solutions-3e-preint-8-f-objective",
+        "solutions-3e-preint-8-g-objective",
+        "solutions-3e-preint-8-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Grammar Builder practice reference SB p. 138",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "review-9",
+      "title": "Unit 9 Review",
+      "skill": "review",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-9-a-objective",
+        "solutions-3e-preint-9-b-objective",
+        "solutions-3e-preint-9-c-objective",
+        "solutions-3e-preint-9-d-objective",
+        "solutions-3e-preint-9-e-objective",
+        "solutions-3e-preint-9-f-objective",
+        "solutions-3e-preint-9-g-objective",
+        "solutions-3e-preint-9-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Workbook pp. 104–105",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "grammar-builder-9",
+      "title": "Unit 9 Grammar Builder",
+      "skill": "builder",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-9-a-objective",
+        "solutions-3e-preint-9-b-objective",
+        "solutions-3e-preint-9-c-objective",
+        "solutions-3e-preint-9-d-objective",
+        "solutions-3e-preint-9-e-objective",
+        "solutions-3e-preint-9-f-objective",
+        "solutions-3e-preint-9-g-objective",
+        "solutions-3e-preint-9-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Grammar Builder practice reference SB p. 140",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "cumulative-1",
+      "title": "Introduction–Unit 1 Cumulative Review",
+      "skill": "review",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-intro-a-objective",
+        "solutions-3e-preint-intro-b-objective",
+        "solutions-3e-preint-intro-c-objective",
+        "solutions-3e-preint-intro-d-objective",
+        "solutions-3e-preint-1-a-objective",
+        "solutions-3e-preint-1-b-objective",
+        "solutions-3e-preint-1-c-objective",
+        "solutions-3e-preint-1-d-objective",
+        "solutions-3e-preint-1-e-objective",
+        "solutions-3e-preint-1-f-objective",
+        "solutions-3e-preint-1-g-objective",
+        "solutions-3e-preint-1-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Workbook pp. 108–109",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "cumulative-3",
+      "title": "Introduction–Unit 3 Cumulative Review",
+      "skill": "review",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-intro-a-objective",
+        "solutions-3e-preint-intro-b-objective",
+        "solutions-3e-preint-intro-c-objective",
+        "solutions-3e-preint-intro-d-objective",
+        "solutions-3e-preint-1-a-objective",
+        "solutions-3e-preint-1-b-objective",
+        "solutions-3e-preint-1-c-objective",
+        "solutions-3e-preint-1-d-objective",
+        "solutions-3e-preint-1-e-objective",
+        "solutions-3e-preint-1-f-objective",
+        "solutions-3e-preint-1-g-objective",
+        "solutions-3e-preint-1-h-objective",
+        "solutions-3e-preint-2-a-objective",
+        "solutions-3e-preint-2-b-objective",
+        "solutions-3e-preint-2-c-objective",
+        "solutions-3e-preint-2-d-objective",
+        "solutions-3e-preint-2-e-objective",
+        "solutions-3e-preint-2-f-objective",
+        "solutions-3e-preint-2-g-objective",
+        "solutions-3e-preint-2-h-objective",
+        "solutions-3e-preint-3-a-objective",
+        "solutions-3e-preint-3-b-objective",
+        "solutions-3e-preint-3-c-objective",
+        "solutions-3e-preint-3-d-objective",
+        "solutions-3e-preint-3-e-objective",
+        "solutions-3e-preint-3-f-objective",
+        "solutions-3e-preint-3-g-objective",
+        "solutions-3e-preint-3-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Workbook pp. 110–111",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "cumulative-5",
+      "title": "Introduction–Unit 5 Cumulative Review",
+      "skill": "review",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-intro-a-objective",
+        "solutions-3e-preint-intro-b-objective",
+        "solutions-3e-preint-intro-c-objective",
+        "solutions-3e-preint-intro-d-objective",
+        "solutions-3e-preint-1-a-objective",
+        "solutions-3e-preint-1-b-objective",
+        "solutions-3e-preint-1-c-objective",
+        "solutions-3e-preint-1-d-objective",
+        "solutions-3e-preint-1-e-objective",
+        "solutions-3e-preint-1-f-objective",
+        "solutions-3e-preint-1-g-objective",
+        "solutions-3e-preint-1-h-objective",
+        "solutions-3e-preint-2-a-objective",
+        "solutions-3e-preint-2-b-objective",
+        "solutions-3e-preint-2-c-objective",
+        "solutions-3e-preint-2-d-objective",
+        "solutions-3e-preint-2-e-objective",
+        "solutions-3e-preint-2-f-objective",
+        "solutions-3e-preint-2-g-objective",
+        "solutions-3e-preint-2-h-objective",
+        "solutions-3e-preint-3-a-objective",
+        "solutions-3e-preint-3-b-objective",
+        "solutions-3e-preint-3-c-objective",
+        "solutions-3e-preint-3-d-objective",
+        "solutions-3e-preint-3-e-objective",
+        "solutions-3e-preint-3-f-objective",
+        "solutions-3e-preint-3-g-objective",
+        "solutions-3e-preint-3-h-objective",
+        "solutions-3e-preint-4-a-objective",
+        "solutions-3e-preint-4-b-objective",
+        "solutions-3e-preint-4-c-objective",
+        "solutions-3e-preint-4-d-objective",
+        "solutions-3e-preint-4-e-objective",
+        "solutions-3e-preint-4-f-objective",
+        "solutions-3e-preint-4-g-objective",
+        "solutions-3e-preint-4-h-objective",
+        "solutions-3e-preint-5-a-objective",
+        "solutions-3e-preint-5-b-objective",
+        "solutions-3e-preint-5-c-objective",
+        "solutions-3e-preint-5-d-objective",
+        "solutions-3e-preint-5-e-objective",
+        "solutions-3e-preint-5-f-objective",
+        "solutions-3e-preint-5-g-objective",
+        "solutions-3e-preint-5-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Workbook pp. 112–113",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "cumulative-7",
+      "title": "Introduction–Unit 7 Cumulative Review",
+      "skill": "review",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-intro-a-objective",
+        "solutions-3e-preint-intro-b-objective",
+        "solutions-3e-preint-intro-c-objective",
+        "solutions-3e-preint-intro-d-objective",
+        "solutions-3e-preint-1-a-objective",
+        "solutions-3e-preint-1-b-objective",
+        "solutions-3e-preint-1-c-objective",
+        "solutions-3e-preint-1-d-objective",
+        "solutions-3e-preint-1-e-objective",
+        "solutions-3e-preint-1-f-objective",
+        "solutions-3e-preint-1-g-objective",
+        "solutions-3e-preint-1-h-objective",
+        "solutions-3e-preint-2-a-objective",
+        "solutions-3e-preint-2-b-objective",
+        "solutions-3e-preint-2-c-objective",
+        "solutions-3e-preint-2-d-objective",
+        "solutions-3e-preint-2-e-objective",
+        "solutions-3e-preint-2-f-objective",
+        "solutions-3e-preint-2-g-objective",
+        "solutions-3e-preint-2-h-objective",
+        "solutions-3e-preint-3-a-objective",
+        "solutions-3e-preint-3-b-objective",
+        "solutions-3e-preint-3-c-objective",
+        "solutions-3e-preint-3-d-objective",
+        "solutions-3e-preint-3-e-objective",
+        "solutions-3e-preint-3-f-objective",
+        "solutions-3e-preint-3-g-objective",
+        "solutions-3e-preint-3-h-objective",
+        "solutions-3e-preint-4-a-objective",
+        "solutions-3e-preint-4-b-objective",
+        "solutions-3e-preint-4-c-objective",
+        "solutions-3e-preint-4-d-objective",
+        "solutions-3e-preint-4-e-objective",
+        "solutions-3e-preint-4-f-objective",
+        "solutions-3e-preint-4-g-objective",
+        "solutions-3e-preint-4-h-objective",
+        "solutions-3e-preint-5-a-objective",
+        "solutions-3e-preint-5-b-objective",
+        "solutions-3e-preint-5-c-objective",
+        "solutions-3e-preint-5-d-objective",
+        "solutions-3e-preint-5-e-objective",
+        "solutions-3e-preint-5-f-objective",
+        "solutions-3e-preint-5-g-objective",
+        "solutions-3e-preint-5-h-objective",
+        "solutions-3e-preint-6-a-objective",
+        "solutions-3e-preint-6-b-objective",
+        "solutions-3e-preint-6-c-objective",
+        "solutions-3e-preint-6-d-objective",
+        "solutions-3e-preint-6-e-objective",
+        "solutions-3e-preint-6-f-objective",
+        "solutions-3e-preint-6-g-objective",
+        "solutions-3e-preint-6-h-objective",
+        "solutions-3e-preint-7-a-objective",
+        "solutions-3e-preint-7-b-objective",
+        "solutions-3e-preint-7-c-objective",
+        "solutions-3e-preint-7-d-objective",
+        "solutions-3e-preint-7-e-objective",
+        "solutions-3e-preint-7-f-objective",
+        "solutions-3e-preint-7-g-objective",
+        "solutions-3e-preint-7-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Workbook pp. 114–115",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "cumulative-9",
+      "title": "Introduction–Unit 9 Cumulative Review",
+      "skill": "review",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-intro-a-objective",
+        "solutions-3e-preint-intro-b-objective",
+        "solutions-3e-preint-intro-c-objective",
+        "solutions-3e-preint-intro-d-objective",
+        "solutions-3e-preint-1-a-objective",
+        "solutions-3e-preint-1-b-objective",
+        "solutions-3e-preint-1-c-objective",
+        "solutions-3e-preint-1-d-objective",
+        "solutions-3e-preint-1-e-objective",
+        "solutions-3e-preint-1-f-objective",
+        "solutions-3e-preint-1-g-objective",
+        "solutions-3e-preint-1-h-objective",
+        "solutions-3e-preint-2-a-objective",
+        "solutions-3e-preint-2-b-objective",
+        "solutions-3e-preint-2-c-objective",
+        "solutions-3e-preint-2-d-objective",
+        "solutions-3e-preint-2-e-objective",
+        "solutions-3e-preint-2-f-objective",
+        "solutions-3e-preint-2-g-objective",
+        "solutions-3e-preint-2-h-objective",
+        "solutions-3e-preint-3-a-objective",
+        "solutions-3e-preint-3-b-objective",
+        "solutions-3e-preint-3-c-objective",
+        "solutions-3e-preint-3-d-objective",
+        "solutions-3e-preint-3-e-objective",
+        "solutions-3e-preint-3-f-objective",
+        "solutions-3e-preint-3-g-objective",
+        "solutions-3e-preint-3-h-objective",
+        "solutions-3e-preint-4-a-objective",
+        "solutions-3e-preint-4-b-objective",
+        "solutions-3e-preint-4-c-objective",
+        "solutions-3e-preint-4-d-objective",
+        "solutions-3e-preint-4-e-objective",
+        "solutions-3e-preint-4-f-objective",
+        "solutions-3e-preint-4-g-objective",
+        "solutions-3e-preint-4-h-objective",
+        "solutions-3e-preint-5-a-objective",
+        "solutions-3e-preint-5-b-objective",
+        "solutions-3e-preint-5-c-objective",
+        "solutions-3e-preint-5-d-objective",
+        "solutions-3e-preint-5-e-objective",
+        "solutions-3e-preint-5-f-objective",
+        "solutions-3e-preint-5-g-objective",
+        "solutions-3e-preint-5-h-objective",
+        "solutions-3e-preint-6-a-objective",
+        "solutions-3e-preint-6-b-objective",
+        "solutions-3e-preint-6-c-objective",
+        "solutions-3e-preint-6-d-objective",
+        "solutions-3e-preint-6-e-objective",
+        "solutions-3e-preint-6-f-objective",
+        "solutions-3e-preint-6-g-objective",
+        "solutions-3e-preint-6-h-objective",
+        "solutions-3e-preint-7-a-objective",
+        "solutions-3e-preint-7-b-objective",
+        "solutions-3e-preint-7-c-objective",
+        "solutions-3e-preint-7-d-objective",
+        "solutions-3e-preint-7-e-objective",
+        "solutions-3e-preint-7-f-objective",
+        "solutions-3e-preint-7-g-objective",
+        "solutions-3e-preint-7-h-objective",
+        "solutions-3e-preint-8-a-objective",
+        "solutions-3e-preint-8-b-objective",
+        "solutions-3e-preint-8-c-objective",
+        "solutions-3e-preint-8-d-objective",
+        "solutions-3e-preint-8-e-objective",
+        "solutions-3e-preint-8-f-objective",
+        "solutions-3e-preint-8-g-objective",
+        "solutions-3e-preint-8-h-objective",
+        "solutions-3e-preint-9-a-objective",
+        "solutions-3e-preint-9-b-objective",
+        "solutions-3e-preint-9-c-objective",
+        "solutions-3e-preint-9-d-objective",
+        "solutions-3e-preint-9-e-objective",
+        "solutions-3e-preint-9-f-objective",
+        "solutions-3e-preint-9-g-objective",
+        "solutions-3e-preint-9-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Workbook pp. 116–117",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "vocabulary-builder",
+      "title": "Vocabulary Builder",
+      "skill": "builder",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-1-a-objective",
+        "solutions-3e-preint-1-b-objective",
+        "solutions-3e-preint-1-c-objective",
+        "solutions-3e-preint-1-d-objective",
+        "solutions-3e-preint-1-e-objective",
+        "solutions-3e-preint-1-f-objective",
+        "solutions-3e-preint-1-g-objective",
+        "solutions-3e-preint-1-h-objective",
+        "solutions-3e-preint-2-a-objective",
+        "solutions-3e-preint-2-b-objective",
+        "solutions-3e-preint-2-c-objective",
+        "solutions-3e-preint-2-d-objective",
+        "solutions-3e-preint-2-e-objective",
+        "solutions-3e-preint-2-f-objective",
+        "solutions-3e-preint-2-g-objective",
+        "solutions-3e-preint-2-h-objective",
+        "solutions-3e-preint-3-a-objective",
+        "solutions-3e-preint-3-b-objective",
+        "solutions-3e-preint-3-c-objective",
+        "solutions-3e-preint-3-d-objective",
+        "solutions-3e-preint-3-e-objective",
+        "solutions-3e-preint-3-f-objective",
+        "solutions-3e-preint-3-g-objective",
+        "solutions-3e-preint-3-h-objective",
+        "solutions-3e-preint-4-a-objective",
+        "solutions-3e-preint-4-b-objective",
+        "solutions-3e-preint-4-c-objective",
+        "solutions-3e-preint-4-d-objective",
+        "solutions-3e-preint-4-e-objective",
+        "solutions-3e-preint-4-f-objective",
+        "solutions-3e-preint-4-g-objective",
+        "solutions-3e-preint-4-h-objective",
+        "solutions-3e-preint-5-a-objective",
+        "solutions-3e-preint-5-b-objective",
+        "solutions-3e-preint-5-c-objective",
+        "solutions-3e-preint-5-d-objective",
+        "solutions-3e-preint-5-e-objective",
+        "solutions-3e-preint-5-f-objective",
+        "solutions-3e-preint-5-g-objective",
+        "solutions-3e-preint-5-h-objective",
+        "solutions-3e-preint-6-a-objective",
+        "solutions-3e-preint-6-b-objective",
+        "solutions-3e-preint-6-c-objective",
+        "solutions-3e-preint-6-d-objective",
+        "solutions-3e-preint-6-e-objective",
+        "solutions-3e-preint-6-f-objective",
+        "solutions-3e-preint-6-g-objective",
+        "solutions-3e-preint-6-h-objective",
+        "solutions-3e-preint-7-a-objective",
+        "solutions-3e-preint-7-b-objective",
+        "solutions-3e-preint-7-c-objective",
+        "solutions-3e-preint-7-d-objective",
+        "solutions-3e-preint-7-e-objective",
+        "solutions-3e-preint-7-f-objective",
+        "solutions-3e-preint-7-g-objective",
+        "solutions-3e-preint-7-h-objective",
+        "solutions-3e-preint-8-a-objective",
+        "solutions-3e-preint-8-b-objective",
+        "solutions-3e-preint-8-c-objective",
+        "solutions-3e-preint-8-d-objective",
+        "solutions-3e-preint-8-e-objective",
+        "solutions-3e-preint-8-f-objective",
+        "solutions-3e-preint-8-g-objective",
+        "solutions-3e-preint-8-h-objective",
+        "solutions-3e-preint-9-a-objective",
+        "solutions-3e-preint-9-b-objective",
+        "solutions-3e-preint-9-c-objective",
+        "solutions-3e-preint-9-d-objective",
+        "solutions-3e-preint-9-e-objective",
+        "solutions-3e-preint-9-f-objective",
+        "solutions-3e-preint-9-g-objective",
+        "solutions-3e-preint-9-h-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "SB pp. 117–121",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "id": "grammar-builder-intro",
+      "title": "Introduction Grammar Builder",
+      "skill": "builder",
+      "unit": "supplements",
+      "section": "",
+      "objectiveIds": [
+        "solutions-3e-preint-intro-a-objective",
+        "solutions-3e-preint-intro-b-objective",
+        "solutions-3e-preint-intro-c-objective",
+        "solutions-3e-preint-intro-d-objective"
+      ],
+      "source": {
+        "book": "Teacher’s Guide / Student’s Book / Workbook",
+        "edition": 3,
+        "reference": "Grammar Builder practice reference SB p. 122",
+        "url": "https://studylib.net/doc/27440618/solutions-pre-intermediate-3rd-teacher-book-compress",
+        "verification": "reference-verified-task-inspection-pending"
+      },
+      "implementation": "pending-source-tasks",
+      "questionCount": 0,
+      "textbookAudio": {
+        "status": "unavailable"
+      }
+    }
+  ],
+  "gaps": [
+    "Original recording assets not accessed or licensed",
+    "Full official SB sample fetch exceeds browser limit",
+    "Most lesson pages not independently inspected beyond contents",
+    "No source exercise text imported",
+    "No transcript text imported",
+    "Full lesson inspection, all Workbook pages and supplementary detailed objectives require separate verification"
+  ],
+  "legacyMapping": {
+    "6-b": [
+      "en-g-perfect-past"
+    ],
+    "6-d": [
+      "en-g-perfect-past"
+    ],
+    "7-d": [
+      "en-g-past-perfect"
+    ],
+    "5-b": [
+      "en-g-future"
+    ],
+    "3-d": [
+      "en-g-obligation"
+    ],
+    "9-b": [
+      "en-g-passive"
+    ],
+    "9-d": [
+      "en-g-passive"
+    ],
+    "8-b": [
+      "en-g-reported"
+    ],
+    "8-d": [
+      "en-g-reported"
+    ],
+    "5-d": [
+      "en-g-conditionals"
+    ],
+    "7-b": [
+      "en-g-conditionals"
+    ],
+    "7-e": [
+      "en-g-gerund"
+    ],
+    "3-b": [
+      "en-g-quantifiers"
+    ],
+    "4-b": [
+      "en-g-comparison"
+    ],
+    "4-d": [
+      "en-g-comparison"
+    ]
+  },
+  "originalAudioStatus": "Device TTS only; original textbook recordings unavailable"
+}

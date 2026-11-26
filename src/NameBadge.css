@@ -1,0 +1,47 @@
+.name-badge{position:relative;display:inline-flex;align-items:center;justify-content:center;width:clamp(30px,1.8em,40px);height:clamp(30px,1.8em,40px);flex:0 0 auto;vertical-align:middle;line-height:1;isolation:isolate;color:var(--badge-color,var(--brand-primary));user-select:none}
+.name-badge-enamel{border-radius:32%;background:radial-gradient(circle at 30% 20%,#ffffffde 0,transparent 62%),var(--badge-surface);border:1px solid color-mix(in srgb,var(--badge-color) 24%,transparent);box-shadow:inset 0 -2px 2px #0000000b,0 2px 4px #31214a0a}
+.name-badge-glyph{width:62%;height:62%;filter:drop-shadow(0 1px 0 #ffffff80)}
+.name-badge-check{display:block;width:100%;height:100%;filter:drop-shadow(0 1px 1px #00000018)}
+.name-badge-panda,.name-badge-fallback,.name-badge-player{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;width:100%;height:100%}
+.name-badge-fallback{font-size:calc(clamp(30px,1.8em,40px)*.9)}
+.name-badge-player{opacity:0;overflow:hidden}.name-badge-panda[data-ready=true] .name-badge-player{opacity:1}.name-badge-panda[data-ready=true] .name-badge-fallback{visibility:hidden}
+.name-badge-player dotlottie-player{display:block;width:100%;height:100%;transform:scale(1.3);pointer-events:none}
+.user-name-with-badge{display:inline-flex;align-items:center;gap:8px;max-width:100%;vertical-align:middle;direction:ltr;unicode-bidi:isolate}
+.user-name-text{min-width:0;overflow-wrap:anywhere}
+.sidebar-profile>span{min-width:0;flex:1}.sidebar-profile .user-name-with-badge{display:flex;gap:6px}.sidebar-profile .name-badge{width:28px;height:28px}
+.pe-profile-name .user-name-with-badge{gap:10px}.pe-profile-name .user-name-with-badge .name-badge{width:34px;height:34px}
+.name-badge[data-motion=float]>.name-badge-glyph{animation:name-badge-float 3.6s ease-in-out infinite}
+.name-badge[data-motion=tilt]>.name-badge-glyph{animation:name-badge-tilt 4.2s ease-in-out infinite}
+.name-badge[data-motion=pulse]>.name-badge-glyph{animation:name-badge-pulse 3.2s ease-in-out infinite}
+.name-badge[data-motion=heartbeat]>.name-badge-glyph{animation:name-badge-heartbeat 2.8s ease-in-out infinite}
+.name-badge[data-motion=turn]>.name-badge-glyph{animation:name-badge-turn 18s linear infinite}
+@keyframes name-badge-float{0%,100%{transform:translateY(1px)}50%{transform:translateY(-2px)}}
+@keyframes name-badge-tilt{0%,65%,100%{transform:rotate(0)}75%{transform:rotate(-10deg)}85%{transform:rotate(8deg)}}
+@keyframes name-badge-pulse{0%,100%{transform:scale(.94)}50%{transform:scale(1.08)}}
+@keyframes name-badge-heartbeat{0%,30%,60%,100%{transform:scale(1)}15%,45%{transform:scale(1.13)}}
+@keyframes name-badge-turn{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.name-badge>.name-badge-glyph{animation:none!important}}
+.learning-settings{grid-column:1/-1}
+
+.pe-hero-top{flex-wrap:wrap}.pe-hero-top>.pe-eyebrow{margin-right:auto}
+/* The picker and the equipped badge both play continuously. */
+.name-badge[data-motion=float]>.name-badge-glyph{animation:name-badge-float 2s ease-in-out infinite}
+.name-badge[data-motion=tilt]>.name-badge-glyph{animation:name-badge-tilt 2.1s ease-in-out infinite}
+.name-badge[data-motion=pulse]>.name-badge-glyph{animation:name-badge-pulse 1.8s ease-in-out infinite}
+.name-badge[data-motion=heartbeat]>.name-badge-glyph{animation:name-badge-heartbeat 1.6s ease-in-out infinite}
+.name-badge[data-motion=turn]>.name-badge-glyph{animation:name-badge-turn 7s linear infinite}
+.name-badge[data-motion=launch]>.name-badge-glyph{animation:name-badge-launch 2.2s ease-in-out infinite}
+.name-badge[data-motion=flicker]>.name-badge-glyph{animation:name-badge-flicker 1.1s ease-in-out infinite}
+.name-badge[data-motion=confirm] .name-badge-check-stroke{stroke-dasharray:1;animation:name-badge-confirm 2.8s ease-in-out infinite}
+.name-badge[data-motion]:not([data-motion=none]).name-badge-enamel::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(115deg,transparent 25%,#ffffff90 45%,transparent 65%);background-size:300% 100%;animation:name-badge-shine 3.2s ease-in-out infinite;z-index:-1}
+.name-badge-panda-outline{width:100%;height:100%;animation:name-badge-float 2s ease-in-out infinite}.panda-blink{transform-box:fill-box;transform-origin:center;animation:name-badge-blink 3.4s infinite}
+@keyframes name-badge-float{0%,100%{transform:translateY(3px) rotate(-5deg)}50%{transform:translateY(-4px) rotate(5deg)}}
+@keyframes name-badge-tilt{0%,100%{transform:rotate(-15deg) scale(.94)}50%{transform:rotate(15deg) scale(1.12)}}
+@keyframes name-badge-pulse{0%,100%{transform:scale(.82)}50%{transform:scale(1.19)}}
+@keyframes name-badge-heartbeat{0%,35%,70%,100%{transform:scale(.9)}15%,50%{transform:scale(1.24)}}
+@keyframes name-badge-launch{0%,100%{transform:translate(-3px,3px) scale(.9)}50%{transform:translate(4px,-4px) scale(1.15)}}
+@keyframes name-badge-flicker{0%,100%{transform:scale(.9,1) rotate(-7deg)}50%{transform:scale(1.13,.88) rotate(7deg)}}
+@keyframes name-badge-confirm{0%,12%{stroke-dashoffset:1;opacity:.25}42%,86%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:1;opacity:.25}}
+@keyframes name-badge-shine{0%,15%{background-position:150% 0}75%,100%{background-position:-50% 0}}
+@keyframes name-badge-blink{0%,38%,44%,100%{transform:scaleY(1)}41%{transform:scaleY(.12)}}
+@media(prefers-reduced-motion:reduce){.name-badge *,.name-badge::after{animation:none!important}}

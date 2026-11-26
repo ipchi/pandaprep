@@ -1,0 +1,4850 @@
+{
+  "topics": [
+    {
+      "id": "en-greetings",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Salomlashish va odob",
+      "subtitle": "Salomlashish, xayrlashish va minnatdorchilik.",
+      "chapter": 1,
+      "page": null,
+      "legacy": false,
+      "examples": [
+        {
+          "target": "Hello!",
+          "meaning": "Salom!"
+        },
+        {
+          "target": "Good morning!",
+          "meaning": "Xayrli tong!"
+        },
+        {
+          "target": "Thank you.",
+          "meaning": "Rahmat."
+        },
+        {
+          "target": "You’re welcome.",
+          "meaning": "Arzimaydi."
+        }
+      ],
+      "tip": "Good morning — ertalab, good afternoon — tushdan keyin, good evening — kechqurun ishlatiladi."
+    },
+    {
+      "id": "en-words",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Kundalik so‘zlar",
+      "subtitle": "Maktab, uy va kundalik buyumlarning nomlari.",
+      "chapter": 2,
+      "page": null,
+      "legacy": false,
+      "examples": [
+        {
+          "target": "book",
+          "meaning": "kitob"
+        },
+        {
+          "target": "pen",
+          "meaning": "ruchka"
+        },
+        {
+          "target": "water",
+          "meaning": "suv"
+        },
+        {
+          "target": "house",
+          "meaning": "uy"
+        }
+      ],
+      "tip": "So‘zni o‘zbekcha ma’nosi bilan birga ayting, so‘ng atrofingizdan shu buyumni toping."
+    },
+    {
+      "id": "en-be",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Olmoshlar va to be",
+      "subtitle": "I am, you are, he/she/it is birikmalari.",
+      "chapter": 3,
+      "page": null,
+      "legacy": false,
+      "examples": [
+        {
+          "target": "I am a student.",
+          "meaning": "Men o‘quvchiman."
+        },
+        {
+          "target": "She is a teacher.",
+          "meaning": "U o‘qituvchi."
+        },
+        {
+          "target": "We are friends.",
+          "meaning": "Biz do‘stmiz."
+        },
+        {
+          "target": "They are happy.",
+          "meaning": "Ular xursand."
+        }
+      ],
+      "tip": "I → am; he/she/it → is; you/we/they → are."
+    },
+    {
+      "id": "en-articles",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Artikllar va ko‘plik",
+      "subtitle": "A/an artikllari va oddiy ko‘plik shakllari.",
+      "chapter": 4,
+      "page": null,
+      "legacy": false,
+      "examples": [
+        {
+          "target": "a book",
+          "meaning": "bir kitob"
+        },
+        {
+          "target": "an apple",
+          "meaning": "bir olma"
+        },
+        {
+          "target": "two books",
+          "meaning": "ikkita kitob"
+        },
+        {
+          "target": "three boxes",
+          "meaning": "uchta quti"
+        }
+      ],
+      "tip": "A undosh tovushdan, an unli tovushdan oldin keladi. Ko‘plik odatda -s, ayrim so‘zlarda -es bilan yasaladi."
+    },
+    {
+      "id": "en-present",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Present Simple",
+      "subtitle": "Kundalik ish-harakatlar: play/plays, do/does.",
+      "chapter": 5,
+      "page": null,
+      "legacy": false,
+      "examples": [
+        {
+          "target": "I play football.",
+          "meaning": "Men futbol o‘ynayman."
+        },
+        {
+          "target": "She likes apples.",
+          "meaning": "U olmani yoqtiradi."
+        },
+        {
+          "target": "Do you read?",
+          "meaning": "Siz o‘qiysizmi?"
+        },
+        {
+          "target": "He does not swim.",
+          "meaning": "U suzmaydi."
+        }
+      ],
+      "tip": "He/she/it bilan tasdiq gapda fe’lga odatda -s qo‘shiladi. Does dan keyin fe’l asosiy shaklda qoladi."
+    },
+    {
+      "id": "en-sentences",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Savollar va sodda gaplar",
+      "subtitle": "Who, what, where hamda sodda gap tartibi.",
+      "chapter": 6,
+      "page": null,
+      "legacy": false,
+      "examples": [
+        {
+          "target": "What is your name?",
+          "meaning": "Ismingiz nima?"
+        },
+        {
+          "target": "Where is the book?",
+          "meaning": "Kitob qayerda?"
+        },
+        {
+          "target": "Who is he?",
+          "meaning": "U kim?"
+        },
+        {
+          "target": "I have a pen.",
+          "meaning": "Menda ruchka bor."
+        }
+      ],
+      "tip": "Who — kim, what — nima, where — qayerda, when — qachon. Inglizcha oddiy gapda ega odatda fe’ldan oldin keladi."
+    },
+    {
+      "id": "ar-letters",
+      "curriculum": "ar",
+      "section": "rw",
+      "title": "Arab harflari",
+      "subtitle": "Alifbodagi dastlabki sakkiz harfni tanish.",
+      "chapter": 1,
+      "page": null,
+      "legacy": false,
+      "examples": [
+        {
+          "target": "ا",
+          "meaning": "alif"
+        },
+        {
+          "target": "ب",
+          "meaning": "ba"
+        },
+        {
+          "target": "ت",
+          "meaning": "ta"
+        },
+        {
+          "target": "ث",
+          "meaning": "tha"
+        }
+      ],
+      "tip": "Arab yozuvi o‘ngdan chapga o‘qiladi. Nuqtalarning soni va joyi harfni ajratishga yordam beradi: ب bir nuqta pastda, ت ikki nuqta tepada, ث uch nuqta tepada."
+    },
+    {
+      "id": "ar-greetings",
+      "curriculum": "ar",
+      "section": "rw",
+      "title": "Arabcha salomlashish",
+      "subtitle": "Salomlashish va kundalik odob iboralari.",
+      "chapter": 2,
+      "page": null,
+      "legacy": false,
+      "examples": [
+        {
+          "target": "السَّلَامُ عَلَيْكُمْ",
+          "meaning": "Assalomu alaykum"
+        },
+        {
+          "target": "وَعَلَيْكُمُ السَّلَامُ",
+          "meaning": "Va alaykum assalom"
+        },
+        {
+          "target": "شُكْرًا",
+          "meaning": "Rahmat"
+        },
+        {
+          "target": "عَفْوًا",
+          "meaning": "Arzimaydi"
+        }
+      ],
+      "tip": "Arabcha iborani o‘ngdan chapga o‘qing. So‘z tepasidagi va pastidagi belgilar qisqa unlilarni ko‘rsatishi mumkin."
+    },
+    {
+      "id": "ar-words",
+      "curriculum": "ar",
+      "section": "rw",
+      "title": "Arabcha kundalik so‘zlar",
+      "subtitle": "Kitob, maktab va atrofdagi buyumlar.",
+      "chapter": 3,
+      "page": null,
+      "legacy": false,
+      "examples": [
+        {
+          "target": "كِتَاب",
+          "meaning": "kitob"
+        },
+        {
+          "target": "قَلَم",
+          "meaning": "ruchka / qalam"
+        },
+        {
+          "target": "مَاء",
+          "meaning": "suv"
+        },
+        {
+          "target": "بَيْت",
+          "meaning": "uy"
+        }
+      ],
+      "tip": "Arabcha so‘zni uning o‘zbekcha ma’nosi bilan juftlab o‘rganing. Harf shakli so‘zdagi o‘rniga qarab o‘zgarishi mumkin."
+    },
+    {
+      "id": "ar-pronouns",
+      "curriculum": "ar",
+      "section": "rw",
+      "title": "Arabcha olmoshlar",
+      "subtitle": "Men, sen, u, biz va ular olmoshlari.",
+      "chapter": 4,
+      "page": null,
+      "legacy": false,
+      "examples": [
+        {
+          "target": "أَنَا",
+          "meaning": "men"
+        },
+        {
+          "target": "أَنْتَ",
+          "meaning": "sen — erkak"
+        },
+        {
+          "target": "أَنْتِ",
+          "meaning": "sen — ayol"
+        },
+        {
+          "target": "نَحْنُ",
+          "meaning": "biz"
+        }
+      ],
+      "tip": "Arab tilida sen va u olmoshlari erkak va ayol uchun farq qiladi: أَنْتَ / أَنْتِ va هُوَ / هِيَ."
+    },
+    {
+      "id": "ar-demonstratives",
+      "curriculum": "ar",
+      "section": "rw",
+      "title": "Bu: هذا va هذه",
+      "subtitle": "Ko‘rsatish olmoshlari va grammatik jins.",
+      "chapter": 5,
+      "page": null,
+      "legacy": false,
+      "examples": [
+        {
+          "target": "هَذَا كِتَاب",
+          "meaning": "Bu kitob."
+        },
+        {
+          "target": "هَذِهِ مَدْرَسَة",
+          "meaning": "Bu maktab."
+        },
+        {
+          "target": "هَذَا قَلَم",
+          "meaning": "Bu qalam."
+        },
+        {
+          "target": "هَذِهِ تُفَّاحَة",
+          "meaning": "Bu olma."
+        }
+      ],
+      "tip": "هَذَا — muzakkar (erkak jins), هَذِهِ — muannas (ayol jins) birlik uchun. ة ko‘pincha muannaslik belgisi."
+    },
+    {
+      "id": "ar-sentences",
+      "curriculum": "ar",
+      "section": "rw",
+      "title": "Arabcha sodda gaplar",
+      "subtitle": "Olmosh va ot bilan oddiy gap tuzish.",
+      "chapter": 6,
+      "page": null,
+      "legacy": false,
+      "examples": [
+        {
+          "target": "أَنَا طَالِب",
+          "meaning": "Men talabaman — erkak."
+        },
+        {
+          "target": "هِيَ طَالِبَة",
+          "meaning": "U talaba — ayol."
+        },
+        {
+          "target": "الْكِتَابُ جَدِيد",
+          "meaning": "Kitob yangi."
+        },
+        {
+          "target": "نَحْنُ طُلَّاب",
+          "meaning": "Biz talabamiz."
+        }
+      ],
+      "tip": "Hozirgi zamondagi oddiy ot gapida “man/san/dir” uchun alohida fe’l shart emas: أَنَا طَالِب — Men talabaman."
+    },
+    {
+      "id": "en-g-perfect-past",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Present Perfect va Past Simple",
+      "subtitle": "Tugagan vaqt bilan hozirga bog‘liq natijani ajratish.",
+      "chapter": 1,
+      "page": null,
+      "legacy": false,
+      "group": "verbs",
+      "level": "B1–B2",
+      "rule": "Tugagan vaqt aniq bo‘lsa Past Simple ishlatiladi. Vaqt tugamagan, tajriba yoki hozirgi natija muhim bo‘lsa Present Perfect tanlanadi. Avval vaqt ko‘rsatkichini toping, keyin yordamchi fe’l va asosiy fe’l shaklini tekshiring.",
+      "pattern": "have / has + V3  ↔  V2 / did + V1",
+      "points": [
+        "Yesterday, last week, in 2020 — tugagan vaqt.",
+        "Since — boshlanish nuqtasi; for — davomiylik.",
+        "He/she/it bilan has, boshqa shaxslarda have.",
+        "Did dan keyin asosiy fe’lning birinchi shakli keladi."
+      ],
+      "examples": [
+        {
+          "target": "I lost my key yesterday.",
+          "meaning": "Kecha kalitimni yo‘qotdim.",
+          "reason": "Yesterday tugagan vaqtni ko‘rsatadi: Past Simple."
+        },
+        {
+          "target": "I have lost my key, so I cannot get in.",
+          "meaning": "Kalitim yo‘qolgan, shuning uchun kira olmayapman.",
+          "reason": "Natija hozir ham muhim."
+        },
+        {
+          "target": "She has worked here since 2021.",
+          "meaning": "U 2021-yildan beri shu yerda ishlaydi.",
+          "reason": "Ish hozirgacha davom etmoqda."
+        }
+      ],
+      "mistake": {
+        "wrong": "I have seen him yesterday.",
+        "correct": "I saw him yesterday.",
+        "reason": "Yesterday bilan tugagan voqea aytilmoqda; Past Simple kerak."
+      },
+      "tip": "Tugagan vaqt aniq bo‘lsa Past Simple ishlatiladi. Vaqt tugamagan, tajriba yoki hozirgi natija muhim bo‘lsa Present Perfect tanlanadi. Avval vaqt ko‘rsatkichini toping, keyin yordamchi fe’l va asosiy fe’l shaklini tekshiring."
+    },
+    {
+      "id": "en-g-perfect-continuous",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Present Perfect Continuous",
+      "subtitle": "Natija, davomiy jarayon va holat fe’llari.",
+      "chapter": 2,
+      "page": null,
+      "legacy": false,
+      "group": "verbs",
+      "level": "B1–B2",
+      "rule": "Present Perfect Continuous o‘tmishda boshlanib hozirgacha davom etgan yoki hozir iz qoldirgan jarayonni ta’kidlaydi. Present Perfect Simple ko‘pincha natija yoki nechta ish bajarilganini aytadi. Know, believe kabi holat fe’llari odatda continuous shaklida kelmaydi.",
+      "pattern": "have / has been + V-ing",
+      "points": [
+        "How long savoli ko‘pincha davomiy jarayonni so‘raydi.",
+        "How many / three books kabi miqdorda simple shakl qulay.",
+        "Holat fe’llarini harakat fe’llaridan ajrating.",
+        "Have/has dan keyin been va -ing ikkalasi ham kerak."
+      ],
+      "examples": [
+        {
+          "target": "She has been studying for two hours.",
+          "meaning": "U ikki soatdan beri o‘qiyapti.",
+          "reason": "Jarayon va vaqt davomiyligi muhim."
+        },
+        {
+          "target": "She has written three pages.",
+          "meaning": "U uch sahifa yozdi.",
+          "reason": "Bajarilgan ish miqdori muhim."
+        },
+        {
+          "target": "I have known him for years.",
+          "meaning": "Uni yillardan beri bilaman.",
+          "reason": "Know holat fe’li bo‘lgani uchun simple."
+        }
+      ],
+      "mistake": {
+        "wrong": "I have been knowing her for years.",
+        "correct": "I have known her for years.",
+        "reason": "Know odatda continuous shaklida ishlatilmaydi."
+      },
+      "tip": "Present Perfect Continuous o‘tmishda boshlanib hozirgacha davom etgan yoki hozir iz qoldirgan jarayonni ta’kidlaydi. Present Perfect Simple ko‘pincha natija yoki nechta ish bajarilganini aytadi. Know, believe kabi holat fe’llari odatda continuous shaklida kelmaydi."
+    },
+    {
+      "id": "en-g-past-perfect",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Past Perfect va hikoya zamonlari",
+      "subtitle": "O‘tmishdagi ikki hodisaning tartibi.",
+      "chapter": 3,
+      "page": null,
+      "legacy": false,
+      "group": "verbs",
+      "level": "B1–B2",
+      "rule": "Past Perfect bir o‘tgan hodisadan oldin tugagan ishni bildiradi. Oldingi ishga had + V3, keyingi tayanch hodisaga Past Simple beriladi. Hikoyada voqealarning qaysi biri oldin bo‘lganini vaqt chizig‘ida aniqlang.",
+      "pattern": "oldingi ish: had + V3  →  keyingi ish: V2",
+      "points": [
+        "By the time va already oldingi natijani aniqlashga yordam beradi.",
+        "Had barcha shaxslarda bir xil.",
+        "Had not + V3 inkor shakli.",
+        "Past Continuous o‘sha paytda davom etayotgan fon ishini bildiradi."
+      ],
+      "examples": [
+        {
+          "target": "When I arrived, the train had left.",
+          "meaning": "Yetib kelganimda poyezd ketib bo‘lgan edi.",
+          "reason": "Poyezdning ketishi oldin sodir bo‘lgan."
+        },
+        {
+          "target": "She was cooking when I called.",
+          "meaning": "Qo‘ng‘iroq qilganimda u ovqat pishirayotgan edi.",
+          "reason": "Was cooking fon jarayonidir."
+        },
+        {
+          "target": "He had not studied before the test.",
+          "meaning": "U testdan oldin tayyorlanmagan edi.",
+          "reason": "Oldingi ishning inkori."
+        }
+      ],
+      "mistake": {
+        "wrong": "By the time I arrived, they have left.",
+        "correct": "By the time I arrived, they had left.",
+        "reason": "Tayanch vaqt o‘tmishda: oldingi hodisaga had kerak."
+      },
+      "tip": "Past Perfect bir o‘tgan hodisadan oldin tugagan ishni bildiradi. Oldingi ishga had + V3, keyingi tayanch hodisaga Past Simple beriladi. Hikoyada voqealarning qaysi biri oldin bo‘lganini vaqt chizig‘ida aniqlang."
+    },
+    {
+      "id": "en-g-future",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Kelajak shakllari",
+      "subtitle": "Will, going to va kelishilgan rejalar.",
+      "chapter": 4,
+      "page": null,
+      "legacy": false,
+      "group": "verbs",
+      "level": "B1–B2",
+      "rule": "Kelajakni aytishda faqat will ishlatilmaydi. Hozir qabul qilingan qarorga will, oldindan tuzilgan niyat yoki ko‘rinib turgan dalilga going to, aniq kelishuvga Present Continuous qo‘llanadi. Vaqt va if gaplarida kelajak ma’nosi bo‘lsa ham ko‘pincha Present Simple keladi.",
+      "pattern": "will + V1  /  be going to + V1  /  am-is-are + V-ing",
+      "points": [
+        "Qaror qachon qabul qilinganini aniqlang.",
+        "Ko‘rinib turgan dalilni oddiy taxmindan ajrating.",
+        "Arranged meeting: am meeting kabi shakl.",
+        "As soon as / when dan keyin kelajak uchun odatda will qo‘ymang."
+      ],
+      "examples": [
+        {
+          "target": "The phone is ringing. I will answer it.",
+          "meaning": "Telefon jiringlayapti. Men javob beraman.",
+          "reason": "Qaror shu payt qabul qilindi."
+        },
+        {
+          "target": "Look at those clouds. It is going to rain.",
+          "meaning": "Bulutlarga qarang. Yomg‘ir yog‘moqchi.",
+          "reason": "Hozirgi dalil mavjud."
+        },
+        {
+          "target": "I am meeting the doctor at three.",
+          "meaning": "Soat uchda shifokor bilan uchrashaman.",
+          "reason": "Oldindan kelishilgan uchrashuv."
+        }
+      ],
+      "mistake": {
+        "wrong": "I will call you when I will arrive.",
+        "correct": "I will call you when I arrive.",
+        "reason": "Kelajak vaqt ergash gapida when dan keyin Present Simple ishlatiladi."
+      },
+      "tip": "Kelajakni aytishda faqat will ishlatilmaydi. Hozir qabul qilingan qarorga will, oldindan tuzilgan niyat yoki ko‘rinib turgan dalilga going to, aniq kelishuvga Present Continuous qo‘llanadi. Vaqt va if gaplarida kelajak ma’nosi bo‘lsa ham ko‘pincha Present Simple keladi."
+    },
+    {
+      "id": "en-g-obligation",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Majburiyat va ruxsat",
+      "subtitle": "Must, have to, mustn’t va needn’t farqi.",
+      "chapter": 5,
+      "page": null,
+      "legacy": false,
+      "group": "verbs",
+      "level": "B1–B2",
+      "rule": "Mustn’t taqiqni, don’t have to va needn’t esa majburiyat yo‘qligini bildiradi. Mustning odatdagi o‘tgan zamon majburiyati had to orqali beriladi. Modal fe’ldan keyin asosiy fe’l to siz birinchi shaklda keladi.",
+      "pattern": "must / should / can + V1; had to + V1",
+      "points": [
+        "Taqiq va ixtiyoriylikni aralashtirmang.",
+        "Had to — o‘tmishdagi majburiyat.",
+        "Should — maslahat, must darajasidagi buyruq emas.",
+        "Needn’t have + V3: qilingan, lekin shart bo‘lmagan ish."
+      ],
+      "examples": [
+        {
+          "target": "You must not enter.",
+          "meaning": "Kirish taqiqlanadi.",
+          "reason": "Must not — taqiq."
+        },
+        {
+          "target": "You do not have to come.",
+          "meaning": "Kelishingiz shart emas.",
+          "reason": "Kelish mumkin, lekin majburiy emas."
+        },
+        {
+          "target": "We had to wait yesterday.",
+          "meaning": "Kecha kutishga majbur bo‘ldik.",
+          "reason": "O‘tmishdagi majburiyat: had to."
+        }
+      ],
+      "mistake": {
+        "wrong": "You mustn’t pay; it is free.",
+        "correct": "You don’t have to pay; it is free.",
+        "reason": "Bepulligi to‘lash taqiqlanganini emas, majburiyat yo‘qligini bildiradi."
+      },
+      "tip": "Mustn’t taqiqni, don’t have to va needn’t esa majburiyat yo‘qligini bildiradi. Mustning odatdagi o‘tgan zamon majburiyati had to orqali beriladi. Modal fe’ldan keyin asosiy fe’l to siz birinchi shaklda keladi."
+    },
+    {
+      "id": "en-g-deduction",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Taxmin modallari",
+      "subtitle": "Must, might va can’t bilan dalilga asoslangan xulosa.",
+      "chapter": 6,
+      "page": null,
+      "legacy": false,
+      "group": "verbs",
+      "level": "B1–B2",
+      "rule": "Ishonchli ijobiy xulosaga must, ehtimolga might/may/could, mumkin bo‘lmagan xulosaga can’t ishlatiladi. O‘tgan hodisani taxmin qilishda modal + have + V3 tuzilmasi kerak. Bu yerdagi must majburiyat emas, mantiqiy xulosadir.",
+      "pattern": "must / might / can’t + V1; modal + have + V3",
+      "points": [
+        "Dalilning kuchini baholang.",
+        "Must be — hozirgi kuchli ijobiy taxmin.",
+        "Can’t have + V3 — o‘tmish uchun kuchli inkor taxmin.",
+        "Might have + V3 — o‘tmishdagi ehtimol."
+      ],
+      "examples": [
+        {
+          "target": "The lights are on. They must be home.",
+          "meaning": "Chiroqlar yoniq. Ular uyda bo‘lsa kerak.",
+          "reason": "Dalil kuchli ijobiy xulosaga olib kelyapti."
+        },
+        {
+          "target": "He might have missed the bus.",
+          "meaning": "U avtobusga ulgurmagan bo‘lishi mumkin.",
+          "reason": "O‘tmishdagi ehtimol."
+        },
+        {
+          "target": "She cannot have written it; she was away.",
+          "meaning": "Buni u yozgan bo‘lishi mumkin emas; u boshqa joyda edi.",
+          "reason": "O‘tmish uchun inkor xulosa."
+        }
+      ],
+      "mistake": {
+        "wrong": "He must has forgotten.",
+        "correct": "He must have forgotten.",
+        "reason": "Modaldan keyin have o‘zgarmaydi; undan keyin V3 keladi."
+      },
+      "tip": "Ishonchli ijobiy xulosaga must, ehtimolga might/may/could, mumkin bo‘lmagan xulosaga can’t ishlatiladi. O‘tgan hodisani taxmin qilishda modal + have + V3 tuzilmasi kerak. Bu yerdagi must majburiyat emas, mantiqiy xulosadir."
+    },
+    {
+      "id": "en-g-passive",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Passive Voice",
+      "subtitle": "Ish bajaruvchidan ko‘ra ish ta’siridagi obyektni ta’kidlash.",
+      "chapter": 7,
+      "page": null,
+      "legacy": false,
+      "group": "verbs",
+      "level": "B1–B2",
+      "rule": "Passive gapda active gapning obyekti ega o‘rniga chiqadi. Be yordamchi fe’li zamonga mos o‘zgaradi, asosiy fe’l esa V3 bo‘lib qoladi. Ish bajaruvchi zarur bo‘lsa by bilan beriladi; noma’lum yoki ahamiyatsiz bo‘lsa tushiriladi.",
+      "pattern": "object → subject + be (zamon) + V3",
+      "points": [
+        "Zamonni asosiy fe’ldan emas, be shaklidan aniqlang.",
+        "Present: is/are + V3; past: was/were + V3.",
+        "Perfect passive: has/have been + V3.",
+        "Modal passive: can/must + be + V3."
+      ],
+      "examples": [
+        {
+          "target": "The room is cleaned daily.",
+          "meaning": "Xona har kuni tozalanadi.",
+          "reason": "Present Simple passive: is cleaned."
+        },
+        {
+          "target": "The bridge was built in 1990.",
+          "meaning": "Ko‘prik 1990-yilda qurilgan.",
+          "reason": "Past Simple passive: was built."
+        },
+        {
+          "target": "The work has been completed.",
+          "meaning": "Ish yakunlangan.",
+          "reason": "Present Perfect passive: has been completed."
+        }
+      ],
+      "mistake": {
+        "wrong": "The bridge was build in 1990.",
+        "correct": "The bridge was built in 1990.",
+        "reason": "Passive asosiy fe’lning V3 shaklini talab qiladi: built."
+      },
+      "tip": "Passive gapda active gapning obyekti ega o‘rniga chiqadi. Be yordamchi fe’li zamonga mos o‘zgaradi, asosiy fe’l esa V3 bo‘lib qoladi. Ish bajaruvchi zarur bo‘lsa by bilan beriladi; noma’lum yoki ahamiyatsiz bo‘lsa tushiriladi."
+    },
+    {
+      "id": "en-g-reported",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Reported Speech",
+      "subtitle": "Gapni ko‘chirma nutqdan o‘zlashtirma nutqqa aylantirish.",
+      "chapter": 8,
+      "page": null,
+      "legacy": false,
+      "group": "syntax",
+      "level": "B1–B2",
+      "rule": "O‘tgan zamondagi reporting verb bilan xabarni qayta aytganda zamon ko‘pincha orqaga siljiydi: present → past, past → past perfect, will → would. Olmosh va vaqt so‘zlarini ham nutq vaziyatiga moslashtiring. Bilvosita savolda oddiy gap tartibi keladi.",
+      "pattern": "said / told + clause; asked + if / question word + subject + verb",
+      "points": [
+        "Told dan keyin kimga aytilgani kerak: told me.",
+        "Said dan keyin me ni bevosita qo‘ymang; said to me mumkin.",
+        "Bilvosita savolda do/does/did inversiyasi ishlatilmaydi.",
+        "Buyruq: told / asked + object + to V1."
+      ],
+      "examples": [
+        {
+          "target": "“I am tired,” she said. → She said she was tired.",
+          "meaning": "U charchaganini aytdi.",
+          "reason": "Am → was va I → she o‘zgardi."
+        },
+        {
+          "target": "“Where do you live?” → He asked where I lived.",
+          "meaning": "U qayerda yashashimni so‘radi.",
+          "reason": "Inversiya olib tashlandi."
+        },
+        {
+          "target": "“Be careful.” → She told me to be careful.",
+          "meaning": "U menga ehtiyot bo‘lishni aytdi.",
+          "reason": "Buyruq to + fe’l bilan berildi."
+        }
+      ],
+      "mistake": {
+        "wrong": "He asked where did I live.",
+        "correct": "He asked where I lived.",
+        "reason": "Reported questionda ega fe’ldan oldin keladi."
+      },
+      "tip": "O‘tgan zamondagi reporting verb bilan xabarni qayta aytganda zamon ko‘pincha orqaga siljiydi: present → past, past → past perfect, will → would. Olmosh va vaqt so‘zlarini ham nutq vaziyatiga moslashtiring. Bilvosita savolda oddiy gap tartibi keladi."
+    },
+    {
+      "id": "en-g-relative",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Relative Clauses",
+      "subtitle": "Who, which, whose va defining/non-defining gaplar.",
+      "chapter": 9,
+      "page": null,
+      "legacy": false,
+      "group": "syntax",
+      "level": "B1–B2",
+      "rule": "Relative clause ot haqida qo‘shimcha ma’lumot beradi. Who odamga, which narsa yoki hayvonga, whose egalikka bog‘lanadi. Ajratuvchi muhim ma’lumotda vergul qo‘yilmaydi; qo‘shimcha izoh vergul bilan ajratiladi. Verguldan keyingi non-defining gapda that ishlatilmaydi.",
+      "pattern": "noun + who / which / whose + clause",
+      "points": [
+        "Whose dan keyin ot keladi: whose car.",
+        "Non-defining gapda who yoki which; that emas.",
+        "Relative pronoun ega bo‘lsa uni olib tashlab bo‘lmaydi.",
+        "Obyekt vazifasidagi olmosh defining gapda tushishi mumkin."
+      ],
+      "examples": [
+        {
+          "target": "The woman who called is my teacher.",
+          "meaning": "Qo‘ng‘iroq qilgan ayol mening ustozim.",
+          "reason": "Who ayolni aniqlab kelmoqda."
+        },
+        {
+          "target": "My car, which is old, still works.",
+          "meaning": "Eski mashinam hali ham ishlaydi.",
+          "reason": "Vergullar qo‘shimcha ma’lumotni ajratgan."
+        },
+        {
+          "target": "The boy whose bag was lost is here.",
+          "meaning": "Sumkasi yo‘qolgan bola shu yerda.",
+          "reason": "Whose egalikni ifodalagan."
+        }
+      ],
+      "mistake": {
+        "wrong": "My brother, that lives in London, is a doctor.",
+        "correct": "My brother, who lives in London, is a doctor.",
+        "reason": "Vergul bilan ajratilgan odam haqidagi izohda who ishlatiladi."
+      },
+      "tip": "Relative clause ot haqida qo‘shimcha ma’lumot beradi. Who odamga, which narsa yoki hayvonga, whose egalikka bog‘lanadi. Ajratuvchi muhim ma’lumotda vergul qo‘yilmaydi; qo‘shimcha izoh vergul bilan ajratiladi. Verguldan keyingi non-defining gapda that ishlatilmaydi."
+    },
+    {
+      "id": "en-g-conditionals",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "First va Second Conditional",
+      "subtitle": "Real kelajak va faraziy hozirgi vaziyatlar.",
+      "chapter": 10,
+      "page": null,
+      "legacy": false,
+      "group": "syntax",
+      "level": "B1–B2",
+      "rule": "First Conditional kelajakda sodir bo‘lishi mumkin bo‘lgan shartni bildiradi: if + Present Simple, will + V1. Second Conditional hozirgi yoki kelajakdagi faraziy, kam ehtimolli vaziyatni beradi: if + Past Simple, would + V1. Past shakl bu yerda o‘tmish emas, faraz ma’nosidir.",
+      "pattern": "if + present → will; if + past → would",
+      "points": [
+        "Oddiy first conditional if qismiga will qo‘ymang.",
+        "Would dan keyin to siz V1 keladi.",
+        "Faraziy If I were you — maslahat berish qolipi.",
+        "Gap qismlari o‘rni o‘zgarsa ma’no saqlanadi."
+      ],
+      "examples": [
+        {
+          "target": "If it rains, we will stay home.",
+          "meaning": "Yomg‘ir yog‘sa, uyda qolamiz.",
+          "reason": "Real kelajak sharti."
+        },
+        {
+          "target": "If I had more time, I would travel.",
+          "meaning": "Vaqtim ko‘proq bo‘lsa, sayohat qilardim.",
+          "reason": "Hozirgi faraz."
+        },
+        {
+          "target": "If I were you, I would apologise.",
+          "meaning": "O‘rningizda bo‘lsam, uzr so‘rardim.",
+          "reason": "Faraziy maslahat."
+        }
+      ],
+      "mistake": {
+        "wrong": "If she will come, I will tell her.",
+        "correct": "If she comes, I will tell her.",
+        "reason": "First conditional if qismida Present Simple kerak."
+      },
+      "tip": "First Conditional kelajakda sodir bo‘lishi mumkin bo‘lgan shartni bildiradi: if + Present Simple, will + V1. Second Conditional hozirgi yoki kelajakdagi faraziy, kam ehtimolli vaziyatni beradi: if + Past Simple, would + V1. Past shakl bu yerda o‘tmish emas, faraz ma’nosidir."
+    },
+    {
+      "id": "en-g-third-conditional",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Third va Mixed Conditional",
+      "subtitle": "O‘tgan afsus va uning bugungi natijasi.",
+      "chapter": 11,
+      "page": null,
+      "legacy": false,
+      "group": "syntax",
+      "level": "B1–B2",
+      "rule": "Third Conditional o‘tmishda amalga oshmagan shart va o‘tmishdagi faraziy natijani bildiradi. Mixed Conditionalda o‘tgan shartning hozirgi natijasi ko‘rsatilishi mumkin. Shart va natijaning vaqtlarini alohida aniqlang.",
+      "pattern": "if + had V3 → would have V3; if + had V3 → would V1 (now)",
+      "points": [
+        "Third conditionalning ikkala qismi ham o‘tmishga tegishli.",
+        "Mixed conditionalda now natijani hozirga bog‘laydi.",
+        "Had + V3 bilan would have + V3 ni farqlang.",
+        "If qismiga odatiy holatda would have qo‘yilmaydi."
+      ],
+      "examples": [
+        {
+          "target": "If I had studied, I would have passed.",
+          "meaning": "Tayyorlanganimda, o‘tgan bo‘lardim.",
+          "reason": "O‘tgan shart va o‘tgan natija."
+        },
+        {
+          "target": "If I had slept, I would not be tired now.",
+          "meaning": "Uxlaganimda, hozir charchamagan bo‘lardim.",
+          "reason": "O‘tgan shart, hozirgi natija."
+        },
+        {
+          "target": "If she had left earlier, she could have caught it.",
+          "meaning": "Ertaroq chiqqanida, unga ulgura olgan bo‘lardi.",
+          "reason": "Could have o‘tgan imkoniyatni bildiradi."
+        }
+      ],
+      "mistake": {
+        "wrong": "If I would have known, I would have helped.",
+        "correct": "If I had known, I would have helped.",
+        "reason": "If qismida had known ishlatiladi."
+      },
+      "tip": "Third Conditional o‘tmishda amalga oshmagan shart va o‘tmishdagi faraziy natijani bildiradi. Mixed Conditionalda o‘tgan shartning hozirgi natijasi ko‘rsatilishi mumkin. Shart va natijaning vaqtlarini alohida aniqlang."
+    },
+    {
+      "id": "en-g-gerund",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Gerund va Infinitive",
+      "subtitle": "Qaysi fe’ldan keyin -ing, qaysisidan keyin to keladi?",
+      "chapter": 12,
+      "page": null,
+      "legacy": false,
+      "group": "verbs",
+      "level": "B1–B2",
+      "rule": "Ba’zi fe’llardan keyin gerund, boshqalaridan keyin to-infinitive keladi. Enjoy, avoid, suggest kabi fe’llar -ing bilan; decide, hope, promise kabi fe’llar to + V1 bilan ishlatiladi. Predlogdan keyin fe’l kerak bo‘lsa odatda -ing shakli olinadi.",
+      "pattern": "enjoy / avoid + V-ing; decide / hope + to V1",
+      "points": [
+        "Predlogdagi to bilan infinitivedagi to ni ajrating.",
+        "Look forward to + V-ing: bu yerda to predlog.",
+        "Make + object + V1; want + object + to V1.",
+        "Stop doing — ishni to‘xtatish; stop to do — boshqa ish qilish uchun to‘xtash."
+      ],
+      "examples": [
+        {
+          "target": "She enjoys reading.",
+          "meaning": "U o‘qishni yoqtiradi.",
+          "reason": "Enjoy dan keyin -ing keladi."
+        },
+        {
+          "target": "They decided to leave.",
+          "meaning": "Ular ketishga qaror qilishdi.",
+          "reason": "Decide to-infinitive talab qiladi."
+        },
+        {
+          "target": "I look forward to meeting you.",
+          "meaning": "Siz bilan uchrashishni intiqlik bilan kutyapman.",
+          "reason": "To predlog bo‘lgani uchun meeting."
+        }
+      ],
+      "mistake": {
+        "wrong": "I look forward to meet you.",
+        "correct": "I look forward to meeting you.",
+        "reason": "Look forward to birikmasidan keyin gerund keladi."
+      },
+      "tip": "Ba’zi fe’llardan keyin gerund, boshqalaridan keyin to-infinitive keladi. Enjoy, avoid, suggest kabi fe’llar -ing bilan; decide, hope, promise kabi fe’llar to + V1 bilan ishlatiladi. Predlogdan keyin fe’l kerak bo‘lsa odatda -ing shakli olinadi."
+    },
+    {
+      "id": "en-g-quantifiers",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Articles va Quantifiers",
+      "subtitle": "Aniqlik, sanalish va miqdor grammatikasi.",
+      "chapter": 13,
+      "page": null,
+      "legacy": false,
+      "group": "syntax",
+      "level": "B1–B2",
+      "rule": "Article va quantifier tanlashda ot sanaladimi, birlikmi yoki ko‘plikmi, tinglovchiga aniqmi — shularni tekshiring. Advice, information, furniture ingliz tilida odatda sanalmaydi. Few/a few va little/a little juftlari miqdorga berilgan bahoda farqlanadi.",
+      "pattern": "a/an + singular countable; many/few + plural; much/little + uncountable",
+      "points": [
+        "A/an talaffuzdagi tovushga bog‘liq: an hour, a university.",
+        "Advice va information ga odatda -s qo‘shilmaydi.",
+        "A few — oz bo‘lsa ham bor; few — deyarli yo‘q.",
+        "Umumiy ma’nodagi ko‘plik otida article shart emas."
+      ],
+      "examples": [
+        {
+          "target": "She gave me some advice.",
+          "meaning": "U menga bir oz maslahat berdi.",
+          "reason": "Advice sanalmaydigan ot."
+        },
+        {
+          "target": "I have a few close friends.",
+          "meaning": "Mening bir nechta yaqin do‘stim bor.",
+          "reason": "A few mavjud ijobiy miqdorni beradi."
+        },
+        {
+          "target": "He is an honest person.",
+          "meaning": "U halol inson.",
+          "reason": "Honest unli tovush bilan boshlanadi."
+        }
+      ],
+      "mistake": {
+        "wrong": "I need an information.",
+        "correct": "I need some information.",
+        "reason": "Information sanalmaydi, shuning uchun an qo‘yilmaydi."
+      },
+      "tip": "Article va quantifier tanlashda ot sanaladimi, birlikmi yoki ko‘plikmi, tinglovchiga aniqmi — shularni tekshiring. Advice, information, furniture ingliz tilida odatda sanalmaydi. Few/a few va little/a little juftlari miqdorga berilgan bahoda farqlanadi."
+    },
+    {
+      "id": "en-g-comparison",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Comparatives va murakkab qiyoslash",
+      "subtitle": "As…as, than va the more…the more.",
+      "chapter": 14,
+      "page": null,
+      "legacy": false,
+      "group": "syntax",
+      "level": "B1–B2",
+      "rule": "Comparative ikki holatni taqqoslaydi; superlative guruh ichidagi eng yuqori darajani beradi. As…as tenglikni bildiradi. Much/far/a little comparative darajasini kuchaytiradi yoki yumshatadi. The more…the more bir o‘zgarish boshqasiga bog‘liqligini bildiradi.",
+      "pattern": "comparative + than; as + adjective + as; the + superlative",
+      "points": [
+        "More va -er ni bir vaqtda qo‘shmang.",
+        "Good → better → best; bad → worse → worst.",
+        "Comparative oldidan very o‘rniga much ishlating.",
+        "The more + clause, the better + clause tuzilishini ajrating."
+      ],
+      "examples": [
+        {
+          "target": "This task is much easier than the last one.",
+          "meaning": "Bu vazifa oldingisidan ancha oson.",
+          "reason": "Much comparative ni kuchaytirmoqda."
+        },
+        {
+          "target": "It is not as expensive as mine.",
+          "meaning": "U menikidek qimmat emas.",
+          "reason": "As…as tenglik qolipining inkori."
+        },
+        {
+          "target": "The more you practise, the better you become.",
+          "meaning": "Qancha ko‘p mashq qilsangiz, shuncha yaxshilanasiz.",
+          "reason": "Ikki o‘zgarish o‘zaro bog‘langan."
+        }
+      ],
+      "mistake": {
+        "wrong": "This is more easier.",
+        "correct": "This is much easier.",
+        "reason": "Easier o‘zi comparative; more ikkinchi marta qo‘shilmaydi."
+      },
+      "tip": "Comparative ikki holatni taqqoslaydi; superlative guruh ichidagi eng yuqori darajani beradi. As…as tenglikni bildiradi. Much/far/a little comparative darajasini kuchaytiradi yoki yumshatadi. The more…the more bir o‘zgarish boshqasiga bog‘liqligini bildiradi."
+    },
+    {
+      "id": "en-g-linkers",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Bog‘lovchilar va gap qurilishi",
+      "subtitle": "Although, despite, because va so natijasi.",
+      "chapter": 15,
+      "page": null,
+      "legacy": false,
+      "group": "syntax",
+      "level": "B1–B2",
+      "rule": "Bog‘lovchi tanlashda keyingi birlik to‘liq gapmi yoki ot/-ing birikmasimi — shuni ko‘ring. Although va because dan keyin odatda ega-kesimli gap keladi. Despite/in spite of va because of dan keyin ot yoki -ing birikmasi keladi.",
+      "pattern": "although + clause; despite + noun/-ing; because + clause; because of + noun",
+      "points": [
+        "Although bilan bitta tuzilmada ortiqcha but qo‘ymang.",
+        "Despite of emas, despite yoki in spite of.",
+        "So natijani, because sababni bog‘laydi.",
+        "However odatda mustaqil gaplarni bog‘lab, tinish belgilarini talab qiladi."
+      ],
+      "examples": [
+        {
+          "target": "Although it rained, we went out.",
+          "meaning": "Yomg‘ir yog‘gan bo‘lsa ham, tashqariga chiqdik.",
+          "reason": "Although dan keyin to‘liq gap."
+        },
+        {
+          "target": "Despite the rain, we went out.",
+          "meaning": "Yomg‘irga qaramay, tashqariga chiqdik.",
+          "reason": "Despite dan keyin ot birikmasi."
+        },
+        {
+          "target": "We stayed home because it was late.",
+          "meaning": "Kech bo‘lgani uchun uyda qoldik.",
+          "reason": "Because sabab gapini bog‘ladi."
+        }
+      ],
+      "mistake": {
+        "wrong": "Despite of the rain, we went out.",
+        "correct": "Despite the rain, we went out.",
+        "reason": "Despite dan keyin of kelmaydi; in spite of boshqa qolip."
+      },
+      "tip": "Bog‘lovchi tanlashda keyingi birlik to‘liq gapmi yoki ot/-ing birikmasimi — shuni ko‘ring. Although va because dan keyin odatda ega-kesimli gap keladi. Despite/in spite of va because of dan keyin ot yoki -ing birikmasi keladi."
+    },
+    {
+      "id": "en-g-questions",
+      "curriculum": "en",
+      "section": "rw",
+      "title": "Indirect Questions va Question Tags",
+      "subtitle": "So‘roqdagi tartib, yordamchi fe’l va qisqa tasdiq savoli.",
+      "chapter": 16,
+      "page": null,
+      "legacy": false,
+      "group": "syntax",
+      "level": "B1–B2",
+      "rule": "Bilvosita savolda ega-kesim tartibi oddiy gapdagidek bo‘ladi. Question tag uchun asosiy gapning yordamchi fe’li va inkor/ijobiyligi tekshiriladi: odatda ijobiy gapga inkor tag, inkor gapga ijobiy tag qo‘shiladi.",
+      "pattern": "Could you tell me + question word + subject + verb?; clause, auxiliary + pronoun?",
+      "points": [
+        "Bilvosita savolda do/does/did inversiyasini saqlamang.",
+        "Have finished → haven’t you?",
+        "She never… gapida never inkor ma’nosini beradi.",
+        "Let’s… uchun odatiy tag shall we?"
+      ],
+      "examples": [
+        {
+          "target": "Could you tell me where he lives?",
+          "meaning": "U qayerda yashashini ayta olasizmi?",
+          "reason": "Where he lives — oddiy gap tartibi."
+        },
+        {
+          "target": "You have finished, haven’t you?",
+          "meaning": "Tugatdingiz, shundaymi?",
+          "reason": "Have ga mos inkor tag."
+        },
+        {
+          "target": "She never calls, does she?",
+          "meaning": "U hech qo‘ng‘iroq qilmaydi, shundaymi?",
+          "reason": "Never sababli tag ijobiy."
+        }
+      ],
+      "mistake": {
+        "wrong": "Do you know where does he live?",
+        "correct": "Do you know where he lives?",
+        "reason": "Bilvosita qismda ega fe’ldan oldin keladi."
+      },
+      "tip": "Bilvosita savolda ega-kesim tartibi oddiy gapdagidek bo‘ladi. Question tag uchun asosiy gapning yordamchi fe’li va inkor/ijobiyligi tekshiriladi: odatda ijobiy gapga inkor tag, inkor gapga ijobiy tag qo‘shiladi."
+    }
+  ],
+  "questions": [
+    {
+      "id": "en-greetings-01",
+      "topic": "en-greetings",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“Salom!” ingliz tilida qanday aytiladi?",
+      "passage": "",
+      "options": [
+        "Hello!",
+        "Goodbye!",
+        "Sorry!",
+        "Please!"
+      ],
+      "correct": 0,
+      "explanation": "Hello — salomlashish uchun ishlatiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-greetings-02",
+      "topic": "en-greetings",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Ertalab qaysi ibora bilan salomlashamiz?",
+      "passage": "",
+      "options": [
+        "Good night!",
+        "Goodbye!",
+        "See you!",
+        "Good morning!"
+      ],
+      "correct": 3,
+      "explanation": "Good morning — “Xayrli tong”. Good night esa uxlash oldidan aytiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-greetings-03",
+      "topic": "en-greetings",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“Rahmat” so‘zini tanlang.",
+      "passage": "",
+      "options": [
+        "Sorry.",
+        "Hello.",
+        "Thank you.",
+        "Please."
+      ],
+      "correct": 2,
+      "explanation": "Thank you — minnatdorchilik bildirish: “Rahmat”.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-greetings-04",
+      "topic": "en-greetings",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“Iltimos” ingliz tilida qanday?",
+      "passage": "",
+      "options": [
+        "Welcome.",
+        "Please.",
+        "Thanks.",
+        "Goodbye."
+      ],
+      "correct": 1,
+      "explanation": "Please — iltimos qilishda ishlatiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-greetings-05",
+      "topic": "en-greetings",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Kimdir “Thank you!” dedi. Qaysi javob mos?",
+      "passage": "",
+      "options": [
+        "You’re welcome.",
+        "Good night.",
+        "I am ten.",
+        "My name is Ali."
+      ],
+      "correct": 0,
+      "explanation": "You’re welcome — “Arzimaydi”, rahmatga odobli javob.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-greetings-06",
+      "topic": "en-greetings",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“Kechirasiz” ma’nosidagi iborani tanlang.",
+      "passage": "",
+      "options": [
+        "Hello.",
+        "Thanks.",
+        "Good morning.",
+        "Sorry."
+      ],
+      "correct": 3,
+      "explanation": "Sorry — uzr so‘rash uchun ishlatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-greetings-07",
+      "topic": "en-greetings",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Xayrlashish uchun qaysi ibora mos?",
+      "passage": "",
+      "options": [
+        "Thank you!",
+        "Please!",
+        "Goodbye!",
+        "Good morning!"
+      ],
+      "correct": 2,
+      "explanation": "Goodbye — “Xayr”.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-greetings-08",
+      "topic": "en-greetings",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“Ko‘rishguncha!” ingliz tilida qanday?",
+      "passage": "",
+      "options": [
+        "You’re welcome!",
+        "See you!",
+        "Nice to meet you!",
+        "Good morning!"
+      ],
+      "correct": 1,
+      "explanation": "See you — keyinroq yana ko‘rishishni bildirib xayrlashish.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-words-01",
+      "topic": "en-words",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“Kitob” so‘zining inglizchasini toping.",
+      "passage": "",
+      "options": [
+        "book",
+        "pen",
+        "apple",
+        "water"
+      ],
+      "correct": 0,
+      "explanation": "Book — kitob. Pen — ruchka.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-words-02",
+      "topic": "en-words",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“Ruchka” ingliz tilida qanday?",
+      "passage": "",
+      "options": [
+        "book",
+        "house",
+        "teacher",
+        "pen"
+      ],
+      "correct": 3,
+      "explanation": "Pen — ruchka.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-words-03",
+      "topic": "en-words",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“Suv” so‘zini tanlang.",
+      "passage": "",
+      "options": [
+        "school",
+        "family",
+        "water",
+        "apple"
+      ],
+      "correct": 2,
+      "explanation": "Water — suv.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-words-04",
+      "topic": "en-words",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“Olma” ingliz tilida qanday?",
+      "passage": "",
+      "options": [
+        "house",
+        "apple",
+        "water",
+        "student"
+      ],
+      "correct": 1,
+      "explanation": "Apple — olma.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-words-05",
+      "topic": "en-words",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“Uy” so‘zining inglizchasini toping.",
+      "passage": "",
+      "options": [
+        "house",
+        "teacher",
+        "book",
+        "pen"
+      ],
+      "correct": 0,
+      "explanation": "House — uy.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-words-06",
+      "topic": "en-words",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“Oila” ingliz tilida qanday?",
+      "passage": "",
+      "options": [
+        "school",
+        "water",
+        "apple",
+        "family"
+      ],
+      "correct": 3,
+      "explanation": "Family — oila.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-words-07",
+      "topic": "en-words",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“O‘qituvchi” so‘zini tanlang.",
+      "passage": "",
+      "options": [
+        "book",
+        "house",
+        "teacher",
+        "student"
+      ],
+      "correct": 2,
+      "explanation": "Teacher — o‘qituvchi; student — o‘quvchi yoki talaba.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-words-08",
+      "topic": "en-words",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“O‘quvchi / talaba” ingliz tilida qanday?",
+      "passage": "",
+      "options": [
+        "pen",
+        "student",
+        "teacher",
+        "family"
+      ],
+      "correct": 1,
+      "explanation": "Student — o‘quvchi yoki talaba.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-be-01",
+      "topic": "en-be",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga to‘g‘ri fe’lni qo‘ying.",
+      "passage": "I ___ a student.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "correct": 0,
+      "explanation": "I bilan am ishlatiladi: I am a student.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-be-02",
+      "topic": "en-be",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "To‘g‘ri to be shaklini tanlang.",
+      "passage": "You ___ my friend.",
+      "options": [
+        "am",
+        "is",
+        "be",
+        "are"
+      ],
+      "correct": 3,
+      "explanation": "You bilan are ishlatiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-be-03",
+      "topic": "en-be",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyni to‘ldiring.",
+      "passage": "She ___ a teacher.",
+      "options": [
+        "are",
+        "be",
+        "is",
+        "am"
+      ],
+      "correct": 2,
+      "explanation": "She — birlik, shuning uchun is.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-be-04",
+      "topic": "en-be",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyni to‘ldiring.",
+      "passage": "They ___ happy.",
+      "options": [
+        "be",
+        "are",
+        "is",
+        "am"
+      ],
+      "correct": 1,
+      "explanation": "They bilan are ishlatiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-be-05",
+      "topic": "en-be",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "To‘g‘ri shaklni tanlang.",
+      "passage": "We ___ students.",
+      "options": [
+        "are",
+        "am",
+        "is",
+        "be"
+      ],
+      "correct": 0,
+      "explanation": "We bilan are ishlatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-be-06",
+      "topic": "en-be",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyni to‘ldiring.",
+      "passage": "It ___ a book.",
+      "options": [
+        "are",
+        "am",
+        "be",
+        "is"
+      ],
+      "correct": 3,
+      "explanation": "It bilan is ishlatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-be-07",
+      "topic": "en-be",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“Biz” olmoshini tanlang.",
+      "passage": "",
+      "options": [
+        "she",
+        "they",
+        "we",
+        "he"
+      ],
+      "correct": 2,
+      "explanation": "We — biz; they — ular.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-be-08",
+      "topic": "en-be",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“U” erkak kishiga nisbatan qaysi olmosh?",
+      "passage": "",
+      "options": [
+        "they",
+        "he",
+        "she",
+        "we"
+      ],
+      "correct": 1,
+      "explanation": "He — erkak kishi uchun “u”, she — ayol kishi uchun “u”.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-articles-01",
+      "topic": "en-articles",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga to‘g‘ri artiklni qo‘ying.",
+      "passage": "This is ___ apple.",
+      "options": [
+        "an",
+        "a",
+        "are",
+        "am"
+      ],
+      "correct": 0,
+      "explanation": "Apple unli tovush bilan boshlanadi: an apple.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-articles-02",
+      "topic": "en-articles",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "To‘g‘ri artiklni tanlang.",
+      "passage": "It is ___ book.",
+      "options": [
+        "an",
+        "are",
+        "am",
+        "a"
+      ],
+      "correct": 3,
+      "explanation": "Book undosh tovush bilan boshlanadi: a book.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-articles-03",
+      "topic": "en-articles",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyni to‘ldiring.",
+      "passage": "This is ___ orange.",
+      "options": [
+        "is",
+        "are",
+        "an",
+        "a"
+      ],
+      "correct": 2,
+      "explanation": "Orange unli tovush bilan boshlanadi: an orange.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-articles-04",
+      "topic": "en-articles",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Book so‘zining ko‘plik shaklini tanlang.",
+      "passage": "",
+      "options": [
+        "bookies",
+        "books",
+        "bookes",
+        "book"
+      ],
+      "correct": 1,
+      "explanation": "Book + s = books.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-articles-05",
+      "topic": "en-articles",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Box so‘zining ko‘plik shaklini tanlang.",
+      "passage": "",
+      "options": [
+        "boxes",
+        "boxs",
+        "box",
+        "boxies"
+      ],
+      "correct": 0,
+      "explanation": "X bilan tugagan box so‘ziga -es qo‘shiladi: boxes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-articles-06",
+      "topic": "en-articles",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Child so‘zining ko‘plik shaklini tanlang.",
+      "passage": "",
+      "options": [
+        "childs",
+        "childes",
+        "child",
+        "children"
+      ],
+      "correct": 3,
+      "explanation": "Child — children: bu istisno ko‘plik shakli.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-articles-07",
+      "topic": "en-articles",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "To‘g‘ri artiklni tanlang.",
+      "passage": "I have ___ umbrella.",
+      "options": [
+        "are",
+        "am",
+        "an",
+        "a"
+      ],
+      "correct": 2,
+      "explanation": "Umbrella unli tovush bilan boshlanadi: an umbrella.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-articles-08",
+      "topic": "en-articles",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Cat so‘zining ko‘plik shaklini toping.",
+      "passage": "",
+      "options": [
+        "caties",
+        "cats",
+        "cates",
+        "cat"
+      ],
+      "correct": 1,
+      "explanation": "Cat + s = cats.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-present-01",
+      "topic": "en-present",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "To‘g‘ri fe’l shaklini tanlang.",
+      "passage": "He ___ football every day.",
+      "options": [
+        "plays",
+        "play",
+        "playing",
+        "to play"
+      ],
+      "correct": 0,
+      "explanation": "He bilan Present Simple tasdiq gapda plays ishlatiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-present-02",
+      "topic": "en-present",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyni to‘ldiring.",
+      "passage": "I ___ apples.",
+      "options": [
+        "likes",
+        "liking",
+        "to like",
+        "like"
+      ],
+      "correct": 3,
+      "explanation": "I bilan fe’lning asosiy shakli: I like.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-present-03",
+      "topic": "en-present",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Savolni to‘ldiring.",
+      "passage": "___ you read books?",
+      "options": [
+        "Is",
+        "Am",
+        "Do",
+        "Does"
+      ],
+      "correct": 2,
+      "explanation": "You bilan Present Simple savoli Do bilan boshlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-present-04",
+      "topic": "en-present",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Savolni to‘ldiring.",
+      "passage": "___ she speak English?",
+      "options": [
+        "Am",
+        "Does",
+        "Do",
+        "Are"
+      ],
+      "correct": 1,
+      "explanation": "She bilan Present Simple savoli Does bilan boshlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-present-05",
+      "topic": "en-present",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyni to‘ldiring.",
+      "passage": "He does not ___ coffee.",
+      "options": [
+        "like",
+        "likes",
+        "liking",
+        "to like"
+      ],
+      "correct": 0,
+      "explanation": "Does not dan keyin fe’lga -s qo‘shilmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-present-06",
+      "topic": "en-present",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "To‘g‘ri fe’lni tanlang.",
+      "passage": "They ___ to school.",
+      "options": [
+        "goes",
+        "going",
+        "to go",
+        "go"
+      ],
+      "correct": 3,
+      "explanation": "They bilan asosiy go shakli ishlatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-present-07",
+      "topic": "en-present",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "To‘g‘ri fe’lni tanlang.",
+      "passage": "She ___ every evening.",
+      "options": [
+        "reading",
+        "to read",
+        "reads",
+        "read"
+      ],
+      "correct": 2,
+      "explanation": "She bilan read fe’liga -s qo‘shiladi: reads.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-present-08",
+      "topic": "en-present",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyni to‘ldiring.",
+      "passage": "We ___ not play on Monday.",
+      "options": [
+        "am",
+        "do",
+        "does",
+        "is"
+      ],
+      "correct": 1,
+      "explanation": "We bilan inkor shakli do not.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-sentences-01",
+      "topic": "en-sentences",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“Kim?” savol so‘zini tanlang.",
+      "passage": "",
+      "options": [
+        "who",
+        "where",
+        "when",
+        "what"
+      ],
+      "correct": 0,
+      "explanation": "Who — kim haqida so‘raydi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-sentences-02",
+      "topic": "en-sentences",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“Qayerda?” ingliz tilida qanday?",
+      "passage": "",
+      "options": [
+        "who",
+        "when",
+        "why",
+        "where"
+      ],
+      "correct": 3,
+      "explanation": "Where — joyni so‘rash uchun ishlatiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-sentences-03",
+      "topic": "en-sentences",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“Nima?” savol so‘zini tanlang.",
+      "passage": "",
+      "options": [
+        "where",
+        "when",
+        "what",
+        "who"
+      ],
+      "correct": 2,
+      "explanation": "What — nima haqida so‘raydi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-sentences-04",
+      "topic": "en-sentences",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“Qachon?” ingliz tilida qanday?",
+      "passage": "",
+      "options": [
+        "who",
+        "when",
+        "where",
+        "what"
+      ],
+      "correct": 1,
+      "explanation": "When — vaqtni so‘raydi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "en-sentences-05",
+      "topic": "en-sentences",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“Men o‘quvchiman” gapining to‘g‘ri tarjimasini tanlang.",
+      "passage": "",
+      "options": [
+        "I am a student.",
+        "I is a student.",
+        "I are student.",
+        "Am I student."
+      ],
+      "correct": 0,
+      "explanation": "I + am + a student: Men o‘quvchiman.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-sentences-06",
+      "topic": "en-sentences",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“Menda ruchka bor” gapini tanlang.",
+      "passage": "",
+      "options": [
+        "I has a pen.",
+        "I a pen have.",
+        "Have pen I.",
+        "I have a pen."
+      ],
+      "correct": 3,
+      "explanation": "I have a pen — Menda ruchka bor.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-sentences-07",
+      "topic": "en-sentences",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "“Ismingiz nima?” savolini tanlang.",
+      "passage": "",
+      "options": [
+        "Who are your name?",
+        "When your name is?",
+        "What is your name?",
+        "Where is your name?"
+      ],
+      "correct": 2,
+      "explanation": "What is your name? — Ismingiz nima?",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-sentences-08",
+      "topic": "en-sentences",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "To‘g‘ri tuzilgan savolni tanlang.",
+      "passage": "",
+      "options": [
+        "Am you student?",
+        "Are you a student?",
+        "You are student?",
+        "Is you a student?"
+      ],
+      "correct": 1,
+      "explanation": "To be savolida are ega you dan oldin keladi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-letters-01",
+      "topic": "ar-letters",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "«ا» harfining nomi qaysi?",
+      "passage": "",
+      "options": [
+        "alif",
+        "ba",
+        "ta",
+        "dal"
+      ],
+      "correct": 0,
+      "explanation": "ا — alif harfi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-letters-02",
+      "topic": "ar-letters",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "«ب» harfining nomini toping.",
+      "passage": "",
+      "options": [
+        "ta",
+        "tha",
+        "jim",
+        "ba"
+      ],
+      "correct": 3,
+      "explanation": "ب — ba. Uning pastida bitta nuqta bor.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-letters-03",
+      "topic": "ar-letters",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "«ت» qaysi harf?",
+      "passage": "",
+      "options": [
+        "kha",
+        "dal",
+        "ta",
+        "ba"
+      ],
+      "correct": 2,
+      "explanation": "ت — ta. Uning tepasida ikkita nuqta bor.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-letters-04",
+      "topic": "ar-letters",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "«ث» harfining nomi qaysi?",
+      "passage": "",
+      "options": [
+        "ha",
+        "tha",
+        "ta",
+        "ba"
+      ],
+      "correct": 1,
+      "explanation": "ث — tha. Uning tepasida uchta nuqta bor.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-letters-05",
+      "topic": "ar-letters",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "«ج» harfini taning.",
+      "passage": "",
+      "options": [
+        "jim",
+        "ha",
+        "kha",
+        "alif"
+      ],
+      "correct": 0,
+      "explanation": "ج — jim. Ichki-pastki qismida bitta nuqta bor.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-letters-06",
+      "topic": "ar-letters",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "«ح» harfining nomi qaysi?",
+      "passage": "",
+      "options": [
+        "jim",
+        "kha",
+        "dal",
+        "ha"
+      ],
+      "correct": 3,
+      "explanation": "ح — ha. ج va خ dan farqli ravishda nuqtasi yo‘q.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-letters-07",
+      "topic": "ar-letters",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "«خ» qaysi harf?",
+      "passage": "",
+      "options": [
+        "jim",
+        "ba",
+        "kha",
+        "ha"
+      ],
+      "correct": 2,
+      "explanation": "خ — kha. Tepasida bitta nuqta bor.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-letters-08",
+      "topic": "ar-letters",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "«د» harfining nomini toping.",
+      "passage": "",
+      "options": [
+        "jim",
+        "dal",
+        "alif",
+        "ta"
+      ],
+      "correct": 1,
+      "explanation": "د — dal harfi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-greetings-01",
+      "topic": "ar-greetings",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Assalomu alaykum” iborasini tanlang.",
+      "passage": "",
+      "options": [
+        "السَّلَامُ عَلَيْكُمْ",
+        "شُكْرًا",
+        "مَعَ السَّلَامَةِ",
+        "عَفْوًا"
+      ],
+      "correct": 0,
+      "explanation": "السَّلَامُ عَلَيْكُمْ — salomlashish iborasi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-greetings-02",
+      "topic": "ar-greetings",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "السَّلَامُ عَلَيْكُمْ iborasiga mos javobni tanlang.",
+      "passage": "",
+      "options": [
+        "مَسَاءُ الْخَيْرِ",
+        "شُكْرًا",
+        "مَعَ السَّلَامَةِ",
+        "وَعَلَيْكُمُ السَّلَامُ"
+      ],
+      "correct": 3,
+      "explanation": "Salomga javob: وَعَلَيْكُمُ السَّلَامُ — Va alaykum assalom.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-greetings-03",
+      "topic": "ar-greetings",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Salom / marhabo” ma’nosidagi so‘zni toping.",
+      "passage": "",
+      "options": [
+        "عَفْوًا",
+        "لَا",
+        "مَرْحَبًا",
+        "شُكْرًا"
+      ],
+      "correct": 2,
+      "explanation": "مَرْحَبًا — marhaban, salomlashish so‘zi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-greetings-04",
+      "topic": "ar-greetings",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Xayrli tong” iborasini tanlang.",
+      "passage": "",
+      "options": [
+        "مَعَ السَّلَامَةِ",
+        "صَبَاحُ الْخَيْرِ",
+        "مَسَاءُ الْخَيْرِ",
+        "شُكْرًا"
+      ],
+      "correct": 1,
+      "explanation": "صَبَاحُ الْخَيْرِ — sabohul xoyr, xayrli tong.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-greetings-05",
+      "topic": "ar-greetings",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Xayrli kech” iborasini tanlang.",
+      "passage": "",
+      "options": [
+        "مَسَاءُ الْخَيْرِ",
+        "صَبَاحُ الْخَيْرِ",
+        "عَفْوًا",
+        "نَعَمْ"
+      ],
+      "correct": 0,
+      "explanation": "مَسَاءُ الْخَيْرِ — masaul xoyr, xayrli kech.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-greetings-06",
+      "topic": "ar-greetings",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Rahmat” arab tilida qanday?",
+      "passage": "",
+      "options": [
+        "عَفْوًا",
+        "مَرْحَبًا",
+        "لَا",
+        "شُكْرًا"
+      ],
+      "correct": 3,
+      "explanation": "شُكْرًا — shukran, rahmat.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-greetings-07",
+      "topic": "ar-greetings",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Arzimaydi” ma’nosidagi javobni tanlang.",
+      "passage": "",
+      "options": [
+        "نَعَمْ",
+        "مَسَاءُ الْخَيْرِ",
+        "عَفْوًا",
+        "شُكْرًا"
+      ],
+      "correct": 2,
+      "explanation": "عَفْوًا — afvan, arzimaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-greetings-08",
+      "topic": "ar-greetings",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Xayr / salomat bo‘ling” iborasini tanlang.",
+      "passage": "",
+      "options": [
+        "شُكْرًا",
+        "مَعَ السَّلَامَةِ",
+        "مَرْحَبًا",
+        "صَبَاحُ الْخَيْرِ"
+      ],
+      "correct": 1,
+      "explanation": "مَعَ السَّلَامَةِ — maas salama, xayrlashish iborasi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-words-01",
+      "topic": "ar-words",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Kitob” so‘zini arabcha toping.",
+      "passage": "",
+      "options": [
+        "كِتَاب",
+        "قَلَم",
+        "مَاء",
+        "بَيْت"
+      ],
+      "correct": 0,
+      "explanation": "كِتَاب — kitob.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-words-02",
+      "topic": "ar-words",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Ruchka / qalam” so‘zini tanlang.",
+      "passage": "",
+      "options": [
+        "كِتَاب",
+        "مَدْرَسَة",
+        "تُفَّاحَة",
+        "قَلَم"
+      ],
+      "correct": 3,
+      "explanation": "قَلَم — ruchka yoki qalam.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-words-03",
+      "topic": "ar-words",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Suv” arab tilida qanday?",
+      "passage": "",
+      "options": [
+        "قَلَم",
+        "مُعَلِّم",
+        "مَاء",
+        "بَيْت"
+      ],
+      "correct": 2,
+      "explanation": "مَاء — suv.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-words-04",
+      "topic": "ar-words",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Uy” so‘zini tanlang.",
+      "passage": "",
+      "options": [
+        "مَاء",
+        "بَيْت",
+        "كِتَاب",
+        "طَالِب"
+      ],
+      "correct": 1,
+      "explanation": "بَيْت — uy.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-words-05",
+      "topic": "ar-words",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Maktab” so‘zining arabchasini toping.",
+      "passage": "",
+      "options": [
+        "مَدْرَسَة",
+        "مُعَلِّم",
+        "بَيْت",
+        "قَلَم"
+      ],
+      "correct": 0,
+      "explanation": "مَدْرَسَة — maktab.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-words-06",
+      "topic": "ar-words",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“O‘qituvchi” erkak kishi uchun qaysi so‘z?",
+      "passage": "",
+      "options": [
+        "طَالِب",
+        "كِتَاب",
+        "مَاء",
+        "مُعَلِّم"
+      ],
+      "correct": 3,
+      "explanation": "مُعَلِّم — erkak o‘qituvchi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-words-07",
+      "topic": "ar-words",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Talaba / o‘quvchi” erkak kishi uchun qaysi so‘z?",
+      "passage": "",
+      "options": [
+        "قَلَم",
+        "تُفَّاحَة",
+        "طَالِب",
+        "مُعَلِّم"
+      ],
+      "correct": 2,
+      "explanation": "طَالِب — erkak talaba yoki o‘quvchi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-words-08",
+      "topic": "ar-words",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Olma” so‘zini tanlang.",
+      "passage": "",
+      "options": [
+        "مَاء",
+        "تُفَّاحَة",
+        "مَدْرَسَة",
+        "بَيْت"
+      ],
+      "correct": 1,
+      "explanation": "تُفَّاحَة — olma.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-pronouns-01",
+      "topic": "ar-pronouns",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Men” olmoshini tanlang.",
+      "passage": "",
+      "options": [
+        "أَنَا",
+        "نَحْنُ",
+        "هُوَ",
+        "هِيَ"
+      ],
+      "correct": 0,
+      "explanation": "أَنَا — ana, men.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-pronouns-02",
+      "topic": "ar-pronouns",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "Erkak kishiga “sen” deyish uchun qaysi olmosh?",
+      "passage": "",
+      "options": [
+        "أَنْتِ",
+        "هِيَ",
+        "نَحْنُ",
+        "أَنْتَ"
+      ],
+      "correct": 3,
+      "explanation": "أَنْتَ — anta, erkak kishiga “sen”.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-pronouns-03",
+      "topic": "ar-pronouns",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "Ayol kishiga “sen” deyish uchun qaysi olmosh?",
+      "passage": "",
+      "options": [
+        "هُوَ",
+        "أَنَا",
+        "أَنْتِ",
+        "أَنْتَ"
+      ],
+      "correct": 2,
+      "explanation": "أَنْتِ — anti, ayol kishiga “sen”.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-pronouns-04",
+      "topic": "ar-pronouns",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "Erkak kishiga nisbatan “u” olmoshini tanlang.",
+      "passage": "",
+      "options": [
+        "أَنْتِ",
+        "هُوَ",
+        "هِيَ",
+        "أَنَا"
+      ],
+      "correct": 1,
+      "explanation": "هُوَ — huva, erkak kishi uchun “u”.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-pronouns-05",
+      "topic": "ar-pronouns",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "Ayol kishiga nisbatan “u” olmoshini tanlang.",
+      "passage": "",
+      "options": [
+        "هِيَ",
+        "هُوَ",
+        "أَنْتَ",
+        "نَحْنُ"
+      ],
+      "correct": 0,
+      "explanation": "هِيَ — hiya, ayol kishi uchun “u”.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-pronouns-06",
+      "topic": "ar-pronouns",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Biz” olmoshini tanlang.",
+      "passage": "",
+      "options": [
+        "أَنَا",
+        "هُوَ",
+        "هُمْ",
+        "نَحْنُ"
+      ],
+      "correct": 3,
+      "explanation": "نَحْنُ — nahnu, biz.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-pronouns-07",
+      "topic": "ar-pronouns",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "Erkaklar guruhiga “sizlar” deyish uchun qaysi olmosh?",
+      "passage": "",
+      "options": [
+        "أَنَا",
+        "هِيَ",
+        "أَنْتُمْ",
+        "هُمْ"
+      ],
+      "correct": 2,
+      "explanation": "أَنْتُمْ — antum, erkaklar yoki aralash guruh uchun “sizlar”.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-pronouns-08",
+      "topic": "ar-pronouns",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "Erkaklar guruhiga nisbatan “ular” olmoshini tanlang.",
+      "passage": "",
+      "options": [
+        "أَنْتِ",
+        "هُمْ",
+        "أَنْتُمْ",
+        "هِيَ"
+      ],
+      "correct": 1,
+      "explanation": "هُمْ — hum, erkaklar yoki aralash guruh uchun “ular”.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-demonstratives-01",
+      "topic": "ar-demonstratives",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Bu kitob” birikmasini tanlang.",
+      "passage": "",
+      "options": [
+        "هَذَا كِتَاب",
+        "هَذِهِ كِتَاب",
+        "هُوَ مَدْرَسَة",
+        "أَنَا قَلَم"
+      ],
+      "correct": 0,
+      "explanation": "كِتَاب muzakkar: هَذَا كِتَاب.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-demonstratives-02",
+      "topic": "ar-demonstratives",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Bu maktab” birikmasini tanlang.",
+      "passage": "",
+      "options": [
+        "هَذَا مَدْرَسَة",
+        "هَذِهِ قَلَم",
+        "هُوَ كِتَاب",
+        "هَذِهِ مَدْرَسَة"
+      ],
+      "correct": 3,
+      "explanation": "مَدْرَسَة muannas, shuning uchun هَذِهِ ishlatiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-demonstratives-03",
+      "topic": "ar-demonstratives",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "قَلَم bilan mos ko‘rsatish olmoshini tanlang.",
+      "passage": "",
+      "options": [
+        "أَنَا",
+        "نَحْنُ",
+        "هَذَا",
+        "هَذِهِ"
+      ],
+      "correct": 2,
+      "explanation": "قَلَم muzakkar: هَذَا قَلَم.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-demonstratives-04",
+      "topic": "ar-demonstratives",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "تُفَّاحَة bilan mos ko‘rsatish olmoshini tanlang.",
+      "passage": "",
+      "options": [
+        "أَنْتَ",
+        "هَذِهِ",
+        "هَذَا",
+        "هُوَ"
+      ],
+      "correct": 1,
+      "explanation": "تُفَّاحَة muannas: هَذِهِ تُفَّاحَة.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-demonstratives-05",
+      "topic": "ar-demonstratives",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "Qaysi belgi ko‘pincha muannas so‘z oxirida keladi?",
+      "passage": "",
+      "options": [
+        "ة",
+        "ب",
+        "د",
+        "و"
+      ],
+      "correct": 0,
+      "explanation": "ة — ta marbuta; ko‘plab muannas otlarning oxirida keladi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-demonstratives-06",
+      "topic": "ar-demonstratives",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Ayol o‘quvchi / talaba” so‘zini tanlang.",
+      "passage": "",
+      "options": [
+        "طَالِب",
+        "كِتَاب",
+        "قَلَم",
+        "طَالِبَة"
+      ],
+      "correct": 3,
+      "explanation": "طَالِب — erkak talaba, طَالِبَة — ayol talaba.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-demonstratives-07",
+      "topic": "ar-demonstratives",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Katta” sifatining muannas shaklini tanlang.",
+      "passage": "",
+      "options": [
+        "صَغِير",
+        "جَدِيد",
+        "كَبِيرَة",
+        "كَبِير"
+      ],
+      "correct": 2,
+      "explanation": "كَبِير — muzakkar, كَبِيرَة — muannas.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-demonstratives-08",
+      "topic": "ar-demonstratives",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Bu uy” birikmasini tanlang.",
+      "passage": "",
+      "options": [
+        "نَحْنُ بَيْت",
+        "هَذَا بَيْت",
+        "هَذِهِ بَيْت",
+        "أَنَا بَيْت"
+      ],
+      "correct": 1,
+      "explanation": "بَيْت muzakkar, shuning uchun هَذَا بَيْت.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-sentences-01",
+      "topic": "ar-sentences",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Men talabaman” erkak kishi uchun qaysi gap?",
+      "passage": "",
+      "options": [
+        "أَنَا طَالِب",
+        "هُوَ طَالِب",
+        "هِيَ طَالِبَة",
+        "نَحْنُ طُلَّاب"
+      ],
+      "correct": 0,
+      "explanation": "أَنَا — men; طَالِب — erkak talaba.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-sentences-02",
+      "topic": "ar-sentences",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Men o‘qituvchiman” erkak kishi uchun qaysi gap?",
+      "passage": "",
+      "options": [
+        "أَنْتَ طَالِب",
+        "هِيَ طَالِبَة",
+        "هَذَا قَلَم",
+        "أَنَا مُعَلِّم"
+      ],
+      "correct": 3,
+      "explanation": "أَنَا مُعَلِّم — Men o‘qituvchiman.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-sentences-03",
+      "topic": "ar-sentences",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Bu uy” gapini tanlang.",
+      "passage": "",
+      "options": [
+        "هَذِهِ مَدْرَسَة",
+        "أَنَا طَالِب",
+        "هَذَا بَيْت",
+        "هَذَا قَلَم"
+      ],
+      "correct": 2,
+      "explanation": "هَذَا — bu; بَيْت — uy.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-sentences-04",
+      "topic": "ar-sentences",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“U talaba” ayol kishi uchun qaysi gap?",
+      "passage": "",
+      "options": [
+        "نَحْنُ طُلَّاب",
+        "هِيَ طَالِبَة",
+        "هُوَ طَالِب",
+        "أَنَا مُعَلِّم"
+      ],
+      "correct": 1,
+      "explanation": "هِيَ — ayol kishi uchun u; طَالِبَة — ayol talaba.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ar-sentences-05",
+      "topic": "ar-sentences",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "الْكِتَابُ جَدِيد gapining ma’nosi qaysi?",
+      "passage": "",
+      "options": [
+        "Kitob yangi.",
+        "Qalam kichik.",
+        "Bu maktab.",
+        "Men talabaman."
+      ],
+      "correct": 0,
+      "explanation": "الْكِتَابُ — kitob; جَدِيد — yangi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-sentences-06",
+      "topic": "ar-sentences",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "الْقَلَمُ صَغِير gapining ma’nosi qaysi?",
+      "passage": "",
+      "options": [
+        "Kitob yangi.",
+        "Bu uy.",
+        "Biz talabamiz.",
+        "Qalam kichik."
+      ],
+      "correct": 3,
+      "explanation": "الْقَلَمُ — qalam; صَغِير — kichik.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-sentences-07",
+      "topic": "ar-sentences",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“Biz talabamiz” gapini tanlang.",
+      "passage": "",
+      "options": [
+        "هُوَ مُعَلِّم",
+        "هِيَ طَالِبَة",
+        "نَحْنُ طُلَّاب",
+        "أَنَا طَالِب"
+      ],
+      "correct": 2,
+      "explanation": "نَحْنُ — biz; طُلَّاب — talabalar.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ar-sentences-08",
+      "topic": "ar-sentences",
+      "curriculum": "ar",
+      "section": "rw",
+      "prompt": "“U o‘qituvchi” erkak kishi uchun qaysi gap?",
+      "passage": "",
+      "options": [
+        "هَذَا كِتَاب",
+        "هُوَ مُعَلِّم",
+        "هِيَ طَالِبَة",
+        "أَنَا طَالِب"
+      ],
+      "correct": 1,
+      "explanation": "هُوَ — erkak kishi uchun u; مُعَلِّم — o‘qituvchi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-perfect-past-01",
+      "topic": "en-g-perfect-past",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "We ___ this museum in 2022.",
+      "options": [
+        "have visited",
+        "has visited",
+        "visiting",
+        "visited"
+      ],
+      "correct": 3,
+      "explanation": "In 2022 — tugagan vaqt. Visit fe’lining Past Simple shakli visited.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-perfect-past-02",
+      "topic": "en-g-perfect-past",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "She ___ already ___ her homework.",
+      "options": [
+        "has / finish",
+        "did / finished",
+        "has / finished",
+        "have / finished"
+      ],
+      "correct": 2,
+      "explanation": "She bilan has, already bilan hozirgi natija: has finished.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-perfect-past-03",
+      "topic": "en-g-perfect-past",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "I ___ him since Monday.",
+      "options": [
+        "not have seen",
+        "have not seen",
+        "did not saw",
+        "has not seen"
+      ],
+      "correct": 1,
+      "explanation": "Since Monday hozirgacha bo‘lgan davrni beradi: have not + seen.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-perfect-past-04",
+      "topic": "en-g-perfect-past",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "___ you ever ___ sushi?",
+      "options": [
+        "Have / tried",
+        "Did / tried",
+        "Has / try",
+        "Have / try"
+      ],
+      "correct": 0,
+      "explanation": "Hayotiy tajriba: Have you ever + V3?",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-perfect-past-05",
+      "topic": "en-g-perfect-past",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "They ___ home an hour ago.",
+      "options": [
+        "have arrived",
+        "has arrived",
+        "arrive",
+        "arrived"
+      ],
+      "correct": 3,
+      "explanation": "An hour ago — o‘tgan tugagan vaqt, shuning uchun arrived.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-perfect-past-06",
+      "topic": "en-g-perfect-past",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "She has lived here ___ five years.",
+      "options": [
+        "ago",
+        "during",
+        "for",
+        "since"
+      ],
+      "correct": 2,
+      "explanation": "Five years — davomiylik. For + vaqt miqdori ishlatiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-perfect-past-07",
+      "topic": "en-g-perfect-past",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "He did not ___ the email yesterday.",
+      "options": [
+        "sends",
+        "send",
+        "sent",
+        "sending"
+      ],
+      "correct": 1,
+      "explanation": "Did not zamonni bildiradi; undan keyin send ning birinchi shakli qoladi.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-perfect-past-08",
+      "topic": "en-g-perfect-past",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "I ___ three reports so far today.",
+      "options": [
+        "have written",
+        "wrote yesterday",
+        "has written",
+        "have wrote"
+      ],
+      "correct": 0,
+      "explanation": "So far today — hali tugamagan davrdagi natija. Write ning V3 shakli written.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-perfect-continuous-01",
+      "topic": "en-g-perfect-continuous",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "She ___ for the exam all morning.",
+      "options": [
+        "has been revise",
+        "has revising",
+        "has been revising",
+        "have been revising"
+      ],
+      "correct": 2,
+      "explanation": "She + has been + revising jarayonning davomiyligini ko‘rsatadi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-perfect-continuous-02",
+      "topic": "en-g-perfect-continuous",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "We ___ here since nine, and we are still waiting.",
+      "options": [
+        "are waited",
+        "have been waiting",
+        "has been waiting",
+        "have waiting"
+      ],
+      "correct": 1,
+      "explanation": "Since nine va still waiting davom etayotgan jarayonni ko‘rsatadi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-perfect-continuous-03",
+      "topic": "en-g-perfect-continuous",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "I ___ this author for many years.",
+      "options": [
+        "have known",
+        "have been knowing",
+        "has known",
+        "have know"
+      ],
+      "correct": 0,
+      "explanation": "Know — holat fe’li; have known tanlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-perfect-continuous-04",
+      "topic": "en-g-perfect-continuous",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "How many emails ___ you ___ today?",
+      "options": [
+        "have / been sending",
+        "has / sent",
+        "did / sent",
+        "have / sent"
+      ],
+      "correct": 3,
+      "explanation": "How many bajarilgan ish miqdorini so‘raydi: have sent.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-perfect-continuous-05",
+      "topic": "en-g-perfect-continuous",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "His clothes are wet because he ___ in the rain.",
+      "options": [
+        "have been walking",
+        "has been walk",
+        "has been walking",
+        "has walking"
+      ],
+      "correct": 2,
+      "explanation": "Hozir ko‘rinib turgan natijaga sabab bo‘lgan jarayon: has been walking.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-perfect-continuous-06",
+      "topic": "en-g-perfect-continuous",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "How long ___ they ___ English?",
+      "options": [
+        "are / been learning",
+        "have / been learning",
+        "has / been learning",
+        "have / learning"
+      ],
+      "correct": 1,
+      "explanation": "They bilan have; davomiylik uchun been learning.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-perfect-continuous-07",
+      "topic": "en-g-perfect-continuous",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "She ___ six chapters so far.",
+      "options": [
+        "has read",
+        "has been read",
+        "have read",
+        "has been reading six"
+      ],
+      "correct": 0,
+      "explanation": "Six chapters — tugallangan miqdor, has read kerak.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-perfect-continuous-08",
+      "topic": "en-g-perfect-continuous",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "I am tired. I ___ the house for three hours.",
+      "options": [
+        "has been cleaning",
+        "have been clean",
+        "have cleaning",
+        "have been cleaning"
+      ],
+      "correct": 3,
+      "explanation": "I + have been + cleaning: uzoq davom etgan jarayon charchoqni tushuntiryapti.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-past-perfect-01",
+      "topic": "en-g-past-perfect",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "By the time we reached the cinema, the film ___.",
+      "options": [
+        "starting",
+        "had started",
+        "has started",
+        "had start"
+      ],
+      "correct": 1,
+      "explanation": "Kino boshlanishi biz yetib borishimizdan oldin: had started.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-past-perfect-02",
+      "topic": "en-g-past-perfect",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "She was upset because she ___ her phone.",
+      "options": [
+        "had lost",
+        "has lost",
+        "had lose",
+        "losing"
+      ],
+      "correct": 0,
+      "explanation": "Telefon yo‘qolishi xafa bo‘lishidan oldin bo‘lgan: had lost.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-past-perfect-03",
+      "topic": "en-g-past-perfect",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "I ___ dinner when the lights went out.",
+      "options": [
+        "had cooking",
+        "am cooking",
+        "have cooked",
+        "was cooking"
+      ],
+      "correct": 3,
+      "explanation": "Chiroq o‘chganda ovqat tayyorlash davom etayotgan edi: was cooking.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-past-perfect-04",
+      "topic": "en-g-past-perfect",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "They ___ the task before the teacher checked it.",
+      "options": [
+        "had finish",
+        "finishing",
+        "had finished",
+        "have finished"
+      ],
+      "correct": 2,
+      "explanation": "Before oldingi tugallangan ishni ajratadi: had finished.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-past-perfect-05",
+      "topic": "en-g-past-perfect",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "He ___ the book, so the ending was a surprise.",
+      "options": [
+        "did not readed",
+        "had not read",
+        "has not read",
+        "had not reading"
+      ],
+      "correct": 1,
+      "explanation": "Oldindan o‘qimagan: had not + read (V3).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-past-perfect-06",
+      "topic": "en-g-past-perfect",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "After she ___ the letter, she posted it.",
+      "options": [
+        "had written",
+        "has written",
+        "had wrote",
+        "was write"
+      ],
+      "correct": 0,
+      "explanation": "Xatni yozish jo‘natishdan oldin: had written.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-past-perfect-07",
+      "topic": "en-g-past-perfect",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "We ___ along the road when we saw an accident.",
+      "options": [
+        "had driving",
+        "are driving",
+        "have drive",
+        "were driving"
+      ],
+      "correct": 3,
+      "explanation": "Ko‘rish paytidagi davomiy fon hodisasi: were driving.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-past-perfect-08",
+      "topic": "en-g-past-perfect",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "___ you ___ the instructions before you began?",
+      "options": [
+        "Had / reading",
+        "Did / readed",
+        "Had / read",
+        "Have / read"
+      ],
+      "correct": 2,
+      "explanation": "Before you began — o‘tmishdagi boshlashdan oldingi o‘qishni so‘raydi: Had you read?",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-future-01",
+      "topic": "en-g-future",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "The phone is ringing. I ___ it.",
+      "options": [
+        "will answer",
+        "am answer",
+        "will answering",
+        "answered yesterday"
+      ],
+      "correct": 0,
+      "explanation": "Shu paytdagi qaror: will answer.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-future-02",
+      "topic": "en-g-future",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "Look at the black clouds. It ___.",
+      "options": [
+        "going rain",
+        "is going rain",
+        "was rain",
+        "is going to rain"
+      ],
+      "correct": 3,
+      "explanation": "Dalilga asoslangan yaqin kelajak: is going to rain.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-future-03",
+      "topic": "en-g-future",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "I will message you as soon as I ___.",
+      "options": [
+        "arrived",
+        "am arrived",
+        "arrive",
+        "will arrive"
+      ],
+      "correct": 2,
+      "explanation": "As soon as dan keyingi kelajak vaqt gapida arrive ishlatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-future-04",
+      "topic": "en-g-future",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "This time tomorrow, we ___ over the sea.",
+      "options": [
+        "are fly",
+        "will be flying",
+        "will flying",
+        "will be fly"
+      ],
+      "correct": 1,
+      "explanation": "Kelajakning aniq paytidagi davomiy jarayon: will be flying.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-future-05",
+      "topic": "en-g-future",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "By Friday, I ___ the report.",
+      "options": [
+        "will have finished",
+        "will have finish",
+        "will finishing",
+        "will been finished"
+      ],
+      "correct": 0,
+      "explanation": "By Friday kelajakdagi muddatgacha tugallanish: will have finished.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-future-06",
+      "topic": "en-g-future",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "We ___ dinner with Sara tonight; the table is booked.",
+      "options": [
+        "will having",
+        "are have",
+        "have had yesterday",
+        "are having"
+      ],
+      "correct": 3,
+      "explanation": "Band qilingan stol — kelishilgan reja: are having.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-future-07",
+      "topic": "en-g-future",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "Do not worry. I ___ you with your bags.",
+      "options": [
+        "am help",
+        "helped yesterday",
+        "will help",
+        "will helping"
+      ],
+      "correct": 2,
+      "explanation": "Taklif/yordam va’dasi: will help.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-future-08",
+      "topic": "en-g-future",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "If she ___ early, we will start at nine.",
+      "options": [
+        "arriving",
+        "arrives",
+        "will arrive",
+        "arrived"
+      ],
+      "correct": 1,
+      "explanation": "Birinchi conditionalning if qismida Present Simple keladi.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-obligation-01",
+      "topic": "en-g-obligation",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "It is free. You ___ pay.",
+      "options": [
+        "must",
+        "have to",
+        "must to",
+        "do not have to"
+      ],
+      "correct": 3,
+      "explanation": "Bepul bo‘lgani uchun to‘lash shart emas: do not have to.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-obligation-02",
+      "topic": "en-g-obligation",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "You ___ smoke here. It is forbidden.",
+      "options": [
+        "need not",
+        "should to",
+        "must not",
+        "do not have to"
+      ],
+      "correct": 2,
+      "explanation": "Forbidden taqiqni bildiradi: must not.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-obligation-03",
+      "topic": "en-g-obligation",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "Yesterday we ___ show our passports.",
+      "options": [
+        "musted",
+        "had to",
+        "must to",
+        "have to yesterday"
+      ],
+      "correct": 1,
+      "explanation": "O‘tgan majburiyatning shakli had to.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-obligation-04",
+      "topic": "en-g-obligation",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "You look exhausted. You ___ rest.",
+      "options": [
+        "should",
+        "should to",
+        "ought",
+        "must to"
+      ],
+      "correct": 0,
+      "explanation": "Maslahat: should + rest, to qo‘yilmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-obligation-05",
+      "topic": "en-g-obligation",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "She can ___ very well.",
+      "options": [
+        "swims",
+        "to swim",
+        "swimming",
+        "swim"
+      ],
+      "correct": 3,
+      "explanation": "Can dan keyin asosiy shakl swim keladi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-obligation-06",
+      "topic": "en-g-obligation",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "You ___ brought food; we had already cooked enough.",
+      "options": [
+        "did not have",
+        "must not to",
+        "need not have",
+        "need not to"
+      ],
+      "correct": 2,
+      "explanation": "Olib kelgan, lekin bunga ehtiyoj bo‘lmagan: need not have brought.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-obligation-07",
+      "topic": "en-g-obligation",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "Students ___ wear a uniform here; it is optional.",
+      "options": [
+        "must to",
+        "do not have to",
+        "must",
+        "have to"
+      ],
+      "correct": 1,
+      "explanation": "Optional — ixtiyoriy: do not have to.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-obligation-08",
+      "topic": "en-g-obligation",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "He ___ to drive when he was seventeen.",
+      "options": [
+        "was allowed",
+        "could",
+        "can",
+        "must"
+      ],
+      "correct": 0,
+      "explanation": "Keyin to drive kelgani uchun was allowed to birikmasi kerak.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-deduction-01",
+      "topic": "en-g-deduction",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "She has run ten kilometres. She ___ be tired.",
+      "options": [
+        "has to been",
+        "must have to",
+        "must",
+        "must to"
+      ],
+      "correct": 2,
+      "explanation": "Kuchli dalil asosidagi hozirgi xulosa: must be.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-deduction-02",
+      "topic": "en-g-deduction",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "It is possible that he is asleep. He ___ be asleep.",
+      "options": [
+        "can to",
+        "might",
+        "might to",
+        "must not to"
+      ],
+      "correct": 1,
+      "explanation": "Possible — ehtimol: might be.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-deduction-03",
+      "topic": "en-g-deduction",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "He was abroad all week. He ___ have attended yesterday.",
+      "options": [
+        "cannot",
+        "must",
+        "can to",
+        "cannot to"
+      ],
+      "correct": 0,
+      "explanation": "Abroad all week dalili ishtirokni inkor qiladi: cannot have attended.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-deduction-04",
+      "topic": "en-g-deduction",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "The road is wet. It must ___ during the night.",
+      "options": [
+        "has rained",
+        "rained",
+        "raining",
+        "have rained"
+      ],
+      "correct": 3,
+      "explanation": "O‘tgan hodisaga taxmin: must have + rained.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-deduction-05",
+      "topic": "en-g-deduction",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "She ___ forgotten the appointment; I am not sure.",
+      "options": [
+        "might has",
+        "might to have",
+        "might have",
+        "must has"
+      ],
+      "correct": 2,
+      "explanation": "I am not sure — kuchsiz taxmin: might have forgotten.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-deduction-06",
+      "topic": "en-g-deduction",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "That ___ be Ali. Ali is in another country.",
+      "options": [
+        "should to",
+        "cannot",
+        "must",
+        "has to"
+      ],
+      "correct": 1,
+      "explanation": "Ma’lum dalil xulosani inkor qiladi: cannot be.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-deduction-07",
+      "topic": "en-g-deduction",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "He got every answer right. He must ___ hard.",
+      "options": [
+        "have studied",
+        "has studied",
+        "have study",
+        "studying"
+      ],
+      "correct": 0,
+      "explanation": "O‘tgan tayyorgarlikka xulosa: have studied.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-deduction-08",
+      "topic": "en-g-deduction",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "She did not answer. She may ___ in a meeting now.",
+      "options": [
+        "have",
+        "been",
+        "being",
+        "be"
+      ],
+      "correct": 3,
+      "explanation": "Now hozirgi holatni ko‘rsatadi: may be.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-passive-01",
+      "topic": "en-g-passive",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "These cars ___ in Japan.",
+      "options": [
+        "made are",
+        "are made",
+        "is made",
+        "are make"
+      ],
+      "correct": 1,
+      "explanation": "Cars ko‘plik: are + V3 made.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-passive-02",
+      "topic": "en-g-passive",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "The letter ___ yesterday.",
+      "options": [
+        "was sent",
+        "is send",
+        "was send",
+        "has send"
+      ],
+      "correct": 0,
+      "explanation": "Yesterday — Past Simple passive: was sent.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-passive-03",
+      "topic": "en-g-passive",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "The windows are ___ right now.",
+      "options": [
+        "been cleaned",
+        "being clean",
+        "clean",
+        "being cleaned"
+      ],
+      "correct": 3,
+      "explanation": "Hozirgi davomiy passive: are being cleaned.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-passive-04",
+      "topic": "en-g-passive",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "The report has ___ by the manager.",
+      "options": [
+        "be approved",
+        "been approve",
+        "been approved",
+        "being approved"
+      ],
+      "correct": 2,
+      "explanation": "Has dan keyin perfect passive: been approved.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-passive-05",
+      "topic": "en-g-passive",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "This problem can ___ easily.",
+      "options": [
+        "being solved",
+        "be solved",
+        "been solved",
+        "be solve"
+      ],
+      "correct": 1,
+      "explanation": "Modal passive: can be solved.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-passive-06",
+      "topic": "en-g-passive",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "A new library ___ next year.",
+      "options": [
+        "will be built",
+        "will built",
+        "will been built",
+        "will be build"
+      ],
+      "correct": 0,
+      "explanation": "Kelajak passive: will be + built.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-passive-07",
+      "topic": "en-g-passive",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "The tickets had ___ before we arrived.",
+      "options": [
+        "being sold",
+        "be sold",
+        "been sell",
+        "been sold"
+      ],
+      "correct": 3,
+      "explanation": "Past Perfect passive: had been sold.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-passive-08",
+      "topic": "en-g-passive",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "Active: People speak English here. Passive: English ___ here.",
+      "options": [
+        "is speak",
+        "speaks",
+        "is spoken",
+        "are spoken"
+      ],
+      "correct": 2,
+      "explanation": "English birlik tushuncha; Present Simple passive is spoken.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-reported-01",
+      "topic": "en-g-reported",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "“I will help,” he said. → He said he ___ help.",
+      "options": [
+        "would",
+        "will to",
+        "would to",
+        "has would"
+      ],
+      "correct": 0,
+      "explanation": "O‘tgan reporting verbdan keyin will → would.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-reported-02",
+      "topic": "en-g-reported",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "“I am busy,” she said. → She said she ___ busy.",
+      "options": [
+        "is to",
+        "has",
+        "were to",
+        "was"
+      ],
+      "correct": 3,
+      "explanation": "Am orqaga siljib was bo‘ladi; I → she.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-reported-03",
+      "topic": "en-g-reported",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "He ___ me that he was ready.",
+      "options": [
+        "spoke",
+        "asked to",
+        "told",
+        "said"
+      ],
+      "correct": 2,
+      "explanation": "Me to‘g‘ridan-to‘g‘ri obyekt bo‘lgani uchun told me.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-reported-04",
+      "topic": "en-g-reported",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "She asked where ___.",
+      "options": [
+        "worked I",
+        "I worked",
+        "did I work",
+        "do I work"
+      ],
+      "correct": 1,
+      "explanation": "Bilvosita savolda oddiy gap tartibi: I worked.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-reported-05",
+      "topic": "en-g-reported",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "“Do you like tea?” → He asked ___ I liked tea.",
+      "options": [
+        "if",
+        "that",
+        "what",
+        "to"
+      ],
+      "correct": 0,
+      "explanation": "Yes/no savoli if yoki whether bilan beriladi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-reported-06",
+      "topic": "en-g-reported",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "“Do not touch it.” → She told me ___ it.",
+      "options": [
+        "to not touched",
+        "not touch to",
+        "do not touch",
+        "not to touch"
+      ],
+      "correct": 3,
+      "explanation": "Inkor buyruq: told + me + not to touch.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-reported-07",
+      "topic": "en-g-reported",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "“I have finished,” he said. → He said he ___ finished.",
+      "options": [
+        "have",
+        "was",
+        "had",
+        "has"
+      ],
+      "correct": 2,
+      "explanation": "Present Perfect → Past Perfect: had finished.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-reported-08",
+      "topic": "en-g-reported",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "“I can swim,” she said. → She said she ___ swim.",
+      "options": [
+        "was can",
+        "could",
+        "can to",
+        "could to"
+      ],
+      "correct": 1,
+      "explanation": "Can ning backshift shakli could; undan keyin swim.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-relative-01",
+      "topic": "en-g-relative",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "The student ___ won the prize is from our class.",
+      "options": [
+        "which",
+        "whose",
+        "where",
+        "who"
+      ],
+      "correct": 3,
+      "explanation": "Odamga tegishli va ega vazifasidagi relative pronoun — who.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-relative-02",
+      "topic": "en-g-relative",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "The book ___ I borrowed is excellent.",
+      "options": [
+        "whose",
+        "where",
+        "which",
+        "who"
+      ],
+      "correct": 2,
+      "explanation": "Book narsa bo‘lgani uchun which mos.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-relative-03",
+      "topic": "en-g-relative",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "The girl ___ father is a pilot speaks Arabic.",
+      "options": [
+        "where",
+        "whose",
+        "who",
+        "which"
+      ],
+      "correct": 1,
+      "explanation": "Father dan oldin egalikni whose bildiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-relative-04",
+      "topic": "en-g-relative",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "My uncle, ___ lives in Cairo, is visiting us.",
+      "options": [
+        "who",
+        "that",
+        "whose",
+        "where"
+      ],
+      "correct": 0,
+      "explanation": "Vergulli non-defining gapda odam uchun who.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-relative-05",
+      "topic": "en-g-relative",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "The hotel ___ we stayed was quiet.",
+      "options": [
+        "which",
+        "who",
+        "whose",
+        "where"
+      ],
+      "correct": 3,
+      "explanation": "We stayed in the hotel joy munosabati: where.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-relative-06",
+      "topic": "en-g-relative",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "This is the reason ___ I left.",
+      "options": [
+        "whose",
+        "when",
+        "why",
+        "who"
+      ],
+      "correct": 2,
+      "explanation": "Reason so‘ziga sababni tushuntiruvchi why bog‘lanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-relative-07",
+      "topic": "en-g-relative",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "The bike, ___ cost a lot, was stolen.",
+      "options": [
+        "where",
+        "which",
+        "that",
+        "whose"
+      ],
+      "correct": 1,
+      "explanation": "Non-defining gapda narsa uchun which, that emas.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-relative-08",
+      "topic": "en-g-relative",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "The man ___ is standing there is my tutor.",
+      "options": [
+        "who",
+        "whose",
+        "where",
+        "whom"
+      ],
+      "correct": 0,
+      "explanation": "Relative olmosh standing harakatining egasi: who.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-conditionals-01",
+      "topic": "en-g-conditionals",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "If he studies, he ___ the exam.",
+      "options": [
+        "will passes",
+        "passed",
+        "will pass",
+        "would passed"
+      ],
+      "correct": 2,
+      "explanation": "Real kelajak natijasi: will pass.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-conditionals-02",
+      "topic": "en-g-conditionals",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "If I ___ rich, I would buy a house.",
+      "options": [
+        "would be",
+        "were",
+        "will be",
+        "am being"
+      ],
+      "correct": 1,
+      "explanation": "Would buy bilan faraziy shart: were.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-conditionals-03",
+      "topic": "en-g-conditionals",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "If she ___ early, we will leave together.",
+      "options": [
+        "arrives",
+        "will arrive",
+        "would arrive",
+        "arriving"
+      ],
+      "correct": 0,
+      "explanation": "First conditional if qismi Present Simple.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-conditionals-04",
+      "topic": "en-g-conditionals",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "I would help if I ___ enough time.",
+      "options": [
+        "have tomorrow",
+        "will have",
+        "would have",
+        "had"
+      ],
+      "correct": 3,
+      "explanation": "Second conditional shartida Past Simple had.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-conditionals-05",
+      "topic": "en-g-conditionals",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "If I were you, I ___ that offer.",
+      "options": [
+        "would accepted",
+        "accepting",
+        "would accept",
+        "will accepts"
+      ],
+      "correct": 2,
+      "explanation": "Faraziy maslahatning natijasi would + accept.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-conditionals-06",
+      "topic": "en-g-conditionals",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "Unless you hurry, you ___ the bus.",
+      "options": [
+        "had missed",
+        "will miss",
+        "would missed",
+        "will misses"
+      ],
+      "correct": 1,
+      "explanation": "Unless if not ma’nosida: real kelajak natijasi will miss.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-conditionals-07",
+      "topic": "en-g-conditionals",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "If we lived closer, we ___ more often.",
+      "options": [
+        "would meet",
+        "will met",
+        "would met",
+        "have meet"
+      ],
+      "correct": 0,
+      "explanation": "Faraziy hozirgi vaziyat natijasi: would meet.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-conditionals-08",
+      "topic": "en-g-conditionals",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "If the weather ___ nice tomorrow, we will go out.",
+      "options": [
+        "will be",
+        "would be",
+        "was being",
+        "is"
+      ],
+      "correct": 3,
+      "explanation": "Tomorrow bo‘lsa ham if qismida Present Simple is.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-third-conditional-01",
+      "topic": "en-g-third-conditional",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "If he had left earlier, he ___ the train.",
+      "options": [
+        "would have catch",
+        "would have caught",
+        "would catch yesterday",
+        "will have caught"
+      ],
+      "correct": 1,
+      "explanation": "O‘tgan faraziy natija: would have + caught.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-third-conditional-02",
+      "topic": "en-g-third-conditional",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "If I ___ about the meeting, I would have come.",
+      "options": [
+        "had known",
+        "would have known",
+        "have known",
+        "had knew"
+      ],
+      "correct": 0,
+      "explanation": "Third conditional sharti: had known.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-third-conditional-03",
+      "topic": "en-g-third-conditional",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "If she had studied medicine, she ___ a doctor now.",
+      "options": [
+        "would have been yesterday",
+        "will be",
+        "had been",
+        "would be"
+      ],
+      "correct": 3,
+      "explanation": "Now hozirgi natija: mixed conditional would be.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-third-conditional-04",
+      "topic": "en-g-third-conditional",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "We would not have got lost if we ___ a map.",
+      "options": [
+        "have took",
+        "had take",
+        "had taken",
+        "would take"
+      ],
+      "correct": 2,
+      "explanation": "O‘tgan shart: had taken.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-third-conditional-05",
+      "topic": "en-g-third-conditional",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "If you had called, I ___ you.",
+      "options": [
+        "had help",
+        "would have helped",
+        "would have help",
+        "will helped"
+      ],
+      "correct": 1,
+      "explanation": "O‘tgan natija would have helped shaklida keladi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-third-conditional-06",
+      "topic": "en-g-third-conditional",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "If I had saved more, I ___ enough money now.",
+      "options": [
+        "would have",
+        "would had",
+        "had had now",
+        "will have yesterday"
+      ],
+      "correct": 0,
+      "explanation": "Now hozirgi egalik holatini bildiradi: would have enough money.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-third-conditional-07",
+      "topic": "en-g-third-conditional",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "If they ___ the warning, the accident would not have happened.",
+      "options": [
+        "would noticed",
+        "have notice",
+        "had notice",
+        "had noticed"
+      ],
+      "correct": 3,
+      "explanation": "Avvalgi amalga oshmagan shart: had noticed.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-third-conditional-08",
+      "topic": "en-g-third-conditional",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "She would have arrived on time if she ___ the bus.",
+      "options": [
+        "has not missed",
+        "had not miss",
+        "had not missed",
+        "would not miss"
+      ],
+      "correct": 2,
+      "explanation": "O‘tgan inkor shart: had not + missed.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-gerund-01",
+      "topic": "en-g-gerund",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "She enjoys ___ novels.",
+      "options": [
+        "reading",
+        "to read",
+        "read",
+        "reads"
+      ],
+      "correct": 0,
+      "explanation": "Enjoy + gerund: reading.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-gerund-02",
+      "topic": "en-g-gerund",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "They decided ___ earlier.",
+      "options": [
+        "leaving",
+        "leave",
+        "left",
+        "to leave"
+      ],
+      "correct": 3,
+      "explanation": "Decide + to-infinitive: to leave.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-gerund-03",
+      "topic": "en-g-gerund",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "Avoid ___ the same mistake.",
+      "options": [
+        "make",
+        "made",
+        "making",
+        "to make"
+      ],
+      "correct": 2,
+      "explanation": "Avoid dan keyin -ing kerak.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-gerund-04",
+      "topic": "en-g-gerund",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "I look forward to ___ you.",
+      "options": [
+        "saw",
+        "seeing",
+        "see",
+        "to see"
+      ],
+      "correct": 1,
+      "explanation": "Bu yerda to predlog: seeing.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-gerund-05",
+      "topic": "en-g-gerund",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "He made me ___ the truth.",
+      "options": [
+        "tell",
+        "to tell",
+        "telling",
+        "told"
+      ],
+      "correct": 0,
+      "explanation": "Active make + object + bare infinitive: tell.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-gerund-06",
+      "topic": "en-g-gerund",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "She suggested ___ a taxi.",
+      "options": [
+        "to take",
+        "take",
+        "took",
+        "taking"
+      ],
+      "correct": 3,
+      "explanation": "Suggest + gerund: taking.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-gerund-07",
+      "topic": "en-g-gerund",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "We stopped ___ some water because we were thirsty.",
+      "options": [
+        "buy",
+        "bought",
+        "to buy",
+        "buying forever"
+      ],
+      "correct": 2,
+      "explanation": "Maqsad suv sotib olish: stop to buy.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-gerund-08",
+      "topic": "en-g-gerund",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "I am interested in ___ Arabic grammar.",
+      "options": [
+        "learned",
+        "learning",
+        "to learn",
+        "learn"
+      ],
+      "correct": 1,
+      "explanation": "In predlogidan keyin learning shakli keladi.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-quantifiers-01",
+      "topic": "en-g-quantifiers",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "She gave me ___ useful advice.",
+      "options": [
+        "an",
+        "many",
+        "a few",
+        "some"
+      ],
+      "correct": 3,
+      "explanation": "Advice sanalmaydi: some advice.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-quantifiers-02",
+      "topic": "en-g-quantifiers",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "He studies at ___ university in London.",
+      "options": [
+        "many",
+        "much",
+        "a",
+        "an"
+      ],
+      "correct": 2,
+      "explanation": "University /juː/ undosh tovush bilan boshlanadi: a university.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-quantifiers-03",
+      "topic": "en-g-quantifiers",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "We waited for ___ hour.",
+      "options": [
+        "few",
+        "an",
+        "a",
+        "many"
+      ],
+      "correct": 1,
+      "explanation": "Hour so‘zi unli tovush bilan boshlanadi: an hour.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-quantifiers-04",
+      "topic": "en-g-quantifiers",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "There is not ___ information in the report.",
+      "options": [
+        "much",
+        "many",
+        "a few",
+        "an"
+      ],
+      "correct": 0,
+      "explanation": "Information sanalmaydigan ot: much.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-quantifiers-05",
+      "topic": "en-g-quantifiers",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "I have ___ friends, so I am not lonely.",
+      "options": [
+        "little",
+        "much",
+        "a little",
+        "a few"
+      ],
+      "correct": 3,
+      "explanation": "Friends ko‘plik va ijobiy mavjud miqdor: a few.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-quantifiers-06",
+      "topic": "en-g-quantifiers",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "There is very ___ water left; we need more.",
+      "options": [
+        "many",
+        "a few",
+        "little",
+        "few"
+      ],
+      "correct": 2,
+      "explanation": "Water sanalmaydi, very little yetishmovchilikni beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-quantifiers-07",
+      "topic": "en-g-quantifiers",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "___ books on that shelf belong to me.",
+      "options": [
+        "Much",
+        "The",
+        "A",
+        "An"
+      ],
+      "correct": 1,
+      "explanation": "That shelf bilan aniq ko‘rsatilgan kitoblar: the books.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-quantifiers-08",
+      "topic": "en-g-quantifiers",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "She bought two ___ for her room.",
+      "options": [
+        "pieces of furniture",
+        "furnitures",
+        "a furniture",
+        "furniture pieceses"
+      ],
+      "correct": 0,
+      "explanation": "Furniture sanalmaydi; miqdor two pieces of furniture orqali beriladi.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-comparison-01",
+      "topic": "en-g-comparison",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "This test is ___ than the previous one.",
+      "options": [
+        "most difficult",
+        "more difficulter",
+        "more difficult",
+        "difficulter"
+      ],
+      "correct": 2,
+      "explanation": "Difficult uzun sifat: more difficult than.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-comparison-02",
+      "topic": "en-g-comparison",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "Her solution is ___ better than mine.",
+      "options": [
+        "most",
+        "much",
+        "very",
+        "more"
+      ],
+      "correct": 1,
+      "explanation": "Comparative ni kuchaytirish uchun much ishlatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-comparison-03",
+      "topic": "en-g-comparison",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "This is the ___ result we have achieved.",
+      "options": [
+        "best",
+        "better",
+        "goodest",
+        "more good"
+      ],
+      "correct": 0,
+      "explanation": "The va guruh ichidagi eng yuqori daraja: best.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-comparison-04",
+      "topic": "en-g-comparison",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "My room is not as large ___ yours.",
+      "options": [
+        "than",
+        "then",
+        "like to",
+        "as"
+      ],
+      "correct": 3,
+      "explanation": "Tenglik qolipi as…as bilan tuziladi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-comparison-05",
+      "topic": "en-g-comparison",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "The harder you work, ___ you improve.",
+      "options": [
+        "the fastest than",
+        "more fast",
+        "the faster",
+        "faster than"
+      ],
+      "correct": 2,
+      "explanation": "Bog‘langan qiyoslash: the harder…the faster.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-comparison-06",
+      "topic": "en-g-comparison",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "Today the weather is ___ than yesterday.",
+      "options": [
+        "more bad",
+        "worse",
+        "worst",
+        "badder"
+      ],
+      "correct": 1,
+      "explanation": "Bad ning comparative shakli worse.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-comparison-07",
+      "topic": "en-g-comparison",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "This option is a little ___ than that one.",
+      "options": [
+        "cheaper",
+        "cheapest",
+        "more cheaper",
+        "cheaply"
+      ],
+      "correct": 0,
+      "explanation": "A little + comparative: cheaper.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-comparison-08",
+      "topic": "en-g-comparison",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "It is one of the ___ cities in the region.",
+      "options": [
+        "older",
+        "most older",
+        "more old",
+        "oldest"
+      ],
+      "correct": 3,
+      "explanation": "One of the + superlative + plural noun: oldest cities.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-linkers-01",
+      "topic": "en-g-linkers",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "___ it was cold, they continued playing.",
+      "options": [
+        "In spite",
+        "Although",
+        "Despite",
+        "Because of"
+      ],
+      "correct": 1,
+      "explanation": "Keyingi it was cold to‘liq gap: although.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-linkers-02",
+      "topic": "en-g-linkers",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "___ the cold weather, they continued playing.",
+      "options": [
+        "Despite",
+        "Although",
+        "Even though",
+        "Because that"
+      ],
+      "correct": 0,
+      "explanation": "The cold weather ot birikmasi: despite.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-linkers-03",
+      "topic": "en-g-linkers",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "We cancelled the match ___ heavy rain.",
+      "options": [
+        "because",
+        "although that",
+        "due",
+        "because of"
+      ],
+      "correct": 3,
+      "explanation": "Sabab ot birikmasi bilan: because of heavy rain.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-linkers-04",
+      "topic": "en-g-linkers",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "She stayed home ___ she was ill.",
+      "options": [
+        "despite",
+        "in spite of",
+        "because",
+        "because of"
+      ],
+      "correct": 2,
+      "explanation": "She was ill to‘liq gap: because.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-linkers-05",
+      "topic": "en-g-linkers",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "He was tired, ___ he went to bed early.",
+      "options": [
+        "although of",
+        "so",
+        "because of",
+        "despite"
+      ],
+      "correct": 1,
+      "explanation": "Ikkinchi qism natijani bildiradi: so.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-linkers-06",
+      "topic": "en-g-linkers",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "___ working hard, she did not pass.",
+      "options": [
+        "Despite",
+        "Although",
+        "Even though",
+        "Because that"
+      ],
+      "correct": 0,
+      "explanation": "Working hard -ing birikmasi: despite.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-linkers-07",
+      "topic": "en-g-linkers",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "In spite ___ the delay, we arrived on time.",
+      "options": [
+        "to",
+        "for",
+        "at",
+        "of"
+      ],
+      "correct": 3,
+      "explanation": "Turg‘un birikma in spite of.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-linkers-08",
+      "topic": "en-g-linkers",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "She spoke slowly ___ everyone could understand.",
+      "options": [
+        "because of",
+        "although of",
+        "so that",
+        "despite"
+      ],
+      "correct": 2,
+      "explanation": "Maqsadni to‘liq gap bilan so that ifodalaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-questions-01",
+      "topic": "en-g-questions",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "Could you tell me where ___?",
+      "options": [
+        "the station is",
+        "is the station",
+        "does the station",
+        "the station does"
+      ],
+      "correct": 0,
+      "explanation": "Bilvosita savolning tartibi the station is.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-questions-02",
+      "topic": "en-g-questions",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "You have met her, ___?",
+      "options": [
+        "don’t you",
+        "didn’t you",
+        "have you",
+        "haven’t you"
+      ],
+      "correct": 3,
+      "explanation": "Asosiy gap ijobiy have met: inkor haven’t you.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-questions-03",
+      "topic": "en-g-questions",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "She does not drive, ___?",
+      "options": [
+        "is she",
+        "did she",
+        "does she",
+        "doesn’t she"
+      ],
+      "correct": 2,
+      "explanation": "Does not drive inkor: ijobiy does she.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-questions-04",
+      "topic": "en-g-questions",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "He can swim, ___?",
+      "options": [
+        "can he",
+        "can’t he",
+        "doesn’t he",
+        "isn’t he"
+      ],
+      "correct": 1,
+      "explanation": "Can ga mos inkor tag can’t he.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-questions-05",
+      "topic": "en-g-questions",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "I wonder what time ___.",
+      "options": [
+        "the lesson starts",
+        "does the lesson start",
+        "starts the lesson",
+        "do the lesson start"
+      ],
+      "correct": 0,
+      "explanation": "Bilvosita savolda the lesson starts oddiy tartibi keladi.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "en-g-questions-06",
+      "topic": "en-g-questions",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "Let’s begin, ___?",
+      "options": [
+        "will you",
+        "do we",
+        "aren’t we",
+        "shall we"
+      ],
+      "correct": 3,
+      "explanation": "Let’s taklifiga odatiy tag shall we.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-questions-07",
+      "topic": "en-g-questions",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "She never complains, ___?",
+      "options": [
+        "is she",
+        "didn’t she",
+        "does she",
+        "doesn’t she"
+      ],
+      "correct": 2,
+      "explanation": "Never inkor ma’noli: tag does she.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "en-g-questions-08",
+      "topic": "en-g-questions",
+      "curriculum": "en",
+      "section": "rw",
+      "prompt": "Bo‘sh joyga grammatik jihatdan mos shaklni tanlang.",
+      "passage": "Do you know if ___ ready?",
+      "options": [
+        "is they",
+        "they are",
+        "are they",
+        "do they"
+      ],
+      "correct": 1,
+      "explanation": "If bilan bilvosita yes/no savol: they are.",
+      "difficulty": "hard"
+    }
+  ]
+}

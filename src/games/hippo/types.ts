@@ -1,0 +1,5 @@
+export type HippoMode='story'|'team'|'race';
+export type HippoPlayer={id:string;name:string;color:number;x:number;y:number;vx:number;vy:number;facing:number;grounded:boolean;hp:number;lives:number;checkpoint:number;energy:number;correct:number;total:number;coins:number[];question:HippoQuestion|boolean|null;feedback:{id:string;kind:string;text:string;at:number}|null;ready:boolean;lastSeen:number;connected:boolean;invulnerableUntil:number;speedUntil:number;shieldUntil:number;cooldowns:Record<string,number>;earned:number};
+export type HippoQuestion={id:string;prompt:string;topic:string;difficulty:number;options:string[]};
+export type HippoRoom={id:string;revision:number;code:string;mode:HippoMode;difficulty:string;status:'lobby'|'playing'|'paused'|'won'|'lost';route?:string;host:boolean;me:string;minimum:number;serverTime:number;startedAt?:number;finishedAt?:number;hippo:{x:number;hp:number;maxHp:number;state:string;stunnedUntil:number;until:number;facing:number};players:HippoPlayer[]};
+export type HippoSettings={master:number;music:number;effects:number;reducedMotion:boolean;quality:'high'|'low';leftHanded:boolean};

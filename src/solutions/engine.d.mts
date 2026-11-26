@@ -1,0 +1,11 @@
+import type {Course,Material,Progress,Question} from './types';
+export const course:Course;
+export const bank:(Question&{accepted:string[];explanation:string;feedback:string;misconception:string})[];
+export const stages:string[];
+export const reviewDays:number[];
+export function normalize(value:unknown):string;
+export function findLesson(id:string):Course['supplements'][number]|undefined;
+export function lessonMaterial(id:string):Material|null;
+export function initialProgress():unknown;
+export function publicView(progress:unknown,now?:number):Progress;
+export function validateBank():string[];
