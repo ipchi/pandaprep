@@ -1,6 +1,7 @@
 // Keep the existing suites sequential; opt-in browser tests require Playwright Chromium.
 import {spawnSync} from 'node:child_process';
 const suites=[
+  "tests/pomodoro-pip.mjs",
   "tests/profile-photo.mjs",
   "tests/mobile-home-updates.mjs",
   "tests/content-protection.mjs",

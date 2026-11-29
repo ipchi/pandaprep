@@ -1,15 +1,15 @@
 import {useEffect,useMemo,useRef,useState} from 'react';
-import {Bell,Check,CheckCircle2,ChevronDown,ChevronUp,Clock3,Edit3,Lightbulb,Music2,Pause,Play,Plus,RotateCcw,Settings2,Sparkles,Trash2,Volume2,VolumeX,X} from 'lucide-react';
+import {Bell,Check,CheckCircle2,ChevronDown,ChevronUp,Clock3,Edit3,Lightbulb,Music2,Pause,PictureInPicture2,Play,Plus,RotateCcw,Settings2,Sparkles,Trash2,Volume2,VolumeX,X} from 'lucide-react';
 import {api,getProfileId} from './store';
 import './PomodoroStudio.css';
 
-type Mode='focus'|'short'|'long';
-type TimerStatus='idle'|'running'|'paused';
+export type Mode='focus'|'short'|'long';
+export type TimerStatus='idle'|'running'|'paused';
 type Task={id:string;title:string;done:boolean;sessions:number};
 type Session={id:string;completedAt:number;minutes:number;taskId:string|null};
 type Durations=Record<Mode,number>;
-type TimerState={mode:Mode;status:TimerStatus;duration:number;remaining:number;deadline:number|null;cycle:number;activeTaskId:string|null;sound:boolean;autoBreak:boolean;autoBreakMigrated?:boolean};
-type SavedState={timer:TimerState;durations:Durations;tasks:Task[];sessions:Session[]};
+export type TimerState={mode:Mode;status:TimerStatus;duration:number;remaining:number;deadline:number|null;cycle:number;activeTaskId:string|null;sound:boolean;autoBreak:boolean;autoBreakMigrated?:boolean};
+export type SavedState={timer:TimerState;durations:Durations;tasks:Task[];sessions:Session[]};
 
 const STORAGE_PREFIX='pandaprep:pomodoro:v1:';
 let sharedStudyMusic:HTMLAudioElement|null=null;
@@ -38,7 +38,7 @@ const DEFAULT_TASKS:Task[]=[
  {id:'english-shadowing',title:'English: Shadowing',done:false,sessions:0},
  {id:'arabic-words',title:'Arabic: Yangi so‘zlar',done:false,sessions:0},
 ];
-const MODE_LABELS:Record<Mode,{title:string;short:string;icon:string;hint:string}>= {
+export const MODE_LABELS:Record<Mode,{title:string;short:string;icon:string;hint:string}>= {
  focus:{title:'Diqqat',short:'Diqqat vaqti',icon:'🎯',hint:'25 daqiqa diqqat bilan o‘rganish'},
  short:{title:'Qisqa dam',short:'Qisqa tanaffus',icon:'☕',hint:'5 daqiqa yengil tanaffus'},
  long:{title:'Uzun dam',short:'Katta tanaffus',icon:'🛋️',hint:'4 sikldan keyin 15–30 daqiqa dam'},
@@ -62,7 +62,7 @@ const loadState=():SavedState=>{
  }catch{return fallback}
 };
 
-function useSavedPomodoro(initialExpanded=false){
+export function useSavedPomodoro(initialExpanded=false){
  const [saved,setSaved]=useState<SavedState>(loadState);
  const [now,setNow]=useState(Date.now());
  const [notice,setNotice]=useState<string|null>(null);
@@ -73,10 +73,18 @@ function useSavedPomodoro(initialExpanded=false){
  const wakeLock=useRef<{released:boolean;release:()=>Promise<void>}|null>(null);
  const audio=useRef<AudioContext|null>(null);
  const completionLock=useRef(false);
+ const channel=useRef<BroadcastChannel|null>(null);
  const key=STORAGE_PREFIX+getProfileId();
  const remaining=saved.timer.status==='running'&&saved.timer.deadline?Math.max(0,Math.ceil((saved.timer.deadline-now)/1000)):saved.timer.remaining;
 
- const persist=(next:SavedState)=>{setSaved(next);try{localStorage.setItem(key,JSON.stringify(next))}catch{}};
+ const persist=(next:SavedState)=>{setSaved(next);try{localStorage.setItem(key,JSON.stringify(next));channel.current?.postMessage({type:'state',key,state:next})}catch{}};
+ useEffect(()=>{
+  const receive=(next:SavedState)=>{setSaved(next);setNow(Date.now())};
+  const storage=(event:StorageEvent)=>{if(event.key===key&&event.newValue)try{receive(JSON.parse(event.newValue) as SavedState)}catch{}};
+  window.addEventListener('storage',storage);
+  try{const bc=new BroadcastChannel('pandaprep-pomodoro');channel.current=bc;bc.onmessage=event=>{if(event.data?.type==='state'&&event.data.key===key)receive(event.data.state as SavedState)}}catch{}
+  return()=>{window.removeEventListener('storage',storage);channel.current?.close();channel.current=null};
+ },[key]);
  useEffect(()=>{try{localStorage.setItem(key,JSON.stringify(saved))}catch{}},[saved,key]);
  useEffect(()=>{
   if(saved.timer.status!=='running')return;
@@ -116,6 +124,10 @@ function useSavedPomodoro(initialExpanded=false){
   const start=ctx.currentTime;
   [0,0.22,0.44].forEach((offset,index)=>{const oscillator=ctx.createOscillator(),gain=ctx.createGain();oscillator.type='sine';oscillator.frequency.value=index===2?880:660;gain.gain.setValueAtTime(.0001,start+offset);gain.gain.exponentialRampToValueAtTime(.12,start+offset+.03);gain.gain.exponentialRampToValueAtTime(.0001,start+offset+.18);oscillator.connect(gain);gain.connect(ctx.destination);oscillator.start(start+offset);oscillator.stop(start+offset+.2)});
  }
+ function notify(title:string,body:string){
+  if(!('Notification'in window)||Notification.permission!=='granted')return;
+  try{new Notification(title,{body,icon:'/logo.png',tag:'pandaprep-pomodoro'})}catch{}
+ }
  function updateTimer(patch:Partial<TimerState>){persist({...saved,timer:{...saved.timer,...patch}})}
  function startTimer(){
   ensureAudio();
@@ -127,8 +139,11 @@ function useSavedPomodoro(initialExpanded=false){
  function resetTimer(){const seconds=modeSeconds(saved.timer.mode,saved.durations);updateTimer({status:'idle',remaining:seconds,deadline:null,duration:seconds});setNotice(null);void releaseWakeLock()}
  function chooseMode(mode:Mode){const seconds=modeSeconds(mode,saved.durations);updateTimer({mode,status:'idle',remaining:seconds,deadline:null,duration:seconds})}
  function completePhase(){
+  const lockKey=`${key}:completion`,stamp=Date.now();
+  try{const current=Number(localStorage.getItem(lockKey)||0);if(stamp-current<2000)return;localStorage.setItem(lockKey,String(stamp))}catch{}
   const phase=saved.timer.mode;
   chime();
+  notify(phase==='focus'?'Fokus tugadi 🎯':'Tanaffus tugadi 🐼',phase==='focus'?'Zo‘r ish! Endi bir oz dam oling.':'Yangi fokus sessiyasiga tayyormisiz?');
   if(phase==='focus'){
    const taskId=saved.timer.activeTaskId;
    const session={id:crypto.randomUUID(),completedAt:Date.now(),minutes:saved.durations.focus,taskId};
@@ -173,7 +188,8 @@ function useSavedPomodoro(initialExpanded=false){
  const todaySessions=saved.sessions.filter(session=>dateKey(session.completedAt)===today);
  const week=useMemo(()=>Array.from({length:7},(_,index)=>{const day=new Date();day.setHours(12,0,0,0);day.setDate(day.getDate()-6+index);const key=dateKey(day.getTime());const minutes=saved.sessions.filter(session=>dateKey(session.completedAt)===key).reduce((sum,session)=>sum+session.minutes,0);return {key,minutes,label:['Ya','Du','Se','Cho','Pa','Ju','Sha'][day.getDay()]}}),[saved.sessions]);
  const weekTotal=week.reduce((sum,day)=>sum+day.minutes,0),maxMinutes=Math.max(30,...week.map(day=>day.minutes));
- return {saved,remaining,notice,setNotice,expanded,setExpanded,newTask,setNewTask,editingTaskId,setEditingTaskId,editingText,setEditingText,startTimer,pauseTimer,resetTimer,finishTimer,chooseMode,updateTask,selectTask,toggleSound,toggleAutoBreak,removeTask,updateDuration,addTask,todaySessions,week,weekTotal,maxMinutes};
+ async function requestNotifications(){if('Notification'in window&&Notification.permission==='default')try{await Notification.requestPermission()}catch{}}
+ return {saved,remaining,notice,setNotice,expanded,setExpanded,newTask,setNewTask,editingTaskId,setEditingTaskId,editingText,setEditingText,startTimer:()=>{void requestNotifications();startTimer()},pauseTimer,resetTimer,finishTimer,chooseMode,updateTask,selectTask,toggleSound,toggleAutoBreak,removeTask,updateDuration,addTask,todaySessions,week,weekTotal,maxMinutes};
 }
 
 function TimerRing({remaining,duration,mode}:{remaining:number;duration:number;mode:Mode}){
@@ -193,7 +209,7 @@ export default function PomodoroStudio({initialExpanded=false,onOpenPage}:{initi
  const advice=timer.status==='running'?(timer.mode==='focus'?'Bitta vazifaga diqqat qil — sen uddalaysan!':'Dam olish ham o‘rganishning bir qismi.'):timer.cycle===0?'Oz-ozdan, lekin muntazam o‘rgan!':'Zo‘r! Yana bitta fokus siklini tugatamizmi?';
  const formattedToday=todaySessions.reduce((sum,session)=>sum+session.minutes,0);
  return <section className={`pomodoro-studio ${expanded?'is-expanded':'is-mini'}`} aria-labelledby="pomodoro-title">
-  <div className="pomodoro-topline"><div><span className="pomodoro-kicker"><Clock3 size={14}/> PANDAPREP · FOCUS STUDIO</span><h2 id="pomodoro-title">Fokus vaqti <span>🎯</span></h2><p>Bugun bir qadam oldinga!</p></div><div className="pomodoro-top-actions"><span className={`pomodoro-status ${timer.status}`}><i/>{timer.status==='running'?'Ishlayapti':timer.status==='paused'?'Pauzada':'Tayyor'}</span><button className="pomodoro-expand" onClick={()=>setExpanded(value=>!value)} aria-expanded={expanded}>{expanded?<><ChevronUp size={16}/> Yig‘ish</>:<>Studio’ni ochish <ChevronDown size={16}/></>}</button></div></div>
+  <div className="pomodoro-topline"><div><span className="pomodoro-kicker"><Clock3 size={14}/> PANDAPREP · FOCUS STUDIO</span><h2 id="pomodoro-title">Fokus vaqti <span>🎯</span></h2><p>Bugun bir qadam oldinga!</p></div><div className="pomodoro-top-actions"><span className={`pomodoro-status ${timer.status}`}><i/>{timer.status==='running'?'Ishlayapti':timer.status==='paused'?'Pauzada':'Tayyor'}</span><button className="pomodoro-expand" onClick={()=>window.dispatchEvent(new Event('pandaprep-pomodoro-pip'))} aria-label="Picture-in-Picture floating taymerni ochish" title="Floating taymer"><PictureInPicture2 size={16}/> PiP</button><button className="pomodoro-expand" onClick={()=>setExpanded(value=>!value)} aria-expanded={expanded}>{expanded?<><ChevronUp size={16}/> Yig‘ish</>:<>Studio’ni ochish <ChevronDown size={16}/></>}</button></div></div>
   {expanded?<>
    <div className="pomodoro-expanded-grid">
     <div className="pomodoro-main-column">

@@ -11,6 +11,7 @@ import {installMusic} from './music';
 import {isPremiumRouteEnabled} from './feature-flags';
 import './LaunchSplash.css';
 import ContentProtection from './ContentProtection';
+import PomodoroFloatingTimer from './PomodoroFloatingTimer';
 
 function LaunchSplash(){
  const [visible,setVisible]=useState(true);
@@ -32,6 +33,6 @@ function Surface(){
  useEffect(()=>{document.title=route.startsWith('mystery-grid')?'PandaPrep · Mystery Grid Battle':preferences.learningLanguage==='sat'?tr('PandaPrep · SATni o‘ynab o‘rgan'):preferences.learningLanguage==='en'?'PandaPrep · Ingliz tilini o‘rgan':'PandaPrep · Arab tilini o‘rgan';document.documentElement.classList.toggle('board-route',route==='board');document.documentElement.classList.toggle('mystery-route',route.startsWith('mystery-grid'));return()=>{document.documentElement.classList.remove('board-route');document.documentElement.classList.remove('mystery-route')}},[route,preferences.language,preferences.learningLanguage]);
  if(!authReady)return <div className="auth-loading" role="status">{tr('PandaPrep tayyorlanmoqda...')}</div>;
  const protectedPage=['sat-panda-math','sat-kaplan-math'].includes(route)||(['game','results'].includes(route)&&!!profile?.run?.ids.some(id=>id.startsWith('book-')))||(route==='mistakes'&&!!profile?.mistakes.some(id=>id.startsWith('book-')));
- return <Shell route={route}><ContentProtection active={protectedPage}><PandaRoutes route={route}/></ContentProtection><WebTools/></Shell>
+ return <Shell route={route}><ContentProtection active={protectedPage}><PandaRoutes route={route}/></ContentProtection><WebTools/><PomodoroFloatingTimer/></Shell>
 }
 export default function App(){return <><LaunchSplash/><PreferencesProvider><Provider><Surface/></Provider></PreferencesProvider></>}
